@@ -1,0 +1,73 @@
+{
+  "name": "n006_2",
+  "set": "main",
+  "n": 6,
+  "seed": 24000062,
+  "playlist_id": "37i9dQZF1DX36edUJpD76c",
+  "playlist_name": "Modus Mio",
+  "playlist_genre": "rap",
+  "playlist_songs": 50,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "3Dkfcd3DbXGVmM05KCRuFA",
+      "track_name": "CASINO ROYAL",
+      "track_artist": "Kianush",
+      "tempo": 118.008,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.68
+    },
+    {
+      "track_id": "22XKrkW2HeaLlxNDQs14iG",
+      "track_name": "1000 Hits",
+      "track_artist": "Jamule",
+      "tempo": 132.05,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.624
+    },
+    {
+      "track_id": "7uj8AUQSUg8ZAzabYLwt8f",
+      "track_name": "MONEYHONEYDRIP",
+      "track_artist": "Jamule",
+      "tempo": 171.899,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.519
+    },
+    {
+      "track_id": "2LgsKzO8lCeXk0TMd9veWW",
+      "track_name": "Vor der Tür",
+      "track_artist": "Gzuz",
+      "tempo": 100.953,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.726
+    },
+    {
+      "track_id": "5sAmkQWVeZQfEDjpjOeOVo",
+      "track_name": "Maschine",
+      "track_artist": "The Cratez",
+      "tempo": 91.472,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.794
+    },
+    {
+      "track_id": "2ME0AueHgbGVdY7YcKCbkl",
+      "track_name": "Zirkus",
+      "track_artist": "badmómzjay",
+      "tempo": 105.606,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.517
+    }
+  ]
+}

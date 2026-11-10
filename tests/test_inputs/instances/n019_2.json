@@ -1,0 +1,203 @@
+{
+  "name": "n019_2",
+  "set": "main",
+  "n": 19,
+  "seed": 24000192,
+  "playlist_id": "7Ic1UwucK3ozdycPBIPVSR",
+  "playlist_name": "Indie Poptimism",
+  "playlist_genre": "pop",
+  "playlist_songs": 46,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "2QjOHCTQ1Jl3zawyYOpxh6",
+      "track_name": "Sweater Weather",
+      "track_artist": "The Neighbourhood",
+      "tempo": 124.053,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.807
+    },
+    {
+      "track_id": "4hAhyE1iL07EIUJnqw2bsV",
+      "track_name": "Welcome To Your Life",
+      "track_artist": "Grouplove",
+      "tempo": 90.951,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.617
+    },
+    {
+      "track_id": "2jz1bw1p0WQj0PDnVDP0uY",
+      "track_name": "Feels Like Summer",
+      "track_artist": "Weezer",
+      "tempo": 175.981,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.867
+    },
+    {
+      "track_id": "5P1eorfAD2voGnX7ZbuvFz",
+      "track_name": "Can't Stop Your Lovin'",
+      "track_artist": "Poolside",
+      "tempo": 90.997,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.782
+    },
+    {
+      "track_id": "7e8utCy2JlSB8dRHKi49xM",
+      "track_name": "Fluorescent Adolescent",
+      "track_artist": "Arctic Monkeys",
+      "tempo": 112.115,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.813
+    },
+    {
+      "track_id": "3YQ96qkxiEwTLwgu2Izcmq",
+      "track_name": "Kamikaze",
+      "track_artist": "WALK THE MOON",
+      "tempo": 77.539,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.694
+    },
+    {
+      "track_id": "1uTjNWaoXEEi6Jtt0gvXl6",
+      "track_name": "Marijuana Breath",
+      "track_artist": "Adam Jensen",
+      "tempo": 124.97,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.468
+    },
+    {
+      "track_id": "2EWpa5XnAuSn0sIkSSIhYk",
+      "track_name": "Wish I Knew You",
+      "track_artist": "The Revivalists",
+      "tempo": 101.034,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.718
+    },
+    {
+      "track_id": "6L3VWDPDTQkQFkqvmpAUMU",
+      "track_name": "Something To Believe In",
+      "track_artist": "Young the Giant",
+      "tempo": 92.021,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.886
+    },
+    {
+      "track_id": "1Q3t9fWvHUXKsMmpD2XpUu",
+      "track_name": "Cold Cold Cold",
+      "track_artist": "Cage The Elephant",
+      "tempo": 136.125,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.789
+    },
+    {
+      "track_id": "2kJqNHHGOzLNahukdvlDWN",
+      "track_name": "Drive",
+      "track_artist": "Oh Wonder",
+      "tempo": 141.735,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.456
+    },
+    {
+      "track_id": "7412fpVfB2PSSb1nENQczC",
+      "track_name": "Sheep",
+      "track_artist": "Mt. Joy",
+      "tempo": 81.169,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.502
+    },
+    {
+      "track_id": "1jJci4qxiYcOHhQR247rEU",
+      "track_name": "Kids",
+      "track_artist": "MGMT",
+      "tempo": 122.961,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.931
+    },
+    {
+      "track_id": "1lbWbnWiEbAya5FlCzfsrq",
+      "track_name": "Good Morning",
+      "track_artist": "Grouplove",
+      "tempo": 104.042,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.832
+    },
+    {
+      "track_id": "0yTJtxZJ5VLfBEHhiNUNeY",
+      "track_name": "Silvertongue",
+      "track_artist": "Young the Giant",
+      "tempo": 100.043,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.789
+    },
+    {
+      "track_id": "0Sgu2kKr8M0uuqKygi2wrH",
+      "track_name": "She Said",
+      "track_artist": "Sundara Karma",
+      "tempo": 165.041,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.945
+    },
+    {
+      "track_id": "6ooluO7DiEhI1zmK94nRCM",
+      "track_name": "Take Me Out",
+      "track_artist": "Franz Ferdinand",
+      "tempo": 104.545,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.676
+    },
+    {
+      "track_id": "71PKZrhUMowmuTCFPZ6aCY",
+      "track_name": "Fangs",
+      "track_artist": "Night Riots",
+      "tempo": 144.917,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.853
+    },
+    {
+      "track_id": "2GiJYvgVaD2HtM8GqD9EgQ",
+      "track_name": "Electric Love",
+      "track_artist": "BØRNS",
+      "tempo": 120.041,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.797
+    }
+  ]
+}

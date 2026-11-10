@@ -1,0 +1,143 @@
+{
+  "name": "n013_5",
+  "set": "main",
+  "n": 13,
+  "seed": 24000135,
+  "playlist_id": "31hG19URdBvLEpQWKFYfdD",
+  "playlist_name": "REGGAETON VIEJO",
+  "playlist_genre": "latin",
+  "playlist_songs": 86,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "54mCRV3SMDTLlXqeDp0nmv",
+      "track_name": "Lo Que No Sabes Tú",
+      "track_artist": "Chino & Nacho",
+      "tempo": 160.027,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.903
+    },
+    {
+      "track_id": "6dSoW6hE1DZ0cnGbEN3tMs",
+      "track_name": "No Se De Ella \"My Space\"",
+      "track_artist": "Don Omar",
+      "tempo": 88.008,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.676
+    },
+    {
+      "track_id": "5dg7bnBMVAEtXHkF4UZQlu",
+      "track_name": "Yo Quiero Bailar",
+      "track_artist": "Ivy Queen",
+      "tempo": 94.959,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.848
+    },
+    {
+      "track_id": "0m0GZ74kSWNAh8I6NfuqMs",
+      "track_name": "Sexo, Sudor y Calor (feat. Ñejo & Dalmata)",
+      "track_artist": "J Alvarez",
+      "tempo": 167.922,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.893
+    },
+    {
+      "track_id": "15oPFV7Fetxj4F8nh2XYqA",
+      "track_name": "Pasarela",
+      "track_artist": "DJ Nelson",
+      "tempo": 95.017,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.838
+    },
+    {
+      "track_id": "0vnzk4L0JyMODSqLp3pHwo",
+      "track_name": "Virtual Diva",
+      "track_artist": "Don Omar",
+      "tempo": 114.012,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.87
+    },
+    {
+      "track_id": "6W3ZaOQ1pAw1WDMq1Ljibk",
+      "track_name": "Good Looking",
+      "track_artist": "Don Omar",
+      "tempo": 92.957,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.878
+    },
+    {
+      "track_id": "3NgDulHteTVdF026IxY5bW",
+      "track_name": "RX",
+      "track_artist": "Don Omar",
+      "tempo": 180.124,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.869
+    },
+    {
+      "track_id": "1HPzBInBPVJfSUDNLsTGGn",
+      "track_name": "Junto Al Amanecer",
+      "track_artist": "J Alvarez",
+      "tempo": 169.966,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.702
+    },
+    {
+      "track_id": "5MThVBmd0oOd1N90nSAYy9",
+      "track_name": "Amor De Colegio",
+      "track_artist": "Héctor \"El Father\"",
+      "tempo": 92.997,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.823
+    },
+    {
+      "track_id": "6xqx0dnUW21a2NJswiZFLa",
+      "track_name": "Te Gateo",
+      "track_artist": "Reykon",
+      "tempo": 87.066,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.507
+    },
+    {
+      "track_id": "2x6X7MBtVqiv1GnLNnSm8e",
+      "track_name": "Me Estas Tentando - Remix",
+      "track_artist": "Wisin & Yandel",
+      "tempo": 116.018,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.897
+    },
+    {
+      "track_id": "4KAk2OscoVby5SKtNxEeI3",
+      "track_name": "Señal de Vida - Radio Edit",
+      "track_artist": "Ñejo",
+      "tempo": 85.979,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.687
+    }
+  ]
+}

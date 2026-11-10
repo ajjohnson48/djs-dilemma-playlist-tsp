@@ -1,0 +1,513 @@
+{
+  "name": "n050_5",
+  "set": "main",
+  "n": 50,
+  "seed": 24000505,
+  "playlist_id": "3Dr4NKbsFQ2m7tmPxGRroO",
+  "playlist_name": "Electro Swing",
+  "playlist_genre": "edm",
+  "playlist_songs": 81,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "18xxpzXiD3wKmJUibqqPxl",
+      "track_name": "It Ain't Right",
+      "track_artist": "Jenova Collective",
+      "tempo": 123.049,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.962
+    },
+    {
+      "track_id": "4JCXjfuLxoQF88CONYTVdg",
+      "track_name": "Libella Swing",
+      "track_artist": "Parov Stelar",
+      "tempo": 124.015,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.736
+    },
+    {
+      "track_id": "4eQKQ5ZO4UlSUzskVqFU0d",
+      "track_name": "Lullaby",
+      "track_artist": "Proleter",
+      "tempo": 99.988,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.582
+    },
+    {
+      "track_id": "72wlXAEF2A1dPfhGzNZSFA",
+      "track_name": "Step",
+      "track_artist": "DJ Mibor",
+      "tempo": 125.035,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.819
+    },
+    {
+      "track_id": "7wTmnOSpVJcIzj5FIz2I04",
+      "track_name": "Upside Down",
+      "track_artist": "Paloma Faith",
+      "tempo": 175.98,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.844
+    },
+    {
+      "track_id": "2erfXuZOAQ8T6FjJPDFpBC",
+      "track_name": "Black Betty",
+      "track_artist": "Caravan Palace",
+      "tempo": 121.973,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.948
+    },
+    {
+      "track_id": "0yFu8XNnKr0ium4NrmWCtB",
+      "track_name": "Button Up",
+      "track_artist": "Odd Chap",
+      "tempo": 104.01,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.891
+    },
+    {
+      "track_id": "3IJRPnVHSO7G20e2BGZbCN",
+      "track_name": "Cheek to Cheek - Swing Hop Mix",
+      "track_artist": "Odd Chap",
+      "tempo": 98.927,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.955
+    },
+    {
+      "track_id": "03ERbwKRWWdgPz60LOwrKy",
+      "track_name": "My Bad Alice",
+      "track_artist": "Jenova Collective",
+      "tempo": 130.032,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.974
+    },
+    {
+      "track_id": "5Ps6yt0FmXilnOeq1Djg9O",
+      "track_name": "No Strings Attached",
+      "track_artist": "Swingrowers",
+      "tempo": 128.018,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.74
+    },
+    {
+      "track_id": "1Oaq4rq7EBVUiXGh7yxuYL",
+      "track_name": "Lone Digger",
+      "track_artist": "Caravan Palace",
+      "tempo": 123.974,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.931
+    },
+    {
+      "track_id": "41g72L4deG6iIwBJbFdJyB",
+      "track_name": "Whoopee",
+      "track_artist": "Bart & Baker",
+      "tempo": 104.995,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.774
+    },
+    {
+      "track_id": "6ptpOr9mCnqingjjObKd12",
+      "track_name": "The Cat Came Back - Bdd Remix Edit",
+      "track_artist": "Luca Lento",
+      "tempo": 126.95,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.932
+    },
+    {
+      "track_id": "6vY2FbKVYwrBjCIf3j8gZU",
+      "track_name": "Sinister Piffle",
+      "track_artist": "Jamie Berry",
+      "tempo": 114.019,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.501
+    },
+    {
+      "track_id": "68j2rXimsXQYezvQn2Ot4c",
+      "track_name": "Doo uap, doo uap, doo uap - Radio edit",
+      "track_artist": "Gabin",
+      "tempo": 115.82,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.669
+    },
+    {
+      "track_id": "3ONkyC5CusvkPcxYXZJy0d",
+      "track_name": "Past Scenes",
+      "track_artist": "Dune Rain",
+      "tempo": 91.911,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.223
+    },
+    {
+      "track_id": "0CT0EoTIp9E1B5JQ0Uq2An",
+      "track_name": "Let's Do It",
+      "track_artist": "11 Acorn Lane",
+      "tempo": 126.022,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.978
+    },
+    {
+      "track_id": "00cWy7HXgoJlXWR718s70W",
+      "track_name": "We Are What We Are (feat. Billy Bros Orchestra) [Radio Edit]",
+      "track_artist": "Bart & Baker",
+      "tempo": 125.012,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.736
+    },
+    {
+      "track_id": "1DxJG8xDWh8T83w6IR8YRx",
+      "track_name": "Mr Magpie - Jamie Berry Remix",
+      "track_artist": "The Electric Swing Circus",
+      "tempo": 133.99,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.609
+    },
+    {
+      "track_id": "6kK2YbF8boQl32Lqkai3Ca",
+      "track_name": "All Night",
+      "track_artist": "Parov Stelar",
+      "tempo": 125.02,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.618
+    },
+    {
+      "track_id": "38y2r6F9E3VutUPgBlcnpc",
+      "track_name": "Butterfly - Wolfgang Lohr Remix",
+      "track_artist": "Swingrowers",
+      "tempo": 125.994,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.972
+    },
+    {
+      "track_id": "0Mft55GDMuD2rFnrSeFn3U",
+      "track_name": "1941 (feat. Virian)",
+      "track_artist": "Klaypex",
+      "tempo": 125.027,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.835
+    },
+    {
+      "track_id": "02uRToy7bttYcKCO3vIStA",
+      "track_name": "Hit That Jive",
+      "track_artist": "Gramatik",
+      "tempo": 99.995,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.684
+    },
+    {
+      "track_id": "4DLuLxAJGlx7eXzq1P6bIU",
+      "track_name": "Peter Lumberjack",
+      "track_artist": "Phos Toni",
+      "tempo": 124.015,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.695
+    },
+    {
+      "track_id": "2X4Nz5BFIcrwP9JmSfsY1Q",
+      "track_name": "Grandpa's Groove - Extended Version",
+      "track_artist": "Parov Stelar",
+      "tempo": 123.006,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.703
+    },
+    {
+      "track_id": "0u7gdux7Ft6P69Uyj0pa4a",
+      "track_name": "Swag Bag",
+      "track_artist": "The Young Punx",
+      "tempo": 124.004,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.737
+    },
+    {
+      "track_id": "0IkBsej5dNXm8NXwcenZYO",
+      "track_name": "Sleep Rider",
+      "track_artist": "K.D.S",
+      "tempo": 114.992,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.825
+    },
+    {
+      "track_id": "1mMFvnyJ3kjfq0PvUklgoM",
+      "track_name": "Scruffy",
+      "track_artist": "Dutty Moonshine",
+      "tempo": 101.03,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.796
+    },
+    {
+      "track_id": "3vKqNw4TfDPY2UcWosAscs",
+      "track_name": "Very Nice People",
+      "track_artist": "DJ Mibor",
+      "tempo": 124.077,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.9
+    },
+    {
+      "track_id": "3VpLkugcSbYuDSOBKNxFaQ",
+      "track_name": "Miss Her",
+      "track_artist": "Proleter",
+      "tempo": 91.009,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.493
+    },
+    {
+      "track_id": "15gUb7QKP6PlbXxxTJm2T4",
+      "track_name": "Allez Viens (Via Con Me) [feat. Pierre Santini & Lada Redstar]",
+      "track_artist": "Bart & Baker",
+      "tempo": 120.034,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.754
+    },
+    {
+      "track_id": "5QQrPVZv6mlJ7rB3UEoZck",
+      "track_name": "To the Bat Cave",
+      "track_artist": "Odd Chap",
+      "tempo": 132.055,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.869
+    },
+    {
+      "track_id": "6voOIfO1GsbLI5pRh9qwrY",
+      "track_name": "Circus Maximus - Aerophon Remix",
+      "track_artist": "Tape Five",
+      "tempo": 127.998,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.871
+    },
+    {
+      "track_id": "42l9bIPPT5555p3KeY83y2",
+      "track_name": "Geraldines Routine",
+      "track_artist": "Tape Five",
+      "tempo": 119.053,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.683
+    },
+    {
+      "track_id": "14RrzxMs07EhE8bUso5Pso",
+      "track_name": "Mambo Rap",
+      "track_artist": "Parov Stelar",
+      "tempo": 119.985,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.837
+    },
+    {
+      "track_id": "7dnSxJbkmOWI1v8W3loMcR",
+      "track_name": "Glam - Electro-swing Remix",
+      "track_artist": "Dimie Cat",
+      "tempo": 110.064,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.929
+    },
+    {
+      "track_id": "2peYxS4wKuwbOxcw8frdHb",
+      "track_name": "Joe's Break",
+      "track_artist": "Minimatic",
+      "tempo": 115.065,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.733
+    },
+    {
+      "track_id": "122VojpyCCBN3SGQQo77Ra",
+      "track_name": "Shala-Lala-La",
+      "track_artist": "Waldeck",
+      "tempo": 172.782,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.596
+    },
+    {
+      "track_id": "04KsMCb9PZE2S0AtUU8Jhb",
+      "track_name": "April Showers",
+      "track_artist": "Proleter",
+      "tempo": 94.0,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.546
+    },
+    {
+      "track_id": "1MAIJFzQFIQ2Hkm3X5YtCW",
+      "track_name": "Lovefool",
+      "track_artist": "Scott Bradlee's Postmodern Jukebox",
+      "tempo": 124.657,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.355
+    },
+    {
+      "track_id": "0HKfe28JBiCJChmtcYrgmO",
+      "track_name": "Higher Love",
+      "track_artist": "Odd Chap",
+      "tempo": 123.976,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.734
+    },
+    {
+      "track_id": "6vQwuQSRhj9ZCQHEb7qet2",
+      "track_name": "Re-Charleston (Radio Edit)",
+      "track_artist": "Wolfgang Lohr",
+      "tempo": 125.022,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.823
+    },
+    {
+      "track_id": "5Pjg9XU50SLeDrMUpDjTk0",
+      "track_name": "Topswing",
+      "track_artist": "DJ Mibor",
+      "tempo": 114.997,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.623
+    },
+    {
+      "track_id": "1f0qGy6HlMMLJX0ZNpZRa3",
+      "track_name": "Party Raiser",
+      "track_artist": "Lyre Le Temps",
+      "tempo": 204.475,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.915
+    },
+    {
+      "track_id": "2fuKdZhBAH6sU0dPPTalDr",
+      "track_name": "Listen",
+      "track_artist": "Nekta",
+      "tempo": 116.972,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.668
+    },
+    {
+      "track_id": "7BilkHwC8zy0Mv67wsGiUM",
+      "track_name": "Empires",
+      "track_artist": "The Electric Swing Circus",
+      "tempo": 120.008,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.761
+    },
+    {
+      "track_id": "34aycmeaxuuxipebrdkLUP",
+      "track_name": "Dixie Biscuit - Radio Edit",
+      "track_artist": "Tape Five",
+      "tempo": 98.263,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.81
+    },
+    {
+      "track_id": "2bBRrsQMO0yVhVX0mWG7G9",
+      "track_name": "Stay Swing",
+      "track_artist": "Swingrowers",
+      "tempo": 128.047,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.915
+    },
+    {
+      "track_id": "7zGeoy0A1F7NU0wgI4mqoY",
+      "track_name": "Andrew's Break",
+      "track_artist": "AlgoRythmik",
+      "tempo": 107.937,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.768
+    },
+    {
+      "track_id": "0qwvMH35Y5pm5U5xXqYauT",
+      "track_name": "Upside Down (Radio Edit)",
+      "track_artist": "Wolfgang Lohr",
+      "tempo": 124.023,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.86
+    }
+  ]
+}

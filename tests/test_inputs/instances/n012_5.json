@@ -1,0 +1,133 @@
+{
+  "name": "n012_5",
+  "set": "main",
+  "n": 12,
+  "seed": 24000125,
+  "playlist_id": "3NcxM1LJJdua8AcRxtijNY",
+  "playlist_name": "Classic Rock Legends",
+  "playlist_genre": "rock",
+  "playlist_songs": 46,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5AICUm2wDa8bSu2HFRyMyU",
+      "track_name": "Cause We've Ended as Lovers",
+      "track_artist": "Jeff Beck",
+      "tempo": 115.137,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.208
+    },
+    {
+      "track_id": "1vYP1P0mj1KlRrlpnm7LgA",
+      "track_name": "Smell the Roses",
+      "track_artist": "Roger Waters",
+      "tempo": 140.644,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.711
+    },
+    {
+      "track_id": "2ccUQnjjNWT0rsNnsBpsCA",
+      "track_name": "Surrender",
+      "track_artist": "Cheap Trick",
+      "tempo": 133.849,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.955
+    },
+    {
+      "track_id": "4GbnjrrobeVLCl1FQ5C0OY",
+      "track_name": "People Have the Power",
+      "track_artist": "Patti Smith",
+      "tempo": 130.255,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.737
+    },
+    {
+      "track_id": "7990Xs9HQx7FXVIDVPEwj9",
+      "track_name": "Rock And Roll All Nite",
+      "track_artist": "KISS",
+      "tempo": 144.747,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.931
+    },
+    {
+      "track_id": "1a2iF9XymafjRk56q7oCxo",
+      "track_name": "Pride and Joy",
+      "track_artist": "Stevie Ray Vaughan",
+      "tempo": 126.877,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.626
+    },
+    {
+      "track_id": "3qrEG6rQ9Qm72MNWeUKKiU",
+      "track_name": "Wham Bam Shang-A-Lang",
+      "track_artist": "Silver",
+      "tempo": 121.454,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.759
+    },
+    {
+      "track_id": "7aHRctaQ7vjxVTVmY8OhAA",
+      "track_name": "We Built This City",
+      "track_artist": "Starship",
+      "tempo": 144.091,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.908
+    },
+    {
+      "track_id": "3gLlcZQMvpwgtV9THHXrGp",
+      "track_name": "Runnin' With The Devil",
+      "track_artist": "Van Halen",
+      "tempo": 95.59,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.88
+    },
+    {
+      "track_id": "5XcZRgJv3zMhTqCyESjQrF",
+      "track_name": "Poison",
+      "track_artist": "Alice Cooper",
+      "tempo": 118.698,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.908
+    },
+    {
+      "track_id": "6O5ukuckMu68CLrU0sN8FW",
+      "track_name": "Hold the Line",
+      "track_artist": "TOTO",
+      "tempo": 145.25,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.842
+    },
+    {
+      "track_id": "1JLn8RhQzHz3qDqsChcmBl",
+      "track_name": "I Want to Know What Love Is - 1999 Remaster",
+      "track_artist": "Foreigner",
+      "tempo": 81.204,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.471
+    }
+  ]
+}

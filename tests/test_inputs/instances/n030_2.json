@@ -1,0 +1,313 @@
+{
+  "name": "n030_2",
+  "set": "main",
+  "n": 30,
+  "seed": 24000302,
+  "playlist_id": "1g3APxk2mLVNU2TuHCPli0",
+  "playlist_name": "90's Gangster Rap",
+  "playlist_genre": "rap",
+  "playlist_songs": 35,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "3AYFNoXF0xw5Shsg0lHvBn",
+      "track_name": "Got My Mind Made Up",
+      "track_artist": "2Pac",
+      "tempo": 93.029,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.897
+    },
+    {
+      "track_id": "2eRmjYHL0FGtzUBW3S5l6x",
+      "track_name": "The Wrong Nigga To Fuck Wit",
+      "track_artist": "Ice Cube",
+      "tempo": 106.242,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.914
+    },
+    {
+      "track_id": "1IXa70EPedlpafPL7Ood2z",
+      "track_name": "After Laughter (Comes Tears)",
+      "track_artist": "Wendy Rene",
+      "tempo": 187.002,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.171
+    },
+    {
+      "track_id": "7i1nzuzVU0y6XzGdVMJDoI",
+      "track_name": "Been There Done That",
+      "track_artist": "Dr. Dre",
+      "tempo": 86.24,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.724
+    },
+    {
+      "track_id": "3UmaczJpikHgJFyBTAJVoz",
+      "track_name": "Stan",
+      "track_artist": "Eminem",
+      "tempo": 80.063,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.768
+    },
+    {
+      "track_id": "2ujbOwvdiH020TO5EucGiX",
+      "track_name": "Hypnotize",
+      "track_artist": "The Notorious B.I.G.",
+      "tempo": 93.929,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.573
+    },
+    {
+      "track_id": "0ZDcLapel9chZ15ZNuOdD4",
+      "track_name": "I Ain't Mad At Cha",
+      "track_artist": "2Pac",
+      "tempo": 85.04,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.679
+    },
+    {
+      "track_id": "5tsho1yIhRDcLGtua06lFb",
+      "track_name": "California Love - Original Mix",
+      "track_artist": "2Pac",
+      "tempo": 91.528,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.841
+    },
+    {
+      "track_id": "7HFl64GKBtPTa5YoW7j4jL",
+      "track_name": "All About U",
+      "track_artist": "2Pac",
+      "tempo": 103.201,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.792
+    },
+    {
+      "track_id": "7pf6YT5CmmQxs6Uz7dABNB",
+      "track_name": "Doggy Dogg World (feat. The Dramatics & Tha Dogg Pound)",
+      "track_artist": "Snoop Dogg",
+      "tempo": 94.188,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.686
+    },
+    {
+      "track_id": "3X414ZlCf5U7pcpIaIcUkT",
+      "track_name": "Flava in Ya Ear",
+      "track_artist": "Craig Mack",
+      "tempo": 90.032,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.541
+    },
+    {
+      "track_id": "1eduDdsjMO7Or4EXnMf2iS",
+      "track_name": "How Do You Want It",
+      "track_artist": "2Pac",
+      "tempo": 92.477,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.84
+    },
+    {
+      "track_id": "3RmKpob8xzv1pzHEQrMJah",
+      "track_name": "Let Me Blow Ya Mind",
+      "track_artist": "Eve",
+      "tempo": 90.032,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.557
+    },
+    {
+      "track_id": "3UYuDTslR35thjQzaVwRMe",
+      "track_name": "Get Down",
+      "track_artist": "Nas",
+      "tempo": 94.387,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.718
+    },
+    {
+      "track_id": "4INDiWSKvqSKDEu7mh8HFz",
+      "track_name": "Mo Money Mo Problems (feat. Puff Daddy & Mase) - 2014 Remaster",
+      "track_artist": "The Notorious B.I.G.",
+      "tempo": 104.536,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.884
+    },
+    {
+      "track_id": "2Ih217RCGAmyQR68Nn7Cqo",
+      "track_name": "You Know How We Do It - Remastered",
+      "track_artist": "Ice Cube",
+      "tempo": 92.869,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.52
+    },
+    {
+      "track_id": "5Ddu4AaN1VaZ1MTg1neCl7",
+      "track_name": "2 Of Amerikaz Most Wanted",
+      "track_artist": "2Pac",
+      "tempo": 99.247,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.904
+    },
+    {
+      "track_id": "0R2FmhqwRokQSAqIelysy7",
+      "track_name": "I'd Rather Fuck You",
+      "track_artist": "N.W.A.",
+      "tempo": 164.223,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.785
+    },
+    {
+      "track_id": "0HOqINudNgQFpg1le5Hnqe",
+      "track_name": "Damn It Feels Good to Be a Gangsta",
+      "track_artist": "Geto Boys",
+      "tempo": 88.902,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.793
+    },
+    {
+      "track_id": "0Bd3oaSitY4a57zlwV9sG6",
+      "track_name": "Notorious Thugs",
+      "track_artist": "The Notorious B.I.G.",
+      "tempo": 154.788,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.738
+    },
+    {
+      "track_id": "4rLpAOk5KVNcqEMK3m6Lje",
+      "track_name": "Ain't No Fun (If the Homies Cant Have None) (feat. Nate Dogg, Warren G & Kurupt)",
+      "track_artist": "Snoop Dogg",
+      "tempo": 100.175,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.798
+    },
+    {
+      "track_id": "2Vpj5colB0MPy3Zg5SITEC",
+      "track_name": "Bow Down",
+      "track_artist": "Westside Connection",
+      "tempo": 92.928,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.458
+    },
+    {
+      "track_id": "63KcYWznO0w3J5wymiT9QK",
+      "track_name": "Indo Smoke",
+      "track_artist": "Mista Grimm",
+      "tempo": 98.836,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.556
+    },
+    {
+      "track_id": "3dbCYM0LJR8tiL0W1XXmpK",
+      "track_name": "Big Poppa - 2007 Remaster",
+      "track_artist": "The Notorious B.I.G.",
+      "tempo": 84.708,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.73
+    },
+    {
+      "track_id": "5G8c5a3ndzhKoEGvYQVa91",
+      "track_name": "My Mind Playin Tricks On Me",
+      "track_artist": "Geto Boys",
+      "tempo": 94.004,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.621
+    },
+    {
+      "track_id": "4oDcVoJb3xYz5RDyBzkRJY",
+      "track_name": "Bury Me A G",
+      "track_artist": "Thug Life",
+      "tempo": 97.995,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.849
+    },
+    {
+      "track_id": "1VvsWao3Tx3QjkWgr6sTaO",
+      "track_name": "Fantastic Voyage",
+      "track_artist": "Coolio",
+      "tempo": 104.653,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.768
+    },
+    {
+      "track_id": "2vytyWClpsahqcL6NibSE3",
+      "track_name": "Gangstas Make The World Go Round",
+      "track_artist": "Westside Connection",
+      "tempo": 180.389,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.575
+    },
+    {
+      "track_id": "5Z01UMMf7V1o0MzF86s6WJ",
+      "track_name": "Lose Yourself - From \"8 Mile\" Soundtrack",
+      "track_artist": "Eminem",
+      "tempo": 171.374,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.744
+    },
+    {
+      "track_id": "3LE6oaTvpfu3nN4t9U0DmJ",
+      "track_name": "Serial Killa (feat. The D.O.C., Tha Dogg Pound & RBX)",
+      "track_artist": "Snoop Dogg",
+      "tempo": 99.468,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.943
+    }
+  ]
+}

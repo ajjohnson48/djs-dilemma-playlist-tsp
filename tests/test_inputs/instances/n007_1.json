@@ -1,0 +1,83 @@
+{
+  "name": "n007_1",
+  "set": "main",
+  "n": 7,
+  "seed": 24000071,
+  "playlist_id": "6BKqPGcrFMy6TczW0R5Vsz",
+  "playlist_name": "Vault: Def Leppard Greatest Hits",
+  "playlist_genre": "rock",
+  "playlist_songs": 16,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4OYSOVUNixTBGRjcIKpne1",
+      "track_name": "Have You Ever Needed Someone So Bad",
+      "track_artist": "Def Leppard",
+      "tempo": 136.792,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.726
+    },
+    {
+      "track_id": "3ybF6Iaia01EbXg5VmxPcb",
+      "track_name": "Armageddon It",
+      "track_artist": "Def Leppard",
+      "tempo": 119.8,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.921
+    },
+    {
+      "track_id": "1aZLIbKEdsyqxyD6iNcrbA",
+      "track_name": "Pour Some Sugar On Me",
+      "track_artist": "Def Leppard",
+      "tempo": 84.989,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.953
+    },
+    {
+      "track_id": "2PFIZFcGry0po3ZfRZkzKc",
+      "track_name": "Hysteria",
+      "track_artist": "Def Leppard",
+      "tempo": 107.01,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.846
+    },
+    {
+      "track_id": "1wv8bYmoqY3TAKKQY3Qn7t",
+      "track_name": "Foolin'",
+      "track_artist": "Def Leppard",
+      "tempo": 113.796,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.787
+    },
+    {
+      "track_id": "11C6xtJLOaKqqMrl9hQwQ0",
+      "track_name": "Let's Get Rocked",
+      "track_artist": "Def Leppard",
+      "tempo": 91.989,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.888
+    },
+    {
+      "track_id": "4eXGF4fOubY0IhWieQ0OoF",
+      "track_name": "Rock Of Ages",
+      "track_artist": "Def Leppard",
+      "tempo": 105.893,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.785
+    }
+  ]
+}

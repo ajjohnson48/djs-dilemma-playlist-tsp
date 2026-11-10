@@ -1,0 +1,193 @@
+{
+  "name": "n018_5",
+  "set": "main",
+  "n": 18,
+  "seed": 24000185,
+  "playlist_id": "1Z1gW89x4MSBjkvVjGg7DQ",
+  "playlist_name": "RAP Gangsta",
+  "playlist_genre": "rap",
+  "playlist_songs": 94,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6JyuJFedEvPmdWQW0PkbGJ",
+      "track_name": "Purple Lamborghini (with Rick Ross)",
+      "track_artist": "Skrillex",
+      "tempo": 147.268,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.899
+    },
+    {
+      "track_id": "0B8QzDH7YWih85V5SEMnyJ",
+      "track_name": "Money Longer",
+      "track_artist": "Lil Uzi Vert",
+      "tempo": 136.173,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.568
+    },
+    {
+      "track_id": "2ExePm1EBdSJkr4Y4Nc50z",
+      "track_name": "Gyalchester",
+      "track_artist": "Drake",
+      "tempo": 131.018,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.391
+    },
+    {
+      "track_id": "50SmHk0eKtiMT8QPt4dJkN",
+      "track_name": "I Do...",
+      "track_artist": "Mustard",
+      "tempo": 100.971,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.777
+    },
+    {
+      "track_id": "0HRSsZiisdMuUrWhzb8ewK",
+      "track_name": "Bout Me (feat. Problem & Iamsu)",
+      "track_artist": "Wiz Khalifa",
+      "tempo": 100.033,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.826
+    },
+    {
+      "track_id": "6sUTGZ7OuabFggXBP62tJK",
+      "track_name": "Milly Rock",
+      "track_artist": "2milly",
+      "tempo": 135.45,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.449
+    },
+    {
+      "track_id": "4W598w0KcHVG5Nwqk0qMpj",
+      "track_name": "Three",
+      "track_artist": "Future",
+      "tempo": 169.025,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.692
+    },
+    {
+      "track_id": "2yUbCEiaolfSMluDo9RMmG",
+      "track_name": "Powerglide (feat. Juicy J)",
+      "track_artist": "Rae Sremmurd",
+      "tempo": 173.953,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.829
+    },
+    {
+      "track_id": "74L0PAlLQe33gbO3Wq1Fe7",
+      "track_name": "Captain (feat. Smokepurpp) - Remix",
+      "track_artist": "Wiz Khalifa",
+      "tempo": 121.93,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.559
+    },
+    {
+      "track_id": "0n2m8ZiQt4Aqcu6IAfPc96",
+      "track_name": "Who Do You Love?",
+      "track_artist": "YG",
+      "tempo": 193.122,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.407
+    },
+    {
+      "track_id": "7oregTERsq3KGexzIqWhqW",
+      "track_name": "Dope",
+      "track_artist": "PashaPG",
+      "tempo": 83.973,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.766
+    },
+    {
+      "track_id": "5JvcHr1w3lwG09rsaqHECe",
+      "track_name": "No Lie",
+      "track_artist": "2 Chainz",
+      "tempo": 131.108,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.665
+    },
+    {
+      "track_id": "0CR60XwKbzgohE3I6NMjlR",
+      "track_name": "Too Many",
+      "track_artist": "Tyga",
+      "tempo": 99.977,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.661
+    },
+    {
+      "track_id": "7givkGZW1cwM8MJYzMd2Na",
+      "track_name": "Ain't No Time",
+      "track_artist": "Future",
+      "tempo": 145.016,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.587
+    },
+    {
+      "track_id": "39qSXklPEyvZRzMwU1yZkg",
+      "track_name": "My Moment (feat. 2 Chainz, Meek Mill and Jeremih)",
+      "track_artist": "DJ Drama",
+      "tempo": 148.063,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.76
+    },
+    {
+      "track_id": "0u695M7KyzXaPIjpEbxOkB",
+      "track_name": "SICKO MODE - Skrillex Remix",
+      "track_artist": "Travis Scott",
+      "tempo": 155.051,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.833
+    },
+    {
+      "track_id": "2jt2WxXMCD4zjACthkJQVE",
+      "track_name": "The Ringer",
+      "track_artist": "Eminem",
+      "tempo": 118.552,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.551
+    },
+    {
+      "track_id": "56AMYGJzxBO6p8v0wEe9de",
+      "track_name": "Hot (Remix) [feat. Gunna and Travis Scott]",
+      "track_artist": "Young Thug",
+      "tempo": 111.983,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.631
+    }
+  ]
+}

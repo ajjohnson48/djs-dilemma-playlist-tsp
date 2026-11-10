@@ -1,0 +1,413 @@
+{
+  "name": "n040_4",
+  "set": "main",
+  "n": 40,
+  "seed": 24000404,
+  "playlist_id": "0t9TeyXE2mWe70JT3YwSoH",
+  "playlist_name": "Oldschool Gangsta Rap 👑",
+  "playlist_genre": "rap",
+  "playlist_songs": 72,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "2XhTVuXI1bQ3CkEY2raQMw",
+      "track_name": "If It Ain't Ruff - Remastered 2002",
+      "track_artist": "N.W.A.",
+      "tempo": 100.039,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.711
+    },
+    {
+      "track_id": "158DIbrVt4YbqNnWyRCS3P",
+      "track_name": "Hate Me Now (feat. Puff Daddy)",
+      "track_artist": "Nas",
+      "tempo": 90.0,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.77
+    },
+    {
+      "track_id": "7CmZmiCqn9xKG3rLnr1GKD",
+      "track_name": "Old Time's Sake",
+      "track_artist": "Eminem",
+      "tempo": 176.047,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.829
+    },
+    {
+      "track_id": "7DCPsy8KEB4mwcvUGqlhzK",
+      "track_name": "California Love",
+      "track_artist": "2Pac",
+      "tempo": 91.647,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.87
+    },
+    {
+      "track_id": "5vBs51lDuNru58PBmWmrDM",
+      "track_name": "Sing For The Moment",
+      "track_artist": "Eminem",
+      "tempo": 163.851,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.812
+    },
+    {
+      "track_id": "1rylJ0VXvhOzLGNm401iaI",
+      "track_name": "Keep Their Heads Ringin'",
+      "track_artist": "Dr. Dre",
+      "tempo": 90.519,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.737
+    },
+    {
+      "track_id": "5zwz05jkQVT68CjUpPwFZe",
+      "track_name": "N.Y. State of Mind",
+      "track_artist": "Nas",
+      "tempo": 84.099,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.91
+    },
+    {
+      "track_id": "3Wyc7M8twhxeyaC51BcQYb",
+      "track_name": "Changes",
+      "track_artist": "2Pac",
+      "tempo": 111.11,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.672
+    },
+    {
+      "track_id": "2eU63GLRBeMOszGRTCEE9E",
+      "track_name": "California Love - Original Version",
+      "track_artist": "2Pac",
+      "tempo": 91.524,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.835
+    },
+    {
+      "track_id": "7aopCwdw4qfpROhF34RGlF",
+      "track_name": "Potential Victims",
+      "track_artist": "Westside Connection",
+      "tempo": 91.012,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.598
+    },
+    {
+      "track_id": "2c7uynLkfT2HVPg8xuXxZp",
+      "track_name": "Bow Down - Edit",
+      "track_artist": "Westside Connection",
+      "tempo": 92.961,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.543
+    },
+    {
+      "track_id": "3u9fHuAtjMY1RW2mZfO4Cf",
+      "track_name": "Gangsta's Paradise (feat. L.V.)",
+      "track_artist": "Coolio",
+      "tempo": 79.955,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.63
+    },
+    {
+      "track_id": "3jFTsobEff1Cz8DlIAisYY",
+      "track_name": "You Know How We Do It - Remastered",
+      "track_artist": "Ice Cube",
+      "tempo": 92.872,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.519
+    },
+    {
+      "track_id": "53BZ6XygAoubR5DU5w38Vq",
+      "track_name": "Real Muthaphuckkin' G's",
+      "track_artist": "Eazy-E",
+      "tempo": 170.51,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.853
+    },
+    {
+      "track_id": "3eGBESLT08agei7veoLLlz",
+      "track_name": "Straight Outta Compton - Extended Mix / Edit",
+      "track_artist": "N.W.A.",
+      "tempo": 102.146,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.947
+    },
+    {
+      "track_id": "47wFMd4PgA5zq5USEGLGpG",
+      "track_name": "The Way I Am",
+      "track_artist": "Eminem",
+      "tempo": 87.317,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.855
+    },
+    {
+      "track_id": "1N9JazWqQEGOtcDfL0IAaK",
+      "track_name": "Window Shopper",
+      "track_artist": "50 Cent",
+      "tempo": 174.199,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.63
+    },
+    {
+      "track_id": "5QFJQXKRRKpEumd5BE8raa",
+      "track_name": "The Watcher",
+      "track_artist": "Dr. Dre",
+      "tempo": 97.565,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.487
+    },
+    {
+      "track_id": "1RjU7UhRICmdFPKxCucLgq",
+      "track_name": "Hell on Earth (Front Lines)",
+      "track_artist": "Mobb Deep",
+      "tempo": 92.039,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.658
+    },
+    {
+      "track_id": "4mSp2FCzwGUN58aurJawQq",
+      "track_name": "Boyz-N-The-Hood",
+      "track_artist": "Eazy-E",
+      "tempo": 87.816,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.654
+    },
+    {
+      "track_id": "6CWiDYxP6pZg2WwYuYg4Ol",
+      "track_name": "Hard Knock Life (Ghetto Anthem)",
+      "track_artist": "JAY-Z",
+      "tempo": 153.932,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.894
+    },
+    {
+      "track_id": "4nOGwuxFp5LIFe2Nj476xH",
+      "track_name": "It Was A Good Day",
+      "track_artist": "Ice Cube",
+      "tempo": 82.383,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.745
+    },
+    {
+      "track_id": "6iGSLWmAj6E4GGnSzLxBJf",
+      "track_name": "The Gangsta, The Killa And The Dope Dealer",
+      "track_artist": "Westside Connection",
+      "tempo": 92.941,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.737
+    },
+    {
+      "track_id": "29VrHhpC5AS9b7XJYDPhqb",
+      "track_name": "Funkdafied",
+      "track_artist": "Da Brat",
+      "tempo": 90.995,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.461
+    },
+    {
+      "track_id": "3ORfa5ilEthp2U0TRcv7kv",
+      "track_name": "Patiently Waiting",
+      "track_artist": "50 Cent",
+      "tempo": 78.985,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.675
+    },
+    {
+      "track_id": "60WcXjimfbhk6T0gj1Eufg",
+      "track_name": "Hate It Or Love It",
+      "track_artist": "The Game",
+      "tempo": 99.998,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.785
+    },
+    {
+      "track_id": "6EElYDYyvvohMNDbYnrvn4",
+      "track_name": "Simon Says",
+      "track_artist": "Pharoahe Monch",
+      "tempo": 93.477,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.916
+    },
+    {
+      "track_id": "5TE1sg1crzw1skiAyRb5Pm",
+      "track_name": "Insane in the Brain",
+      "track_artist": "Cypress Hill",
+      "tempo": 102.233,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.619
+    },
+    {
+      "track_id": "4LujRMTMwAfFKjm45tixHY",
+      "track_name": "Straight Outta Compton",
+      "track_artist": "N.W.A.",
+      "tempo": 102.836,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.935
+    },
+    {
+      "track_id": "2wxO3ZydJTZRi4Bbc02q7i",
+      "track_name": "Smile",
+      "track_artist": "Scarface",
+      "tempo": 77.871,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.402
+    },
+    {
+      "track_id": "13QU1ThhwiGzPfwUFcylxr",
+      "track_name": "Chin Check",
+      "track_artist": "N.W.A.",
+      "tempo": 100.054,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.775
+    },
+    {
+      "track_id": "6a9LBz9XcjkfyDptahGIO5",
+      "track_name": "Real Niggaz Don't Die",
+      "track_artist": "N.W.A.",
+      "tempo": 91.611,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.915
+    },
+    {
+      "track_id": "6lk4Nhg2jo5rAh5EYCBH1e",
+      "track_name": "Nuthin But A G Thang",
+      "track_artist": "Snoop Dogg",
+      "tempo": 94.617,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.713
+    },
+    {
+      "track_id": "20LxTsa6936zOlzTWqoPVt",
+      "track_name": "The Next Episode",
+      "track_artist": "Dr. Dre",
+      "tempo": 95.295,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.891
+    },
+    {
+      "track_id": "63BokRfXSQhEU6Qi2dSJpZ",
+      "track_name": "Mind Playing Tricks on Me",
+      "track_artist": "Geto Boys",
+      "tempo": 93.997,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.512
+    },
+    {
+      "track_id": "2NRQ80uXOLkfNMXsjuBOxB",
+      "track_name": "Gangsta Gangsta",
+      "track_artist": "N.W.A.",
+      "tempo": 98.104,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.698
+    },
+    {
+      "track_id": "0YImOCkIJ2PWhCXaURCZnY",
+      "track_name": "I Know What You Want (feat. Flipmode Squad)",
+      "track_artist": "Busta Rhymes",
+      "tempo": 85.996,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.759
+    },
+    {
+      "track_id": "7nh0HBrSbnmCfAraHcg7vK",
+      "track_name": "Don't Push Me",
+      "track_artist": "50 Cent",
+      "tempo": 170.606,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.782
+    },
+    {
+      "track_id": "2MzLi4EopILqoDTZuLtIzW",
+      "track_name": "Disco Inferno",
+      "track_artist": "50 Cent",
+      "tempo": 96.973,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.564
+    },
+    {
+      "track_id": "7iL6o9tox1zgHpKUfh9vuC",
+      "track_name": "In Da Club",
+      "track_artist": "50 Cent",
+      "tempo": 90.051,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.713
+    }
+  ]
+}

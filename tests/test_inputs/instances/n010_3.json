@@ -1,0 +1,113 @@
+{
+  "name": "n010_3",
+  "set": "main",
+  "n": 10,
+  "seed": 24000103,
+  "playlist_id": "6hIDPF658AhRbxr8HN7OeA",
+  "playlist_name": "Latin Hip Hop & Rap Playlist 2019",
+  "playlist_genre": "latin",
+  "playlist_songs": 25,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "7fODjB7BrQTGqh0hogW6XD",
+      "track_name": "Que Mas Pues - Remix",
+      "track_artist": "Justin Quiles",
+      "tempo": 113.363,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.661
+    },
+    {
+      "track_id": "2XXMDz7SPZ4mSFN1PXfHUy",
+      "track_name": "Cuando Te Besé",
+      "track_artist": "Becky G",
+      "tempo": 100.048,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.732
+    },
+    {
+      "track_id": "3TTragde5roTvwS2caAQOc",
+      "track_name": "Perreito - Remix",
+      "track_artist": "Mariah",
+      "tempo": 180.007,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.701
+    },
+    {
+      "track_id": "2AA1cr6PJYVnZSbocLaTFX",
+      "track_name": "No Es Nada",
+      "track_artist": "Suave",
+      "tempo": 155.043,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.698
+    },
+    {
+      "track_id": "0ReT7m0XSd8CPMednez2jT",
+      "track_name": "Hay Que Celebrar",
+      "track_artist": "Brray",
+      "tempo": 93.035,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.733
+    },
+    {
+      "track_id": "4R8BJggjosTswLxtkw8V7P",
+      "track_name": "No Me Conoce - Remix",
+      "track_artist": "Jhay Cortez",
+      "tempo": 91.973,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.786
+    },
+    {
+      "track_id": "7mFDv6NNIn7Iq5kzMmoTSG",
+      "track_name": "Me da Lo Mismo",
+      "track_artist": "J Alvarez",
+      "tempo": 96.005,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.85
+    },
+    {
+      "track_id": "1RKZvaLj3UPhGjZkaIrFm7",
+      "track_name": "Que Calor (feat. J Balvin & El Alfa)",
+      "track_artist": "Major Lazer",
+      "tempo": 126.037,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.885
+    },
+    {
+      "track_id": "4IYxcqhcFFJ025qfWJeulF",
+      "track_name": "Ella Fuma",
+      "track_artist": "Plan B",
+      "tempo": 171.976,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.729
+    },
+    {
+      "track_id": "5wBk1Z7mndjgTMOQ70lt8J",
+      "track_name": "Date Tu Guille",
+      "track_artist": "Milly",
+      "tempo": 100.047,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.847
+    }
+  ]
+}

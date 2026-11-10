@@ -1,0 +1,7 @@
+# src/ itself needs only NumPy; the rest is for experiments, plots and tests.
+numpy>=1.22
+matplotlib>=3.5
+psutil>=5.9
+pytest>=7.0
+
+# AI Statement: Generative AI (Claude Opus 5.5) was used while making this code

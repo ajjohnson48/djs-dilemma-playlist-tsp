@@ -1,0 +1,223 @@
+{
+  "name": "n021_3",
+  "set": "main",
+  "n": 21,
+  "seed": 24000213,
+  "playlist_id": "37i9dQZF1DXbtuVQL4zoey",
+  "playlist_name": "Sunny Beats",
+  "playlist_genre": "latin",
+  "playlist_songs": 72,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "71RJdfj98rgn9By72ky1hY",
+      "track_name": "Window Weather",
+      "track_artist": "Ed Stockley",
+      "tempo": 84.044,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.393
+    },
+    {
+      "track_id": "3NmwUAsMVQrfSTiJHz0umD",
+      "track_name": "Brick in the Wall",
+      "track_artist": "Guustavv",
+      "tempo": 142.009,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.607
+    },
+    {
+      "track_id": "4G2WtXPgkDl0dnwzoBbBSj",
+      "track_name": "4:20 PM",
+      "track_artist": "Bluedoom",
+      "tempo": 79.997,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.322
+    },
+    {
+      "track_id": "3qThAX1vBbI8ATxS2BP1Oj",
+      "track_name": "Munch",
+      "track_artist": "S-Ilo",
+      "tempo": 79.943,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.429
+    },
+    {
+      "track_id": "2YmI6AC5oNhaAa8mAAd0JA",
+      "track_name": "Watersteps",
+      "track_artist": "Erik Kearing",
+      "tempo": 80.945,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.393
+    },
+    {
+      "track_id": "2ulRjd09lFHVNAiASlhY72",
+      "track_name": "Hainan Paradise",
+      "track_artist": "SINY",
+      "tempo": 78.048,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.443
+    },
+    {
+      "track_id": "11lO14k9p97GWSMdUpjIIF",
+      "track_name": "lovely day",
+      "track_artist": "chinsei",
+      "tempo": 136.087,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.24
+    },
+    {
+      "track_id": "1r5J8bYOWq1Dal5jMQ06WX",
+      "track_name": "Yellow Bird",
+      "track_artist": "Pretty Lights",
+      "tempo": 86.489,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.656
+    },
+    {
+      "track_id": "7y3uqmsAIB03D3gK3IR9It",
+      "track_name": "Sunflower",
+      "track_artist": "Zach Farache",
+      "tempo": 136.96,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.596
+    },
+    {
+      "track_id": "6s9xry4WwV9va0iJXCEJPQ",
+      "track_name": "better days",
+      "track_artist": "sky pedro",
+      "tempo": 157.937,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.315
+    },
+    {
+      "track_id": "1HET5OdOXWBaBES9e4k6ni",
+      "track_name": "Crystal Ship",
+      "track_artist": "soder.",
+      "tempo": 87.024,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.696
+    },
+    {
+      "track_id": "3pryp80305v997WVunOQkY",
+      "track_name": "days like this",
+      "track_artist": "Two Sleepy",
+      "tempo": 87.595,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.569
+    },
+    {
+      "track_id": "4Y7Ti1mRJlqNwjrUoCJhB4",
+      "track_name": "sunrise",
+      "track_artist": "Ymori",
+      "tempo": 89.968,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.523
+    },
+    {
+      "track_id": "6ugrRFZUNIpLiqhLUgC7ix",
+      "track_name": "Flowers",
+      "track_artist": "The Deli",
+      "tempo": 79.987,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.364
+    },
+    {
+      "track_id": "0DvqAXyoA7zRB8wgH0DjRO",
+      "track_name": "Ji-Eun's Sunset",
+      "track_artist": "City Girl",
+      "tempo": 118.021,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.517
+    },
+    {
+      "track_id": "3Yz0NKJA10ZSYN61e89wZG",
+      "track_name": "sweet",
+      "track_artist": "Lunchmoney",
+      "tempo": 79.853,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.383
+    },
+    {
+      "track_id": "5VmL8CrjM82tIGWwum8Cbo",
+      "track_name": "Venice",
+      "track_artist": "Gyvus",
+      "tempo": 95.011,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.561
+    },
+    {
+      "track_id": "4NEIzOoQWNYLglS0iWzfUe",
+      "track_name": "it's a beautiful",
+      "track_artist": "BROCKBEATS",
+      "tempo": 95.056,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.305
+    },
+    {
+      "track_id": "3gGiXmOhMcFZwtsNZKraUc",
+      "track_name": "summer coming",
+      "track_artist": "BROCKBEATS",
+      "tempo": 82.931,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.349
+    },
+    {
+      "track_id": "1On4Zw5nSEJKpGIGSK8QYd",
+      "track_name": "Caffè Mocha",
+      "track_artist": "Jazzinuf",
+      "tempo": 93.997,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.544
+    },
+    {
+      "track_id": "6G0GTbxO22gTCjO3GeNskH",
+      "track_name": "Honeydoo",
+      "track_artist": "Roger Wilco",
+      "tempo": 150.022,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.67
+    }
+  ]
+}

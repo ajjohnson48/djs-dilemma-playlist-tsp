@@ -1,0 +1,813 @@
+{
+  "name": "n080_5",
+  "set": "main",
+  "n": 80,
+  "seed": 24000805,
+  "playlist_id": "6kVFIQBhLT4003iw2WWEv1",
+  "playlist_name": "Musica Italiana 2020 - Playlist Pop & Hip-Hop (Canzoni Italiane 2020)",
+  "playlist_genre": "r&b",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6qrzETcLAmhkNW5PbkwcJI",
+      "track_name": "C'est la vie",
+      "track_artist": "Achille Lauro",
+      "tempo": 73.022,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.51
+    },
+    {
+      "track_id": "00GxbkrW4m1Tac5xySEJ4M",
+      "track_name": "Ti volevo dedicare (feat. J-AX & Boomdabash)",
+      "track_artist": "Rocco Hunt",
+      "tempo": 120.002,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.725
+    },
+    {
+      "track_id": "4SpV49wwekArulAVjEez3i",
+      "track_name": "BRAVI A CADERE - I polmoni",
+      "track_artist": "Marracash",
+      "tempo": 95.005,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.693
+    },
+    {
+      "track_id": "6pDqB2dlzxB2i9Inu4h3wC",
+      "track_name": "Una canzone che non so",
+      "track_artist": "Gazzelle",
+      "tempo": 119.862,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.502
+    },
+    {
+      "track_id": "7fXTNTj6tiyaIvcezY8k5f",
+      "track_name": "Anche Fragile",
+      "track_artist": "Elisa",
+      "tempo": 130.455,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.578
+    },
+    {
+      "track_id": "6YrDRkcDktxgsPcH8x77xm",
+      "track_name": "Ipocondria",
+      "track_artist": "Ultimo",
+      "tempo": 119.99,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.567
+    },
+    {
+      "track_id": "45TJ2v9c74ynHlcMUy9YMc",
+      "track_name": "Ti porto a ballare",
+      "track_artist": "Lebo",
+      "tempo": 95.903,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.746
+    },
+    {
+      "track_id": "18LXrvm337xqvFxpaB9Puj",
+      "track_name": "È sempre bello",
+      "track_artist": "Coez",
+      "tempo": 110.919,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.63
+    },
+    {
+      "track_id": "6yDFQ5pSSYm898mHT9J96d",
+      "track_name": "E Poi Ti Penti",
+      "track_artist": "Alberto Urso",
+      "tempo": 116.349,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.558
+    },
+    {
+      "track_id": "6gaeewGjNiQhWOUkWRSLTa",
+      "track_name": "Una volta ancora (feat. Ana Mena)",
+      "track_artist": "Fred De Palma",
+      "tempo": 124.039,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.638
+    },
+    {
+      "track_id": "58WNXhD8ZmIKaHct6kydTO",
+      "track_name": "Buona (Cattiva) Sorte",
+      "track_artist": "Tiziano Ferro",
+      "tempo": 122.957,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.75
+    },
+    {
+      "track_id": "14lgKkkbNsJl9fItqnEfpV",
+      "track_name": "Arrogante",
+      "track_artist": "Irama",
+      "tempo": 102.009,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.772
+    },
+    {
+      "track_id": "56bezpis8hmuC1MxaVEMH7",
+      "track_name": "Puoi leggerlo solo di sera",
+      "track_artist": "Modà",
+      "tempo": 127.823,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.516
+    },
+    {
+      "track_id": "6bMfEx9nIYsmFjiJl6P9NY",
+      "track_name": "In Mezzo A Questo Inverno",
+      "track_artist": "Tiziano Ferro",
+      "tempo": 124.042,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.532
+    },
+    {
+      "track_id": "4vmOygVwMDClzIlGr6s416",
+      "track_name": "Momenti perfetti",
+      "track_artist": "Giusy Ferreri",
+      "tempo": 178.089,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.891
+    },
+    {
+      "track_id": "23hpOtox5sIuRqVBVVJxsO",
+      "track_name": "Stanza Singola (feat. Tommaso Paradiso)",
+      "track_artist": "Franco126",
+      "tempo": 129.916,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.47
+    },
+    {
+      "track_id": "4V6XEuRKywWL5ke5KfBZeW",
+      "track_name": "Prima Che Diventi Giorno",
+      "track_artist": "Jovanotti",
+      "tempo": 110.028,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.942
+    },
+    {
+      "track_id": "34RaVshrBXIINSVrIzW47P",
+      "track_name": "6 del mattino (feat. Brancar)",
+      "track_artist": "Jake La Furia",
+      "tempo": 127.911,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.768
+    },
+    {
+      "track_id": "1qMx707PFdFXdwLvcUTNz3",
+      "track_name": "Non Avere Paura",
+      "track_artist": "Tommaso Paradiso",
+      "tempo": 104.992,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.678
+    },
+    {
+      "track_id": "2dxky69jKzbtUfA3Hl8Nuo",
+      "track_name": "Soldi",
+      "track_artist": "Mahmood",
+      "tempo": 94.904,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.581
+    },
+    {
+      "track_id": "4bC3PgzOLeqOfluhN3nMpf",
+      "track_name": "Musica che resta",
+      "track_artist": "Il Volo",
+      "tempo": 143.988,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.796
+    },
+    {
+      "track_id": "3tSiJqSOzHrp828XhPXkst",
+      "track_name": "CHEYENNE - feat. Charlie Charles",
+      "track_artist": "Francesca Michielin",
+      "tempo": 105.976,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.568
+    },
+    {
+      "track_id": "1h4AZ86s2CLQ9owJ2CCUtQ",
+      "track_name": "LA MIA ULTIMA STORIA",
+      "track_artist": "AIELLO",
+      "tempo": 74.832,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.431
+    },
+    {
+      "track_id": "2p0qsfmL5oCtpZ72tuMwHN",
+      "track_name": "Quando Fuori Piove",
+      "track_artist": "Ultimo",
+      "tempo": 152.245,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.448
+    },
+    {
+      "track_id": "1SsWRcS4w7tPOjtCy3sXPK",
+      "track_name": "Quelli come me",
+      "track_artist": "Modà",
+      "tempo": 126.001,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.644
+    },
+    {
+      "track_id": "6e75CS2hDy0ABDiO6Lj0wO",
+      "track_name": "Per Le Strade Una Canzone (feat. Luis Fonsi)",
+      "track_artist": "Eros Ramazzotti",
+      "tempo": 93.039,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.875
+    },
+    {
+      "track_id": "2tVNMtgZ2CQpTx7vgcuTkL",
+      "track_name": "Domenica",
+      "track_artist": "Coez",
+      "tempo": 105.997,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.708
+    },
+    {
+      "track_id": "7l56nY7NMP1QDdWvRdJmmg",
+      "track_name": "Vivere Tutte Le Vite - con Carl Brave",
+      "track_artist": "Elisa",
+      "tempo": 171.887,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.639
+    },
+    {
+      "track_id": "6Rg0AJvt1xa4hR2QH2fUhb",
+      "track_name": "Sorriso (Milano Dateo)",
+      "track_artist": "Calcutta",
+      "tempo": 90.994,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.59
+    },
+    {
+      "track_id": "2JbPEAf12Ju2CxSIoZC89d",
+      "track_name": "Tutto Questo Sei Tu",
+      "track_artist": "Ultimo",
+      "tempo": 161.973,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.514
+    },
+    {
+      "track_id": "4QkibOQBBrpdsCgZBpSlgQ",
+      "track_name": "Per Un Milione",
+      "track_artist": "Boomdabash",
+      "tempo": 85.987,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.744
+    },
+    {
+      "track_id": "0IKfkRzt3d1FoNla2dKi1J",
+      "track_name": "Magnifico difetto",
+      "track_artist": "Benji & Fede",
+      "tempo": 81.995,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.521
+    },
+    {
+      "track_id": "524euygKKFWurhvIdSrkg6",
+      "track_name": "I Tuoi Particolari",
+      "track_artist": "Ultimo",
+      "tempo": 135.884,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.588
+    },
+    {
+      "track_id": "09YXhYMYIHZBHVKGEQrSQF",
+      "track_name": "Return To Love",
+      "track_artist": "Andrea Bocelli",
+      "tempo": 127.985,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.434
+    },
+    {
+      "track_id": "4H5arInh2BLVz94mIibTrv",
+      "track_name": "JAMBO",
+      "track_artist": "Takagi & Ketra",
+      "tempo": 129.98,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.777
+    },
+    {
+      "track_id": "3xGD5KhnizETt7KQwxtUAc",
+      "track_name": "Senza Di Me (feat. Venerus & Franco126)",
+      "track_artist": "Gemitaiz",
+      "tempo": 107.282,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.636
+    },
+    {
+      "track_id": "143xRgiJanPo2U5RIZQdqh",
+      "track_name": "Turbococco",
+      "track_artist": "Ghali",
+      "tempo": 94.992,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.871
+    },
+    {
+      "track_id": "3iTpi9Fv1k8cKtUDgMeJpk",
+      "track_name": "Ci siamo capiti male",
+      "track_artist": "Biagio Antonacci",
+      "tempo": 81.967,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.674
+    },
+    {
+      "track_id": "56lD8SmNjspcTYkWp2X7bl",
+      "track_name": "Shukar",
+      "track_artist": "Andra",
+      "tempo": 99.994,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.651
+    },
+    {
+      "track_id": "152P4cHV0NmWOp8Ee4Yqxf",
+      "track_name": "La differenza",
+      "track_artist": "Gianna Nannini",
+      "tempo": 140.324,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.405
+    },
+    {
+      "track_id": "0taheMDGubABEnocamFyT5",
+      "track_name": "Dalla tua parte",
+      "track_artist": "Alessandra Amoroso",
+      "tempo": 82.099,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.764
+    },
+    {
+      "track_id": "2ReQoOCGRsychjlu0bQH1U",
+      "track_name": "Dolceamaro",
+      "track_artist": "Malgioglio",
+      "tempo": 134.962,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.877
+    },
+    {
+      "track_id": "443cnFF139Ql85enXOTWEu",
+      "track_name": "La hit dell'estate",
+      "track_artist": "Shade",
+      "tempo": 119.963,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.834
+    },
+    {
+      "track_id": "0swoHiwTazywpoqiKDUtGQ",
+      "track_name": "La Luna e la Gatta (feat. Tommaso Paradiso, Jovanotti, Calcutta)",
+      "track_artist": "Takagi & Ketra",
+      "tempo": 103.998,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.701
+    },
+    {
+      "track_id": "47LHVzNyaNQvjvhgn2GVYN",
+      "track_name": "A DOMANI PER SEMPRE",
+      "track_artist": "Sofia Tornambene",
+      "tempo": 125.931,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.42
+    },
+    {
+      "track_id": "22wcpWIq8EUqcFoF6wD0gg",
+      "track_name": "Accetto Miracoli",
+      "track_artist": "Tiziano Ferro",
+      "tempo": 78.463,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.434
+    },
+    {
+      "track_id": "5zGZt4xazXtNXhwEAnSWUV",
+      "track_name": "Al di là dell’amore",
+      "track_artist": "Brunori Sas",
+      "tempo": 99.995,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.731
+    },
+    {
+      "track_id": "585ulENUQU7VIopVRL3eks",
+      "track_name": "In questa città",
+      "track_artist": "Max Pezzali",
+      "tempo": 74.857,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.755
+    },
+    {
+      "track_id": "3zX26vtXy3tRbbKPEQTaTD",
+      "track_name": "A chi mi dice",
+      "track_artist": "Il Volo",
+      "tempo": 159.848,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.606
+    },
+    {
+      "track_id": "3jWXXk597CC7e8fT1ElB7I",
+      "track_name": "ARSENICO",
+      "track_artist": "AIELLO",
+      "tempo": 82.022,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.575
+    },
+    {
+      "track_id": "6GLmGfALwjzCaOiHwgfU7g",
+      "track_name": "Ti dedico il silenzio",
+      "track_artist": "Ultimo",
+      "tempo": 80.0,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.443
+    },
+    {
+      "track_id": "5GjGs4VemQDxf9ezVFhT19",
+      "track_name": "Fateme Cantà",
+      "track_artist": "Ultimo",
+      "tempo": 136.208,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.417
+    },
+    {
+      "track_id": "2985JpMNKG1QT5i4RSjehz",
+      "track_name": "MAI (feat. Lele Blade & Fred De Palma)",
+      "track_artist": "Giaime",
+      "tempo": 100.003,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.804
+    },
+    {
+      "track_id": "2qS8NRov7B0s5zhF7wzy46",
+      "track_name": "La Tua Futura Ex Moglie",
+      "track_artist": "Willie Peyote",
+      "tempo": 92.238,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.812
+    },
+    {
+      "track_id": "2aPnpV1hT7l3eP10uSGK6c",
+      "track_name": "Mademoiselle",
+      "track_artist": "Sfera Ebbasta",
+      "tempo": 121.938,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.702
+    },
+    {
+      "track_id": "1MCSc1ZxlwV5muFXKocAnW",
+      "track_name": "Barrio",
+      "track_artist": "Mahmood",
+      "tempo": 122.027,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.702
+    },
+    {
+      "track_id": "6lWKO0d9288UeeOfVBTCo7",
+      "track_name": "Sale (feat. Shari)",
+      "track_artist": "Benji & Fede",
+      "tempo": 99.562,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.563
+    },
+    {
+      "track_id": "2J9TGb5CRT4omfAgnKmXn5",
+      "track_name": "Ostia Lido",
+      "track_artist": "J-AX",
+      "tempo": 108.944,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.786
+    },
+    {
+      "track_id": "57kuq3bJCohw5rUtT5H2gN",
+      "track_name": "Domani vedrai (feat. Gigi)",
+      "track_artist": "Gigi D'Alessio",
+      "tempo": 101.018,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.83
+    },
+    {
+      "track_id": "7EpuQtsCpS4uKGtI1ACa5u",
+      "track_name": "Stupida Allegria",
+      "track_artist": "Emma",
+      "tempo": 102.032,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.868
+    },
+    {
+      "track_id": "5BAJMdCQqax0oBQigQTl5h",
+      "track_name": "Dove e quando",
+      "track_artist": "Benji & Fede",
+      "tempo": 124.998,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.692
+    },
+    {
+      "track_id": "26weKXYQLd1U71iFtNVV6X",
+      "track_name": "Uebe (feat. Boro Boro)",
+      "track_artist": "Fred De Palma",
+      "tempo": 93.948,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.628
+    },
+    {
+      "track_id": "45zJRuzK9e6AO527NOW7Fy",
+      "track_name": "Calipso (with Dardust) (feat. Sfera Ebbasta, Mahmood & Fabri Fibra)",
+      "track_artist": "Charlie Charles",
+      "tempo": 112.029,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.661
+    },
+    {
+      "track_id": "35QutYlXHDefIzlO4GjXjk",
+      "track_name": "Tua Per Sempre",
+      "track_artist": "Elisa",
+      "tempo": 81.621,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.794
+    },
+    {
+      "track_id": "7piIo15vVy3ULGXSpFs5xc",
+      "track_name": "Mambo Salentino",
+      "track_artist": "Boomdabash",
+      "tempo": 100.035,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.662
+    },
+    {
+      "track_id": "0sqbGUEecNagMilnntIsuZ",
+      "track_name": "Il tuo profumo",
+      "track_artist": "Fred De Palma",
+      "tempo": 106.014,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.657
+    },
+    {
+      "track_id": "3EQIkAelrWDtmSe7aM86BL",
+      "track_name": "Los Angeles (feat. Guè Pequeno)",
+      "track_artist": "The Kolors",
+      "tempo": 109.08,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.82
+    },
+    {
+      "track_id": "5Aw0QmDZJZID69ZcTvEzXI",
+      "track_name": "m8nstar",
+      "track_artist": "tha Supreme",
+      "tempo": 164.924,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.758
+    },
+    {
+      "track_id": "70RrIIfbY4OjEdX9xnVr3X",
+      "track_name": "Freedom",
+      "track_artist": "Zucchero",
+      "tempo": 97.981,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.673
+    },
+    {
+      "track_id": "1fxN28h8ytz7g5B4ci0UlE",
+      "track_name": "Vento sulla luna (feat. Rkomi)",
+      "track_artist": "Annalisa",
+      "tempo": 81.959,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.854
+    },
+    {
+      "track_id": "3qBtltssunsFuzn6DxXI0b",
+      "track_name": "Margarita (con Marracash)",
+      "track_artist": "Elodie",
+      "tempo": 95.996,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.668
+    },
+    {
+      "track_id": "3LHhmiUuQtT1UpgXlGOIEH",
+      "track_name": "Can't Do Without Your Love",
+      "track_artist": "Stevie Wonder",
+      "tempo": 122.886,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.659
+    },
+    {
+      "track_id": "1OvoC77TS6iKJecRCaq0hN",
+      "track_name": "La ragazza con il cuore di latta",
+      "track_artist": "Irama",
+      "tempo": 99.939,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.687
+    },
+    {
+      "track_id": "4Z43nMEiOiNeDrqu2BN0JD",
+      "track_name": "La tua canzone",
+      "track_artist": "Coez",
+      "tempo": 179.927,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.776
+    },
+    {
+      "track_id": "0vUhEAJIaTGqBJfDsOZoNt",
+      "track_name": "Pensare Male (con Elodie)",
+      "track_artist": "The Kolors",
+      "tempo": 91.947,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.882
+    },
+    {
+      "track_id": "0iRKVjfQzpr41T3WsU7shl",
+      "track_name": "Lento",
+      "track_artist": "Boro Boro",
+      "tempo": 181.936,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.864
+    },
+    {
+      "track_id": "3jcbK4G7epSetifxuR1bZl",
+      "track_name": "Al Telefono",
+      "track_artist": "Cesare Cremonini",
+      "tempo": 149.887,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.507
+    },
+    {
+      "track_id": "7jkZflOcHyeFz0xzaOZRHw",
+      "track_name": "Siamo",
+      "track_artist": "Eros Ramazzotti",
+      "tempo": 120.07,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.909
+    },
+    {
+      "track_id": "77Gcau9O0kh48tlerpi6rX",
+      "track_name": "Cosa ci ha fatto l'amore",
+      "track_artist": "Nek",
+      "tempo": 82.725,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.534
+    },
+    {
+      "track_id": "7bBIBrSmHvdMlTC7b9p8Vq",
+      "track_name": "Playa",
+      "track_artist": "Baby K",
+      "tempo": 109.904,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.577
+    }
+  ]
+}

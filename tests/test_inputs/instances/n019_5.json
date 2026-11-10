@@ -1,0 +1,203 @@
+{
+  "name": "n019_5",
+  "set": "main",
+  "n": 19,
+  "seed": 24000195,
+  "playlist_id": "37i9dQZF1DWSJHnPb1f0X3",
+  "playlist_name": "Cardio",
+  "playlist_genre": "pop",
+  "playlist_songs": 49,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4IAd7Vdwcc1E86P15tXjca",
+      "track_name": "Only When It Rains",
+      "track_artist": "Frank Walker",
+      "tempo": 109.984,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.724
+    },
+    {
+      "track_id": "0JumfyG7GUshFjxouEXwhw",
+      "track_name": "You Deserve Better - Andrelli Remix",
+      "track_artist": "James Arthur",
+      "tempo": 114.989,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.712
+    },
+    {
+      "track_id": "5ql2mP9FUhB3SgMzv2akuO",
+      "track_name": "Heaven (feat. Veronica)",
+      "track_artist": "Dzeko",
+      "tempo": 127.994,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.882
+    },
+    {
+      "track_id": "2wOVXsIRIoniqipE9I5ZVx",
+      "track_name": "Only Want You - Sam Feldt Remix",
+      "track_artist": "Rita Ora",
+      "tempo": 105.945,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.786
+    },
+    {
+      "track_id": "4Tvw0lweq9l2JPQKFbpbBQ",
+      "track_name": "Better When You're Gone",
+      "track_artist": "David Guetta",
+      "tempo": 127.992,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.795
+    },
+    {
+      "track_id": "4Nu8sEejt46770gDUvFcrF",
+      "track_name": "Tequila - Robin Schulz Remix",
+      "track_artist": "Dan + Shay",
+      "tempo": 122.899,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.836
+    },
+    {
+      "track_id": "2gqzTQEn4g5ly0n5ScdMx0",
+      "track_name": "Love You Forever",
+      "track_artist": "Nicky Romero",
+      "tempo": 127.816,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.698
+    },
+    {
+      "track_id": "7nbVbGjifh0m2fhPYqcI1R",
+      "track_name": "Sweet but Psycho - Morgan Page Dance Remix",
+      "track_artist": "Ava Max",
+      "tempo": 127.959,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.795
+    },
+    {
+      "track_id": "1IjuevPDJ8Sa97wFwQ5j4V",
+      "track_name": "Happier - Frank Walker Remix",
+      "track_artist": "Marshmello",
+      "tempo": 104.998,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.646
+    },
+    {
+      "track_id": "3Mong1BzxMKwTZ0SbfLdcQ",
+      "track_name": "Mama (feat. Ellie Goulding) - Tiësto’s Big Room Remix",
+      "track_artist": "Clean Bandit",
+      "tempo": 125.974,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.95
+    },
+    {
+      "track_id": "5YN0zHycJ0Yxz31A5QsVov",
+      "track_name": "These Are The Times (feat. JRM)",
+      "track_artist": "Martin Garrix",
+      "tempo": 127.033,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.707
+    },
+    {
+      "track_id": "7EHCt2jdVwHp557sfMPosf",
+      "track_name": "Found Love (feat. Lovespeake)",
+      "track_artist": "MOTi",
+      "tempo": 126.056,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.888
+    },
+    {
+      "track_id": "4fK2NU9UyQJV74ZGiSVYsr",
+      "track_name": "Carry On - Nicky Romero Remix",
+      "track_artist": "Kygo",
+      "tempo": 125.655,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.684
+    },
+    {
+      "track_id": "0EdgK7ASb4kfRkW8pVMN02",
+      "track_name": "2 Hearts (feat. Gia Koka)",
+      "track_artist": "Sam Feldt",
+      "tempo": 116.524,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.754
+    },
+    {
+      "track_id": "6dX62wjTHi9F1srVTjV89X",
+      "track_name": "8 Letters - R3HAB Remix",
+      "track_artist": "Why Don't We",
+      "tempo": 103.16,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.708
+    },
+    {
+      "track_id": "19TOAlTFq0NDHvUPQR0tkr",
+      "track_name": "South of the Border (feat. Camila Cabello & Cardi B) - Cheat Codes Remix",
+      "track_artist": "Ed Sheeran",
+      "tempo": 114.054,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.766
+    },
+    {
+      "track_id": "2pMntGuRgHAHVtrpC6kgGy",
+      "track_name": "Don't Give Up On Me",
+      "track_artist": "Andy Grammer",
+      "tempo": 121.445,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.766
+    },
+    {
+      "track_id": "1k08GK7ox8SDmEMvn81TwU",
+      "track_name": "Can We Pretend (feat. Cash Cash) - Sigala Remix",
+      "track_artist": "P!nk",
+      "tempo": 124.972,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.879
+    },
+    {
+      "track_id": "14sOS5L36385FJ3OL8hew4",
+      "track_name": "Happy Now",
+      "track_artist": "Kygo",
+      "tempo": 117.999,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.575
+    }
+  ]
+}

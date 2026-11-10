@@ -1,0 +1,193 @@
+{
+  "name": "n018_4",
+  "set": "main",
+  "n": 18,
+  "seed": 24000184,
+  "playlist_id": "1lSdljPk8zcAdXVMUduDia",
+  "playlist_name": "Hands Up‏‏​​   ‍",
+  "playlist_genre": "edm",
+  "playlist_songs": 99,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "3AIhMz45wSABZwDlncsG0N",
+      "track_name": "Do You Want",
+      "track_artist": "Pitchback",
+      "tempo": 129.948,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.926
+    },
+    {
+      "track_id": "6Un7ZG5lDClgNoNNapCoDX",
+      "track_name": "Savage Mode",
+      "track_artist": "KAZZANOVA",
+      "tempo": 150.01,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.969
+    },
+    {
+      "track_id": "58ctD8HaEUXJkdv7TTsmG8",
+      "track_name": "Dreamer - Nicky Romero Remix",
+      "track_artist": "Martin Garrix",
+      "tempo": 124.332,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.751
+    },
+    {
+      "track_id": "1uWqDjZATn502optPrBt4S",
+      "track_name": "Faded - Dash Berlin Remix",
+      "track_artist": "Alan Walker",
+      "tempo": 127.984,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.915
+    },
+    {
+      "track_id": "185KiwRpwjqe52jyaRUBFn",
+      "track_name": "Ruled the World",
+      "track_artist": "Hogland",
+      "tempo": 127.995,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.729
+    },
+    {
+      "track_id": "0JGxsfTrLhkhGCJKdLvyuL",
+      "track_name": "Put EM Up",
+      "track_artist": "W&W",
+      "tempo": 102.113,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.942
+    },
+    {
+      "track_id": "4rPNlXjFSkaZF1tnjdV04C",
+      "track_name": "Play - B2A, Anklebreaker & Tungevaag Remix",
+      "track_artist": "K-391",
+      "tempo": 148.702,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.834
+    },
+    {
+      "track_id": "5EwwwdsQfKI8ZnFG93j5Zu",
+      "track_name": "Forever",
+      "track_artist": "Martin Garrix",
+      "tempo": 127.983,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.898
+    },
+    {
+      "track_id": "0Pu2P5Jp0kSA95eqZ3jkb8",
+      "track_name": "Take Off",
+      "track_artist": "Erlandsson",
+      "tempo": 128.009,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.639
+    },
+    {
+      "track_id": "4YxbqoVD8uMYOJbxlNfRlS",
+      "track_name": "Primer",
+      "track_artist": "DubVision",
+      "tempo": 127.994,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.864
+    },
+    {
+      "track_id": "2yAOaUhMCX7irO3N1ygHs4",
+      "track_name": "Part Eight",
+      "track_artist": "Paul Kalkbrenner",
+      "tempo": 127.022,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.64
+    },
+    {
+      "track_id": "3wSrPtJpnGaUC2hOmJy0BV",
+      "track_name": "Beast (All as One)",
+      "track_artist": "Dimitri Vegas & Like Mike",
+      "tempo": 135.24,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.985
+    },
+    {
+      "track_id": "389MC596K4IN35zaHAyuYz",
+      "track_name": "Scared To Be Lonely - Brooks Remix",
+      "track_artist": "Martin Garrix",
+      "tempo": 127.991,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.796
+    },
+    {
+      "track_id": "0rCuRc07y6l1kPYj0JSRg5",
+      "track_name": "Angels - Radio Edit",
+      "track_artist": "Vicetone",
+      "tempo": 128.023,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.845
+    },
+    {
+      "track_id": "30VTJiTxEheAaHW4jayPW3",
+      "track_name": "What Is Love 2016 - Dimitri Vegas & Like Mike Remix",
+      "track_artist": "Lost Frequencies",
+      "tempo": 128.058,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.907
+    },
+    {
+      "track_id": "25ZBQm6D2CPdc36Ftlz69r",
+      "track_name": "Can't Go Home (feat. Adam Lambert) - Crystal Lake Radio Edit",
+      "track_artist": "Steve Aoki",
+      "tempo": 127.992,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.767
+    },
+    {
+      "track_id": "07zLmWhKSWvJ6ZRdv5L9kE",
+      "track_name": "I Need You (feat. Olaf Blackwood) - DubVision Remix",
+      "track_artist": "Armin van Buuren",
+      "tempo": 117.09,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.828
+    },
+    {
+      "track_id": "5gyAm7BgB0d0I4RPK1zcn2",
+      "track_name": "Infinity 2018 - Klaas Remix Edit",
+      "track_artist": "Sean Finn",
+      "tempo": 128.127,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.924
+    }
+  ]
+}

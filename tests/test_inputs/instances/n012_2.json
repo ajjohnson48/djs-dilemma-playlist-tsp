@@ -1,0 +1,133 @@
+{
+  "name": "n012_2",
+  "set": "main",
+  "n": 12,
+  "seed": 24000122,
+  "playlist_id": "37i9dQZF1DWZ1FUX6sM67g",
+  "playlist_name": "Punto Tropical",
+  "playlist_genre": "latin",
+  "playlist_songs": 43,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4es8O2QvvT1YwjU2xyjMJC",
+      "track_name": "Me Hubieras Dicho",
+      "track_artist": "Yiyo Sarante",
+      "tempo": 114.006,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.588
+    },
+    {
+      "track_id": "1aV0ZqbXNmODdF2MqLD8Av",
+      "track_name": "Pa Los Files",
+      "track_artist": "Osmani Garcia \"La Voz\"",
+      "tempo": 164.011,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.714
+    },
+    {
+      "track_id": "0A2g7e4FUHJ5YJq83uyLRF",
+      "track_name": "Hookah & Sheridan's (Bachata Version)",
+      "track_artist": "DJ Khalid",
+      "tempo": 110.039,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.638
+    },
+    {
+      "track_id": "0UnJphaDGpljP59lXRMaiE",
+      "track_name": "Lámpara Pa' Mis Pies",
+      "track_artist": "Juan Luis Guerra 4.40",
+      "tempo": 134.97,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.878
+    },
+    {
+      "track_id": "3vmVl9pPrBthxN5VpfnCev",
+      "track_name": "Corazón Con Candado",
+      "track_artist": "Raulin Rodriguez",
+      "tempo": 130.08,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.934
+    },
+    {
+      "track_id": "5g6OSIl8pr5SVpK3Pl94yQ",
+      "track_name": "Me Quedaré Contigo",
+      "track_artist": "El Micha",
+      "tempo": 92.12,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.527
+    },
+    {
+      "track_id": "0TgbqQpWj06HsIREGbJoOi",
+      "track_name": "Salsa Pa' Olvidar las Penas (feat. Gilberto Santa Rosa)",
+      "track_artist": "Víctor Manuelle",
+      "tempo": 108.564,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.888
+    },
+    {
+      "track_id": "734vYzX6YKgSDHzXuLQJmg",
+      "track_name": "Dale Vieja Dale",
+      "track_artist": "Toño Rosario",
+      "tempo": 165.364,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.951
+    },
+    {
+      "track_id": "1fVK9eG4r7r8RFlkqIcqSA",
+      "track_name": "Mi Canción Perdida",
+      "track_artist": "Daniel Santacruz",
+      "tempo": 128.019,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.742
+    },
+    {
+      "track_id": "5ErnvqMFGlEl3AZdazIiLw",
+      "track_name": "La China Medina",
+      "track_artist": "Rubén Blades",
+      "tempo": 112.004,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.908
+    },
+    {
+      "track_id": "1VYdx50j4dHw3fca2EpNNx",
+      "track_name": "Si Te Atreves - Canción Original De La Película \"Los Japón\"",
+      "track_artist": "Juan Magán",
+      "tempo": 179.761,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.652
+    },
+    {
+      "track_id": "6qhihuZN2R90pvpeaVP8qo",
+      "track_name": "Bien Chevere",
+      "track_artist": "Ilegales",
+      "tempo": 125.009,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.957
+    }
+  ]
+}

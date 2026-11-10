@@ -1,0 +1,73 @@
+{
+  "name": "n006_5",
+  "set": "main",
+  "n": 6,
+  "seed": 24000065,
+  "playlist_id": "7EPbNmUW9nkRplDLSN9te4",
+  "playlist_name": "VidaLoca - Latin / Raggaeton / Hip Hop ©",
+  "playlist_genre": "latin",
+  "playlist_songs": 60,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0LQ1J0BCzA2qnAgp9MkkNE",
+      "track_name": "MALA",
+      "track_artist": "6ix9ine",
+      "tempo": 100.006,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.825
+    },
+    {
+      "track_id": "0F0Y6RxLpOo86HMFmShOMF",
+      "track_name": "Win",
+      "track_artist": "Stefflon Don",
+      "tempo": 64.558,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.727
+    },
+    {
+      "track_id": "7kxYYjOYRO8HamP4RKBhJ0",
+      "track_name": "Si No Te Quiere",
+      "track_artist": "Ozuna",
+      "tempo": 92.012,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.899
+    },
+    {
+      "track_id": "6NprDUe0yiLIVGgcnFGgtq",
+      "track_name": "Pem Pem",
+      "track_artist": "Elettra Lamborghini",
+      "tempo": 99.023,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.891
+    },
+    {
+      "track_id": "47mrfHUAdb0VOa3yanb66k",
+      "track_name": "Demasiado Loca",
+      "track_artist": "Sak Noel",
+      "tempo": 106.059,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.932
+    },
+    {
+      "track_id": "6SYSu569pfYdkDT9A5lZqi",
+      "track_name": "CUIDAO POR AHÍ",
+      "track_artist": "J Balvin",
+      "tempo": 90.98,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.813
+    }
+  ]
+}

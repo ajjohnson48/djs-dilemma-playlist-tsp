@@ -1,0 +1,263 @@
+{
+  "name": "n025_4",
+  "set": "main",
+  "n": 25,
+  "seed": 24000254,
+  "playlist_id": "56dbowk1V5ycS5jW7DSvi5",
+  "playlist_name": "Blues Rock",
+  "playlist_genre": "rock",
+  "playlist_songs": 59,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6s0NHplywwr1IjnQpUpWJk",
+      "track_name": "Bad To The Bone",
+      "track_artist": "George Thorogood & The Destroyers",
+      "tempo": 149.229,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.727
+    },
+    {
+      "track_id": "5sKEMQmbR2QKn3xXs9KVTk",
+      "track_name": "Oh No",
+      "track_artist": "Goodbye June",
+      "tempo": 133.104,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.978
+    },
+    {
+      "track_id": "1hMFIOaHdvpWK7XI80Wx4d",
+      "track_name": "Tennessee Whiskey",
+      "track_artist": "Chris Stapleton",
+      "tempo": 50.454,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.375
+    },
+    {
+      "track_id": "3xRzUblYGZhVs52fMjii7R",
+      "track_name": "Off The Ground",
+      "track_artist": "The Record Company",
+      "tempo": 92.15,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.696
+    },
+    {
+      "track_id": "3yI282DoIJyERd0vGukMoB",
+      "track_name": "Fortunate Son",
+      "track_artist": "Creedence Clearwater Revival",
+      "tempo": 132.709,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.669
+    },
+    {
+      "track_id": "5c5a2Ptu8eyIpljhQHjIqk",
+      "track_name": "Ain't No Rest For The Wicked - Original Version",
+      "track_artist": "Cage The Elephant",
+      "tempo": 156.014,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.914
+    },
+    {
+      "track_id": "47aeY6IupdZAkLVoe5atUB",
+      "track_name": "Run Like The River",
+      "track_artist": "Vintage Trouble",
+      "tempo": 126.059,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.944
+    },
+    {
+      "track_id": "7oy11oZXWxwRYn5DUxk0oW",
+      "track_name": "One Bourbon, One Scotch, One Beer",
+      "track_artist": "John Lee Hooker",
+      "tempo": 124.68,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.56
+    },
+    {
+      "track_id": "66afTtzrwCnkeUvoZsWqHX",
+      "track_name": "Heavy Is the Head",
+      "track_artist": "Zac Brown Band",
+      "tempo": 171.066,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.926
+    },
+    {
+      "track_id": "4OQjzsqsnSy4YPB9yaRh0f",
+      "track_name": "I Can't Quit You Baby - 2014 Remaster",
+      "track_artist": "Led Zeppelin",
+      "tempo": 78.196,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.452
+    },
+    {
+      "track_id": "6bxqVA0hflgfiVxdBcs7KY",
+      "track_name": "Runnin' Down A Dream",
+      "track_artist": "Tom Petty and the Heartbreakers",
+      "tempo": 169.798,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.966
+    },
+    {
+      "track_id": "3bre1AeDLj7UFDj3VO12Tb",
+      "track_name": "Black Snake",
+      "track_artist": "Black Joe Lewis & The Honeybears",
+      "tempo": 104.694,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.711
+    },
+    {
+      "track_id": "4dSHIPkmOqNMG3pE5O6vPn",
+      "track_name": "Open My Eyes",
+      "track_artist": "Rival Sons",
+      "tempo": 148.643,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.896
+    },
+    {
+      "track_id": "2KHuxWSwK8fB1zZSL1pECV",
+      "track_name": "I Need Never Get Old",
+      "track_artist": "Nathaniel Rateliff & The Night Sweats",
+      "tempo": 135.088,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.74
+    },
+    {
+      "track_id": "1LKGxJ4AVGDXTFBNOe0804",
+      "track_name": "Head On",
+      "track_artist": "Jamestown Revival",
+      "tempo": 77.472,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.729
+    },
+    {
+      "track_id": "0NWPxcsf5vdjdiFUI8NgkP",
+      "track_name": "Hey Joe",
+      "track_artist": "Jimi Hendrix",
+      "tempo": 169.492,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.768
+    },
+    {
+      "track_id": "5RfhUFcQBeonzqLRhU8gvK",
+      "track_name": "Midnight Rider",
+      "track_artist": "The Allman Brothers Band",
+      "tempo": 189.139,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.535
+    },
+    {
+      "track_id": "2I3CLotxmAz4SgJDU9yFjl",
+      "track_name": "Tighten Up",
+      "track_artist": "The Black Keys",
+      "tempo": 108.952,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.708
+    },
+    {
+      "track_id": "4GHF75LwRT2Hsv9z3ZXpM8",
+      "track_name": "Johnny B. Goode",
+      "track_artist": "Chuck Berry",
+      "tempo": 167.841,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.871
+    },
+    {
+      "track_id": "4YJHaGo3uS2LqLjNz0ubTQ",
+      "track_name": "Don't Know What It Means",
+      "track_artist": "Tedeschi Trucks Band",
+      "tempo": 91.661,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.623
+    },
+    {
+      "track_id": "0RQubSwJFQaAHxKC5HQfFb",
+      "track_name": "Turns To Gold",
+      "track_artist": "Jimi Charles Moody",
+      "tempo": 77.47,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.869
+    },
+    {
+      "track_id": "6HqWcIutC3Bwk6awM1jnGP",
+      "track_name": "Elephant",
+      "track_artist": "Tame Impala",
+      "tempo": 123.069,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.555
+    },
+    {
+      "track_id": "0fUeXvuwXDKRNqvrxveHWF",
+      "track_name": "Travelin' Man",
+      "track_artist": "Albert King",
+      "tempo": 102.17,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.758
+    },
+    {
+      "track_id": "1SBfo3rRQiP9RnBvgtk0hF",
+      "track_name": "Talk to Me Baby",
+      "track_artist": "Elmore James",
+      "tempo": 106.514,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.749
+    },
+    {
+      "track_id": "10XGiS6tt8eNJg2HeXVQEJ",
+      "track_name": "I Own You",
+      "track_artist": "Mick Flannery",
+      "tempo": 141.969,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.721
+    }
+  ]
+}

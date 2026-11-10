@@ -1,0 +1,233 @@
+{
+  "name": "n022_3",
+  "set": "main",
+  "n": 22,
+  "seed": 24000223,
+  "playlist_id": "2ji5tRQVfnhaX1w9FhmSzk",
+  "playlist_name": "Todo Éxitos",
+  "playlist_genre": "pop",
+  "playlist_songs": 60,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5w9c2J52mkdntKOmRLeM2m",
+      "track_name": "Con Calma",
+      "track_artist": "Daddy Yankee",
+      "tempo": 93.989,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.86
+    },
+    {
+      "track_id": "7qEHsqek33rTcFNT9PFqLf",
+      "track_name": "Someone You Loved",
+      "track_artist": "Lewis Capaldi",
+      "tempo": 109.891,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.405
+    },
+    {
+      "track_id": "671sG3ETDxC3L6qcGIrHRM",
+      "track_name": "A Dónde Vamos",
+      "track_artist": "Morat",
+      "tempo": 149.029,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.608
+    },
+    {
+      "track_id": "7FIWs0pqAYbP91WWM0vlTQ",
+      "track_name": "Godzilla (feat. Juice WRLD)",
+      "track_artist": "Eminem",
+      "tempo": 165.995,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.745
+    },
+    {
+      "track_id": "3jbT1Y5MoPwEIpZndDDwVq",
+      "track_name": "Adicto (with Anuel AA & Ozuna)",
+      "track_artist": "Tainy",
+      "tempo": 80.002,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.836
+    },
+    {
+      "track_id": "7bsqRe39lKOYX45FZpzP9o",
+      "track_name": "Fuera De Mi Mente",
+      "track_artist": "Lérica",
+      "tempo": 93.994,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.94
+    },
+    {
+      "track_id": "5O3uMYHZpppwOrAglPoydO",
+      "track_name": "Mama No",
+      "track_artist": "Pablo López",
+      "tempo": 80.061,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.517
+    },
+    {
+      "track_id": "3ZCTVFBt2Brf31RLEnCkWJ",
+      "track_name": "everything i wanted",
+      "track_artist": "Billie Eilish",
+      "tempo": 120.006,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.225
+    },
+    {
+      "track_id": "1c0hsvHLELX6y8qymnpLKL",
+      "track_name": "Soltera - Remix",
+      "track_artist": "Lunay",
+      "tempo": 92.016,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.783
+    },
+    {
+      "track_id": "4piZ5m1vZGDkfyHga5U97m",
+      "track_name": "Hookah",
+      "track_artist": "Bad Gyal",
+      "tempo": 103.973,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.579
+    },
+    {
+      "track_id": "57vxBYXtHMk6H1aD29V7PU",
+      "track_name": "Heartless",
+      "track_artist": "The Weeknd",
+      "tempo": 169.954,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.75
+    },
+    {
+      "track_id": "2g2N78BH9x4iAzeSvjG7dU",
+      "track_name": "All I Want For Christmas Is You",
+      "track_artist": "Mariah Carey",
+      "tempo": 150.031,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.889
+    },
+    {
+      "track_id": "1CPAiHBpTTtHPAlOcVWIwT",
+      "track_name": "LUNA",
+      "track_artist": "Lola Indigo",
+      "tempo": 94.075,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.744
+    },
+    {
+      "track_id": "6uW0PIRcyZLvkoonm763xD",
+      "track_name": "Contando Lunares (feat. Cruz Cafuné)",
+      "track_artist": "Don Patricio",
+      "tempo": 105.935,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.523
+    },
+    {
+      "track_id": "3cphb8kdsjElYR7r5icK3H",
+      "track_name": "Nice To Meet Ya",
+      "track_artist": "Niall Horan",
+      "tempo": 109.034,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.841
+    },
+    {
+      "track_id": "6RyuoOJXNzlVWpfC5xQyeI",
+      "track_name": "Alocao (With Bad Gyal)",
+      "track_artist": "Omar Montes",
+      "tempo": 178.005,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.752
+    },
+    {
+      "track_id": "4punHldq7Jfx0Plu7SdjQ0",
+      "track_name": "Pegamos Tela",
+      "track_artist": "Lérica",
+      "tempo": 169.999,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.857
+    },
+    {
+      "track_id": "4wNIkl5XGiAACjFBlDWuSd",
+      "track_name": "What A Man Gotta Do",
+      "track_artist": "Jonas Brothers",
+      "tempo": 113.015,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.708
+    },
+    {
+      "track_id": "3dWpRjCmaHbroNahuSeX11",
+      "track_name": "Rebota - Remix",
+      "track_artist": "Guaynaa",
+      "tempo": 90.025,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.857
+    },
+    {
+      "track_id": "3i9UVldZOE0aD0JnyfAZZ0",
+      "track_name": "Lover (Remix) [feat. Shawn Mendes]",
+      "track_artist": "Taylor Swift",
+      "tempo": 205.272,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.603
+    },
+    {
+      "track_id": "4VginDwYTP2eaHJzO0QMjG",
+      "track_name": "Circles",
+      "track_artist": "Post Malone",
+      "tempo": 120.003,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.758
+    },
+    {
+      "track_id": "7IzbHY75UhGztauT7U5eKb",
+      "track_name": "Lola Bunny",
+      "track_artist": "Lola Indigo",
+      "tempo": 94.987,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.899
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "n011_3",
+  "set": "main",
+  "n": 11,
+  "seed": 24000113,
+  "playlist_id": "6MQeEHHDs6HQkN5Dlj3oKo",
+  "playlist_name": "indie poptimism🕺🏻",
+  "playlist_genre": "pop",
+  "playlist_songs": 80,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4yI3HpbSFSgFZtJP2kDe5m",
+      "track_name": "Look At Her Now",
+      "track_artist": "Selena Gomez",
+      "tempo": 154.355,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.564
+    },
+    {
+      "track_id": "26ZX2JrAb8AFbr8FFfAsO7",
+      "track_name": "sex",
+      "track_artist": "EDEN",
+      "tempo": 103.391,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.521
+    },
+    {
+      "track_id": "421leiR6jKlH5KDdwLYrOs",
+      "track_name": "Dance Monkey",
+      "track_artist": "Tones and I",
+      "tempo": 98.074,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.592
+    },
+    {
+      "track_id": "06HUJRcD0t95ogCb2pMQJF",
+      "track_name": "Golden Years - M-Phazes Remix",
+      "track_artist": "Ruel",
+      "tempo": 110.065,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.559
+    },
+    {
+      "track_id": "6yARPLK0PV4heEyh7pVMGz",
+      "track_name": "Part Of Me",
+      "track_artist": "Katy Perry",
+      "tempo": 130.01,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.922
+    },
+    {
+      "track_id": "54l9GJGQ1UCFKe2tzt1Vxt",
+      "track_name": "Only You (with Little Mix)",
+      "track_artist": "Cheat Codes",
+      "tempo": 108.05,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.74
+    },
+    {
+      "track_id": "322tcqPhma7F6hfCeLisx0",
+      "track_name": "fuck, i'm lonely (with Anne-Marie) - from “13 Reasons Why: Season 3”",
+      "track_artist": "Lauv",
+      "tempo": 95.016,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.558
+    },
+    {
+      "track_id": "2RSHsoi04658QL5xgQVov3",
+      "track_name": "Bad Liar",
+      "track_artist": "Imagine Dragons",
+      "tempo": 177.913,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.637
+    },
+    {
+      "track_id": "0TK2YIli7K1leLovkQiNik",
+      "track_name": "Señorita",
+      "track_artist": "Shawn Mendes",
+      "tempo": 116.947,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.54
+    },
+    {
+      "track_id": "0uUNN1nSoUx1A4fkDCWDQ7",
+      "track_name": "So Am I",
+      "track_artist": "Ava Max",
+      "tempo": 130.089,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.656
+    },
+    {
+      "track_id": "3JJYIoJ5FyY9E0DGjr7SXF",
+      "track_name": "Enemies",
+      "track_artist": "Lauv",
+      "tempo": 126.025,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.693
+    }
+  ]
+}

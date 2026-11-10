@@ -1,0 +1,5 @@
+# The experiment CSVs are written by Python's csv module with CRLF line endings.
+# Keep them byte-for-byte on every platform (no line-ending conversion).
+*.csv -text
+
+# AI Statement: Generative AI (Claude Opus 5.5) was used while making this code

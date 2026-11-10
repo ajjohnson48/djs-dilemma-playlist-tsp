@@ -1,0 +1,513 @@
+{
+  "name": "n050_3",
+  "set": "main",
+  "n": 50,
+  "seed": 24000503,
+  "playlist_id": "37i9dQZF1DWWr5uieiPUVM",
+  "playlist_name": "Trapperz Brasil",
+  "playlist_genre": "rap",
+  "playlist_songs": 60,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5kuUOpHZlZjL8b7HXkxRsm",
+      "track_name": "Luxúria",
+      "track_artist": "Xamã",
+      "tempo": 140.075,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.564
+    },
+    {
+      "track_id": "2pkiYFWrja3oTlTwDaTypd",
+      "track_name": "Rockstar",
+      "track_artist": "Jovem Dex",
+      "tempo": 141.018,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.644
+    },
+    {
+      "track_id": "1PuQBTDZ6WntifoXDrUXRg",
+      "track_name": "Money",
+      "track_artist": "Jovem Dex",
+      "tempo": 103.995,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.805
+    },
+    {
+      "track_id": "3vG5tTQZsAPTDqMiXFhKJy",
+      "track_name": "Avião",
+      "track_artist": "MC Caverinha",
+      "tempo": 100.018,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.418
+    },
+    {
+      "track_id": "0yNT55PxVoLMHb75JaF2s0",
+      "track_name": "Na Onda",
+      "track_artist": "Orochi",
+      "tempo": 86.488,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.454
+    },
+    {
+      "track_id": "5cijUS3npQh4PSZzyT7Fng",
+      "track_name": "Jogo Virou",
+      "track_artist": "Cacife Clandestino",
+      "tempo": 134.894,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.649
+    },
+    {
+      "track_id": "3AB0wf9nh9lDanoFRcKHKB",
+      "track_name": "Sucesso Na Vida",
+      "track_artist": "Choice",
+      "tempo": 131.95,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.567
+    },
+    {
+      "track_id": "2hgfeYKzJIaUlrhk6oP3wc",
+      "track_name": "Bailão",
+      "track_artist": "Meno Tody",
+      "tempo": 147.046,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.572
+    },
+    {
+      "track_id": "3HOlhweyZyyD8QSTZjI63I",
+      "track_name": "Sommelier",
+      "track_artist": "Sidoka",
+      "tempo": 134.918,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.739
+    },
+    {
+      "track_id": "5GILvZyGhTZ9z39AdIsB57",
+      "track_name": "Bad Bad Bad",
+      "track_artist": "Kalli",
+      "tempo": 120.978,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.447
+    },
+    {
+      "track_id": "7sTOV05i0Qtyn4sLOUvlc4",
+      "track_name": "Multiplica",
+      "track_artist": "Meno Tody",
+      "tempo": 83.037,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.551
+    },
+    {
+      "track_id": "17rF54WvGGqPVxDheq8PP8",
+      "track_name": "Mantém",
+      "track_artist": "WIU",
+      "tempo": 129.983,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.765
+    },
+    {
+      "track_id": "3TTWvQKBMt1SfsPHSnHJTS",
+      "track_name": "Chega de Falar de Ice",
+      "track_artist": "Leozin",
+      "tempo": 129.824,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.464
+    },
+    {
+      "track_id": "5uMrI6S3YpzJ6xjS6h8oVX",
+      "track_name": "Pipe",
+      "track_artist": "MC Igu",
+      "tempo": 125.017,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.178
+    },
+    {
+      "track_id": "3MkdA6vwF0ifRl86yzTlJW",
+      "track_name": "Kenny G",
+      "track_artist": "Matuê",
+      "tempo": 72.573,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.767
+    },
+    {
+      "track_id": "4ESkG5iVSKtUANJK0NPz1w",
+      "track_name": "10K",
+      "track_artist": "Raffa Moreira",
+      "tempo": 148.008,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.427
+    },
+    {
+      "track_id": "2aRdz1goHRuJ2FkDw3vpVX",
+      "track_name": "Anos Luz",
+      "track_artist": "Matuê",
+      "tempo": 109.817,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.498
+    },
+    {
+      "track_id": "4CPhkF6SboNZoZfjgaEYME",
+      "track_name": "Irmão DQbrada!",
+      "track_artist": "Costa Gold",
+      "tempo": 133.93,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.758
+    },
+    {
+      "track_id": "62vwXXITnuKIaCabwWXyhm",
+      "track_name": "Jovem Tralha",
+      "track_artist": "Felp 22",
+      "tempo": 135.924,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.699
+    },
+    {
+      "track_id": "6TLHo63Z3wqHkW6adVeEwZ",
+      "track_name": "Plaqtudum",
+      "track_artist": "Recayd Mob",
+      "tempo": 122.023,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.74
+    },
+    {
+      "track_id": "0lfiCykYr1kvnZyZxGN0rB",
+      "track_name": "Brisadão Na Dela",
+      "track_artist": "Xang",
+      "tempo": 115.055,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.523
+    },
+    {
+      "track_id": "12x8BhnvB1W4uk3VEHOXqa",
+      "track_name": "Fácil",
+      "track_artist": "Krawk",
+      "tempo": 135.017,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.42
+    },
+    {
+      "track_id": "61vDGoB9k3ximR5YNzjmBc",
+      "track_name": "Surtada",
+      "track_artist": "Neo Beats",
+      "tempo": 77.044,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.468
+    },
+    {
+      "track_id": "7jl65cMmrserp2QNDhifOC",
+      "track_name": "Petalaz",
+      "track_artist": "Sidoka",
+      "tempo": 133.958,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.62
+    },
+    {
+      "track_id": "3hCzQ8c7PCcPfa9qe95ITg",
+      "track_name": "Tipo Gta",
+      "track_artist": "MC Caverinha",
+      "tempo": 130.034,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.412
+    },
+    {
+      "track_id": "3CgZi8DMUftJHK6WL2gKc1",
+      "track_name": "Um Pedido",
+      "track_artist": "Hungria Hip Hop",
+      "tempo": 139.996,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.57
+    },
+    {
+      "track_id": "1DdEU9f7uXklMx6Dm0Mdwq",
+      "track_name": "Acende o Isqueiro",
+      "track_artist": "Orochi",
+      "tempo": 112.988,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.565
+    },
+    {
+      "track_id": "7fO8Ok3rByqDqGc0MmBsj9",
+      "track_name": "Porsche",
+      "track_artist": "Jovem Dex",
+      "tempo": 123.959,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.437
+    },
+    {
+      "track_id": "563yuGweEqRVQtjfsDVRyK",
+      "track_name": "Não Me Sinto Mal Mais",
+      "track_artist": "Sidoka",
+      "tempo": 126.027,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.665
+    },
+    {
+      "track_id": "2WVhK2P0nqOIs9eERV7j80",
+      "track_name": "Novo Drip",
+      "track_artist": "Recayd Mob",
+      "tempo": 130.031,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.252
+    },
+    {
+      "track_id": "4RJyGUzds4e11hAFJmavOY",
+      "track_name": "Nicole Bahls",
+      "track_artist": "MC Igu",
+      "tempo": 130.053,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.718
+    },
+    {
+      "track_id": "5pFmgdBYYVWFWgMi03jl69",
+      "track_name": "Espanha",
+      "track_artist": "Sidoka",
+      "tempo": 114.931,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.645
+    },
+    {
+      "track_id": "3bcduSxypEUxlM5UawQ3kD",
+      "track_name": "Mitsubishi",
+      "track_artist": "Orochi",
+      "tempo": 110.02,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.57
+    },
+    {
+      "track_id": "6eK68flOp1XqQtbWohsdNE",
+      "track_name": "Sessão do Descarrego",
+      "track_artist": "Filipe Ret",
+      "tempo": 121.047,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.681
+    },
+    {
+      "track_id": "0JM7QnigP9A1jijogNpun0",
+      "track_name": "Dababy",
+      "track_artist": "Dfideliz",
+      "tempo": 149.98,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.795
+    },
+    {
+      "track_id": "7mtGQwe1XBh3A9BgVainvb",
+      "track_name": "Baby Hair",
+      "track_artist": "Recayd Mob",
+      "tempo": 132.948,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.846
+    },
+    {
+      "track_id": "3IoMFT989cZDnmv8ubiUY2",
+      "track_name": "Com a Mala",
+      "track_artist": "Costa Gold",
+      "tempo": 136.84,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.78
+    },
+    {
+      "track_id": "1PZUD6jjtYsOUC9vDjdJHK",
+      "track_name": "American Pie",
+      "track_artist": "Xamã",
+      "tempo": 130.002,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.468
+    },
+    {
+      "track_id": "4qqT68UURRP6lPHiI9TApM",
+      "track_name": "Scotch",
+      "track_artist": "Sidoka",
+      "tempo": 129.954,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.667
+    },
+    {
+      "track_id": "5ttl4eMRPuixvadA3JRNHD",
+      "track_name": "Preto Rico",
+      "track_artist": "Dfideliz",
+      "tempo": 116.988,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.387
+    },
+    {
+      "track_id": "2G7vVF2QPQtlnQ7EQntij8",
+      "track_name": "Kallidade",
+      "track_artist": "Kalli",
+      "tempo": 100.036,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.483
+    },
+    {
+      "track_id": "29UavGPcPDfUp1w4P1BXYV",
+      "track_name": "Cabelinho Disfarçado",
+      "track_artist": "Bonde R300",
+      "tempo": 132.086,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.598
+    },
+    {
+      "track_id": "7MPQNyAX02uIEQCRsC4sgc",
+      "track_name": "Banco",
+      "track_artist": "Matuê",
+      "tempo": 165.879,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.715
+    },
+    {
+      "track_id": "0TlPl8HWxUNFWNEtxB7Ou0",
+      "track_name": "Marginais Trap #1",
+      "track_artist": "Marginal Supply",
+      "tempo": 129.953,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.612
+    },
+    {
+      "track_id": "2WEni6RxGtoWaask5A6Kok",
+      "track_name": "Flutuo",
+      "track_artist": "Leozin",
+      "tempo": 75.987,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.554
+    },
+    {
+      "track_id": "26NEo4Ar57Ph1daWpZX4ke",
+      "track_name": "Love And Choppa",
+      "track_artist": "NGC Daddy",
+      "tempo": 130.077,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.513
+    },
+    {
+      "track_id": "4aAtZsGjzdMfWSKh5DM4sI",
+      "track_name": "Kylie Jenner",
+      "track_artist": "Derek",
+      "tempo": 140.018,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.666
+    },
+    {
+      "track_id": "0kTCZWErCBvYrM9CNjQaRT",
+      "track_name": "Rock N' Roll",
+      "track_artist": "Dfideliz",
+      "tempo": 132.031,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.422
+    },
+    {
+      "track_id": "6nc3d5wRTTzkZo29kZRr5r",
+      "track_name": "Balão",
+      "track_artist": "Orochi",
+      "tempo": 116.654,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.571
+    },
+    {
+      "track_id": "0RiKAq1SfF6rfYcWpjB2T5",
+      "track_name": "Primeiro Milhão",
+      "track_artist": "Hungria Hip Hop",
+      "tempo": 130.043,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.516
+    }
+  ]
+}

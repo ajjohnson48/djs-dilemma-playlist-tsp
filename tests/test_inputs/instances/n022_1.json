@@ -1,0 +1,233 @@
+{
+  "name": "n022_1",
+  "set": "main",
+  "n": 22,
+  "seed": 24000221,
+  "playlist_id": "6hIDPF658AhRbxr8HN7OeA",
+  "playlist_name": "Latin Hip Hop & Rap Playlist 2019",
+  "playlist_genre": "latin",
+  "playlist_songs": 25,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "3TTragde5roTvwS2caAQOc",
+      "track_name": "Perreito - Remix",
+      "track_artist": "Mariah",
+      "tempo": 180.007,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.701
+    },
+    {
+      "track_id": "0ReT7m0XSd8CPMednez2jT",
+      "track_name": "Hay Que Celebrar",
+      "track_artist": "Brray",
+      "tempo": 93.035,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.733
+    },
+    {
+      "track_id": "0GrGfs8ldZRWOrksG5uraH",
+      "track_name": "Vuelva A Ver - Remix",
+      "track_artist": "Dalex",
+      "tempo": 159.872,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.592
+    },
+    {
+      "track_id": "7fODjB7BrQTGqh0hogW6XD",
+      "track_name": "Que Mas Pues - Remix",
+      "track_artist": "Justin Quiles",
+      "tempo": 113.363,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.661
+    },
+    {
+      "track_id": "4vCAzANUWDE24URV6wQ4ra",
+      "track_name": "Otra Noche en Miami",
+      "track_artist": "Bad Bunny",
+      "tempo": 88.661,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.646
+    },
+    {
+      "track_id": "5wBk1Z7mndjgTMOQ70lt8J",
+      "track_name": "Date Tu Guille",
+      "track_artist": "Milly",
+      "tempo": 100.047,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.847
+    },
+    {
+      "track_id": "1RijmOnza5p9CzaFKr8W1Y",
+      "track_name": "Soy Peor - Remix",
+      "track_artist": "Bad Bunny",
+      "tempo": 115.991,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.457
+    },
+    {
+      "track_id": "1RKZvaLj3UPhGjZkaIrFm7",
+      "track_name": "Que Calor (feat. J Balvin & El Alfa)",
+      "track_artist": "Major Lazer",
+      "tempo": 126.037,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.885
+    },
+    {
+      "track_id": "3dWpRjCmaHbroNahuSeX11",
+      "track_name": "Rebota - Remix",
+      "track_artist": "Guaynaa",
+      "tempo": 90.025,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.857
+    },
+    {
+      "track_id": "0r9d60ZYPAlFHq8qnUtkXN",
+      "track_name": "Madura (feat. Bad Bunny)",
+      "track_artist": "Cosculluela",
+      "tempo": 88.029,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.555
+    },
+    {
+      "track_id": "4lzxJ4jCuFDXXGkE1LmpKR",
+      "track_name": "Verte Ir",
+      "track_artist": "DJ Luian",
+      "tempo": 95.982,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.647
+    },
+    {
+      "track_id": "64kNRze29YqCFzFEpQCaHQ",
+      "track_name": "Rasta Barbie (Remix)",
+      "track_artist": "Gigolo Y La Exce",
+      "tempo": 90.879,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.676
+    },
+    {
+      "track_id": "0I6syWcqSUsZ3sXJEOIGsj",
+      "track_name": "Ráptame",
+      "track_artist": "Reik",
+      "tempo": 183.965,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.743
+    },
+    {
+      "track_id": "0bCPJsVGDxPYwQMDZMi4NW",
+      "track_name": "Estamos Arriba",
+      "track_artist": "Bad Bunny",
+      "tempo": 149.839,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.818
+    },
+    {
+      "track_id": "4TwIbmabI2R5XUhqptk6Ev",
+      "track_name": "Good Vibes",
+      "track_artist": "Fuego",
+      "tempo": 100.04,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.63
+    },
+    {
+      "track_id": "71pEiUWwfDFiRO6RmFpnBf",
+      "track_name": "MOJAITA",
+      "track_artist": "J Balvin",
+      "tempo": 172.069,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.842
+    },
+    {
+      "track_id": "1LiN0Z98FkR1t0m8KmLcAH",
+      "track_name": "Amanece",
+      "track_artist": "Anuel AA",
+      "tempo": 94.039,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.631
+    },
+    {
+      "track_id": "2AA1cr6PJYVnZSbocLaTFX",
+      "track_name": "No Es Nada",
+      "track_artist": "Suave",
+      "tempo": 155.043,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.698
+    },
+    {
+      "track_id": "7mFDv6NNIn7Iq5kzMmoTSG",
+      "track_name": "Me da Lo Mismo",
+      "track_artist": "J Alvarez",
+      "tempo": 96.005,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.85
+    },
+    {
+      "track_id": "25ZAibhr3bdlMCLmubZDVt",
+      "track_name": "QUE PRETENDES",
+      "track_artist": "J Balvin",
+      "tempo": 92.603,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.791
+    },
+    {
+      "track_id": "5KbBGUpIZd6gVFUU8tqYiQ",
+      "track_name": "Si Se Da",
+      "track_artist": "Myke Towers",
+      "tempo": 93.977,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.71
+    },
+    {
+      "track_id": "4IYxcqhcFFJ025qfWJeulF",
+      "track_name": "Ella Fuma",
+      "track_artist": "Plan B",
+      "tempo": 171.976,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.729
+    }
+  ]
+}

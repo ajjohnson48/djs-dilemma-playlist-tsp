@@ -1,0 +1,213 @@
+{
+  "name": "n020_2",
+  "set": "main",
+  "n": 20,
+  "seed": 24000202,
+  "playlist_id": "5GA8GDo7RQC3JEanT81B3g",
+  "playlist_name": "GANGSTA Rap",
+  "playlist_genre": "rap",
+  "playlist_songs": 93,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "2Qp0C3AWVnsh9BdanL2Hkx",
+      "track_name": "Dreh's wie 'ne 8",
+      "track_artist": "Gzuz",
+      "tempo": 95.916,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.762
+    },
+    {
+      "track_id": "1jaVHAdoEONRCrcNvRtCFY",
+      "track_name": "Vorankommen",
+      "track_artist": "Luciano",
+      "tempo": 102.964,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.486
+    },
+    {
+      "track_id": "0qZi89Oud7EwqxoVF038Pn",
+      "track_name": "Is' mir egal",
+      "track_artist": "Hanybal",
+      "tempo": 89.828,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.741
+    },
+    {
+      "track_id": "137VK6DhNh2f6qhx1CaQ4g",
+      "track_name": "Umsatzfixiert",
+      "track_artist": "Capital Bra",
+      "tempo": 96.896,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.682
+    },
+    {
+      "track_id": "0U0Rk6KwSKt0tOrtB4FmA7",
+      "track_name": "MS Siskat",
+      "track_artist": "AJÉ",
+      "tempo": 123.916,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.489
+    },
+    {
+      "track_id": "5sHSDi9HNoHT2pXNd61Pw6",
+      "track_name": "Gangsta Rap",
+      "track_artist": "LX & Maxwell",
+      "tempo": 127.685,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.797
+    },
+    {
+      "track_id": "6WCggwf8lwufz9ZoIVggJn",
+      "track_name": "Hol'mir dein Cousin",
+      "track_artist": "Zuna",
+      "tempo": 126.016,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.692
+    },
+    {
+      "track_id": "68cje2NtCyi0iRqFkdzjwq",
+      "track_name": "Dieses Boot",
+      "track_artist": "Gzuz",
+      "tempo": 98.316,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.817
+    },
+    {
+      "track_id": "5OdBi3RisDymZXw0oEr8xV",
+      "track_name": "Best Friends (feat. Bushido)",
+      "track_artist": "Ali Bumaye",
+      "tempo": 84.698,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.707
+    },
+    {
+      "track_id": "0RtlVbd43hv2XWgygGRDPz",
+      "track_name": "Ready to Die",
+      "track_artist": "18 Karat",
+      "tempo": 95.151,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.782
+    },
+    {
+      "track_id": "3x7Wt94A0GV4Kv4igBF5lJ",
+      "track_name": "Bankster",
+      "track_artist": "AK Ausserkontrolle",
+      "tempo": 143.942,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.779
+    },
+    {
+      "track_id": "7JDyBLjOijEpNJGXn3F7MN",
+      "track_name": "Bossaura - Remastered",
+      "track_artist": "Kollegah",
+      "tempo": 88.037,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.785
+    },
+    {
+      "track_id": "7AlBO4BbMo2MYwpqIwLNGJ",
+      "track_name": "Stress mit Grund (feat. Bushido & Haftbefehl)",
+      "track_artist": "Shindy",
+      "tempo": 134.07,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.836
+    },
+    {
+      "track_id": "4eWjRezM47ITKWpB5r2jVv",
+      "track_name": "Mit Dem Kopf Durch Die Wand",
+      "track_artist": "187 Strassenbande",
+      "tempo": 86.801,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.616
+    },
+    {
+      "track_id": "0EBgUmVGz4bWLyOw19y81z",
+      "track_name": "Saftige Schluhas",
+      "track_artist": "Olexesh",
+      "tempo": 159.974,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.901
+    },
+    {
+      "track_id": "24QLjRdXiJdhuzzaXg9mqK",
+      "track_name": "Patte fließt",
+      "track_artist": "Azet",
+      "tempo": 92.851,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.685
+    },
+    {
+      "track_id": "5daPTPtcS7LZMDRVPbOZwo",
+      "track_name": "Komm ins Cafe 2 (feat. Farid Bang)",
+      "track_artist": "18 Karat",
+      "tempo": 89.465,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.756
+    },
+    {
+      "track_id": "1j9Ps8QdrngyB0RzFK1Qwc",
+      "track_name": "Wahre Begebenheiten (feat. AK Ausserkontrolle)",
+      "track_artist": "18 Karat",
+      "tempo": 185.974,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.711
+    },
+    {
+      "track_id": "4f8AcONRDFSTj0eanWITR1",
+      "track_name": "Knast Oder Tod (remix feat. Dardan)",
+      "track_artist": "Nate57",
+      "tempo": 141.08,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.652
+    },
+    {
+      "track_id": "2wpM3OKjVNtvZz56nEWrHH",
+      "track_name": "Königsaura",
+      "track_artist": "Kollegah",
+      "tempo": 92.831,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.863
+    }
+  ]
+}

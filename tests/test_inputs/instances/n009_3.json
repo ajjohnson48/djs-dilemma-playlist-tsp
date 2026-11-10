@@ -1,0 +1,103 @@
+{
+  "name": "n009_3",
+  "set": "main",
+  "n": 9,
+  "seed": 24000093,
+  "playlist_id": "0y8MUle9Lf8VDNjPsskzJB",
+  "playlist_name": "Rock Ballads 80s 90s | Best Rock Love Songs 80's 90's Music Hits",
+  "playlist_genre": "rock",
+  "playlist_songs": 49,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4LFwNJWoj74Yd71fIr1W8x",
+      "track_name": "Right Here Waiting",
+      "track_artist": "Richard Marx",
+      "tempo": 177.679,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.252
+    },
+    {
+      "track_id": "3TL3pr5KVEp2zhhgZKQhZc",
+      "track_name": "To Be With You",
+      "track_artist": "Mr. Big",
+      "tempo": 83.644,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.391
+    },
+    {
+      "track_id": "3SoNMDkQr86wqib28yaBI7",
+      "track_name": "Love Bites",
+      "track_artist": "Def Leppard",
+      "tempo": 131.297,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.828
+    },
+    {
+      "track_id": "6BsbglI7wMq8AXxBqqPzmt",
+      "track_name": "Here I Go Again on My Own",
+      "track_artist": "Ken Clayton",
+      "tempo": 86.989,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.698
+    },
+    {
+      "track_id": "5kaiM7WaSYPybvKqEpN1zM",
+      "track_name": "Don't Stop Believing",
+      "track_artist": "Soul&Roll",
+      "tempo": 126.979,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.576
+    },
+    {
+      "track_id": "6KGXbG5wEb6WlIFAGKDQh0",
+      "track_name": "Still Loving You",
+      "track_artist": "Scorpions",
+      "tempo": 103.773,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.588
+    },
+    {
+      "track_id": "6DHv5Uiag2uDDgyytTThkZ",
+      "track_name": "Time After Time",
+      "track_artist": "Carla Tous",
+      "tempo": 129.967,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.467
+    },
+    {
+      "track_id": "4C8qZRxrteBY9F8r2oZrV3",
+      "track_name": "You're All I Need",
+      "track_artist": "White Lion",
+      "tempo": 117.53,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.514
+    },
+    {
+      "track_id": "15MJ5NThPjj6xhPcts8MiY",
+      "track_name": "Take My Breath Away - Love Theme from \"Top Gun\"",
+      "track_artist": "Berlin",
+      "tempo": 95.769,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.719
+    }
+  ]
+}

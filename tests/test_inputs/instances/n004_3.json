@@ -1,0 +1,53 @@
+{
+  "name": "n004_3",
+  "set": "main",
+  "n": 4,
+  "seed": 24000043,
+  "playlist_id": "37i9dQZF1DX6TIU4D13lOY",
+  "playlist_name": "Soft Rock Drive",
+  "playlist_genre": "rock",
+  "playlist_songs": 79,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4M0m4FUdc4wD2guhUHogLF",
+      "track_name": "Sharing The Night Together",
+      "track_artist": "Dr. Hook",
+      "tempo": 76.923,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.686
+    },
+    {
+      "track_id": "5RgFlk1fcClZd0Y4SGYhqH",
+      "track_name": "She's Always a Woman",
+      "track_artist": "Billy Joel",
+      "tempo": 176.631,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.324
+    },
+    {
+      "track_id": "2ySmDfSawPEwvjDOxUQvnq",
+      "track_name": "Oh Lori",
+      "track_artist": "Alessi Brothers",
+      "tempo": 135.166,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.289
+    },
+    {
+      "track_id": "2GORop0i2cyx8C0A3JzL44",
+      "track_name": "Dance with Me",
+      "track_artist": "Orleans",
+      "tempo": 98.485,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.392
+    }
+  ]
+}

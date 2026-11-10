@@ -1,0 +1,143 @@
+{
+  "name": "n013_2",
+  "set": "main",
+  "n": 13,
+  "seed": 24000132,
+  "playlist_id": "0dAbaJtkS9st5o0cBe1Zcu",
+  "playlist_name": "Muse Radio - (Uprising, Starlight, Supermassive Black Hole, Madness)",
+  "playlist_genre": "rock",
+  "playlist_songs": 42,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5wq8wceQvaFlOZovDtfr0j",
+      "track_name": "Sunburn",
+      "track_artist": "Muse",
+      "tempo": 93.02,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.905
+    },
+    {
+      "track_id": "1244xKUG27TnmQhUJlo3gU",
+      "track_name": "Reapers",
+      "track_artist": "Muse",
+      "tempo": 95.866,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.892
+    },
+    {
+      "track_id": "0lP4HYLmvowOKdsQ7CVkuq",
+      "track_name": "The Kill",
+      "track_artist": "Thirty Seconds To Mars",
+      "tempo": 183.035,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.912
+    },
+    {
+      "track_id": "20j7B6mL9gnNvG3ic6Vwh5",
+      "track_name": "Hate To Say I Told You So",
+      "track_artist": "The Hives",
+      "tempo": 135.826,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.931
+    },
+    {
+      "track_id": "3Sg4TiUcWtEHGuuNxOG0X0",
+      "track_name": "Autumn",
+      "track_artist": "Day Felice",
+      "tempo": 118.495,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.684
+    },
+    {
+      "track_id": "3skn2lauGk7Dx6bVIt5DVj",
+      "track_name": "Starlight",
+      "track_artist": "Muse",
+      "tempo": 121.61,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.874
+    },
+    {
+      "track_id": "6EIG6z3kmWu3aOzLAHHWV5",
+      "track_name": "Grayscale",
+      "track_artist": "Travel With The Sun",
+      "tempo": 134.92,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.795
+    },
+    {
+      "track_id": "20I8RduZC2PWMWTDCZuuAN",
+      "track_name": "Take Me Out",
+      "track_artist": "Franz Ferdinand",
+      "tempo": 104.561,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.663
+    },
+    {
+      "track_id": "5eSllZgRWCIJsDTAqFRwQw",
+      "track_name": "Coffee and TV",
+      "track_artist": "Blur",
+      "tempo": 121.604,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.743
+    },
+    {
+      "track_id": "2fAIfPLrPUTW1AmJRR428Q",
+      "track_name": "Ruby",
+      "track_artist": "Kaiser Chiefs",
+      "tempo": 93.416,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.939
+    },
+    {
+      "track_id": "5YXr4AGfUQpLSxtFSsKUh6",
+      "track_name": "Map of the Problematique",
+      "track_artist": "Muse",
+      "tempo": 125.04,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.959
+    },
+    {
+      "track_id": "0It6VJoMAare1zdV2wxqZq",
+      "track_name": "Undisclosed Desires",
+      "track_artist": "Muse",
+      "tempo": 115.997,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.585
+    },
+    {
+      "track_id": "6gAnYT3Eh3uEQJbfGbXjnm",
+      "track_name": "Shine a Light",
+      "track_artist": "Travel With The Sun",
+      "tempo": 107.721,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.535
+    }
+  ]
+}

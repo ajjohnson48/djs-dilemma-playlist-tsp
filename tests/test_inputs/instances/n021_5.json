@@ -1,0 +1,223 @@
+{
+  "name": "n021_5",
+  "set": "main",
+  "n": 21,
+  "seed": 24000215,
+  "playlist_id": "2bOjjgN1S3Gqd8vSMyafvJ",
+  "playlist_name": "②⓪①⑨ mixed",
+  "playlist_genre": "rock",
+  "playlist_songs": 85,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5rgy6ghBq1eRApCkeUdJXf",
+      "track_name": "We Are Young (feat. Janelle Monáe)",
+      "track_artist": "fun.",
+      "tempo": 184.086,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.638
+    },
+    {
+      "track_id": "5GKVcvTgnFYtfh25qKQtRg",
+      "track_name": "One Way Trigger",
+      "track_artist": "The Strokes",
+      "tempo": 95.996,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.942
+    },
+    {
+      "track_id": "5Ss6DqCldgTmIo6BekVOJT",
+      "track_name": "You Say I'm in Love",
+      "track_artist": "Banes World",
+      "tempo": 140.028,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.285
+    },
+    {
+      "track_id": "3GSMdtJphymHEsR8K9jT5Q",
+      "track_name": "Locos",
+      "track_artist": "León Larregui",
+      "tempo": 112.019,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.646
+    },
+    {
+      "track_id": "3CRDbSIZ4r5MsZ0YwxuEkn",
+      "track_name": "Stressed Out",
+      "track_artist": "Twenty One Pilots",
+      "tempo": 169.977,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.637
+    },
+    {
+      "track_id": "69VE5kmfqG4dJSkrB1OtCI",
+      "track_name": "Doing All Right - ...Revisited",
+      "track_artist": "Smile",
+      "tempo": 95.384,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.453
+    },
+    {
+      "track_id": "7i9763l5SSfOnqZ35VOcfy",
+      "track_name": "Heavydirtysoul",
+      "track_artist": "Twenty One Pilots",
+      "tempo": 129.989,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.873
+    },
+    {
+      "track_id": "6kdCN6gTWLcLxmLXoUcwuI",
+      "track_name": "Eres",
+      "track_artist": "Café Tacvba",
+      "tempo": 149.988,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.732
+    },
+    {
+      "track_id": "4uvjOKsp7mSjrDhWdkLPBY",
+      "track_name": "I Think We're Alone Now",
+      "track_artist": "Tiffany",
+      "tempo": 130.519,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.723
+    },
+    {
+      "track_id": "1p4rYrxjVkj6v2eMzRhLfA",
+      "track_name": "Arrullo De Estrellas",
+      "track_artist": "Zoé",
+      "tempo": 81.503,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.764
+    },
+    {
+      "track_id": "4oMaBqivBDg7ID3EHtydeX",
+      "track_name": "Soñé",
+      "track_artist": "Zoé",
+      "tempo": 89.992,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.806
+    },
+    {
+      "track_id": "17XvbAd3K1GOjWy5uQvK2U",
+      "track_name": "Baby",
+      "track_artist": "Devendra Banhart",
+      "tempo": 102.02,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.325
+    },
+    {
+      "track_id": "0LEIjyWS7ByxvVKEIlg4mH",
+      "track_name": "I Don't Wanna Lose You Tonight",
+      "track_artist": "Brian Dunne",
+      "tempo": 106.362,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.271
+    },
+    {
+      "track_id": "7r7HYGxvCIXzHicl5DGIxM",
+      "track_name": "You Might Be Sleeping",
+      "track_artist": "Jakob Ogawa",
+      "tempo": 92.602,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.561
+    },
+    {
+      "track_id": "66PRDvzBHhbcdbc4T4mrZY",
+      "track_name": "Los Malaventurados No Lloran",
+      "track_artist": "PXNDX",
+      "tempo": 172.054,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.897
+    },
+    {
+      "track_id": "5wv2XK6ms7KBBVDD1cOwlx",
+      "track_name": "Cool with You",
+      "track_artist": "Her's",
+      "tempo": 106.986,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.62
+    },
+    {
+      "track_id": "3zksbXteOCeSusJ5Xltr3t",
+      "track_name": "Bubble Gum",
+      "track_artist": "Clairo",
+      "tempo": 207.97,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.0167
+    },
+    {
+      "track_id": "6hFHsQWB7HdVrSe7efRR82",
+      "track_name": "Como te extraño mi amor",
+      "track_artist": "Café Tacvba",
+      "tempo": 124.725,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.759
+    },
+    {
+      "track_id": "0mAGeks6ns4FZWBPkjD9HR",
+      "track_name": "La Mujer Perfecta",
+      "track_artist": "KURT",
+      "tempo": 155.11,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.488
+    },
+    {
+      "track_id": "0ZK8TGOsngrstVPsnrHbK1",
+      "track_name": "Peach Pit",
+      "track_artist": "Peach Pit",
+      "tempo": 123.969,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.804
+    },
+    {
+      "track_id": "7aJjhQlplwtUS7emsLIEWC",
+      "track_name": "Believe In Me",
+      "track_artist": "Lenny Kravitz",
+      "tempo": 120.038,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.65
+    }
+  ]
+}

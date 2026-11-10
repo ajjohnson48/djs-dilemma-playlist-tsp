@@ -1,0 +1,173 @@
+{
+  "name": "n016_3",
+  "set": "main",
+  "n": 16,
+  "seed": 24000163,
+  "playlist_id": "6RLvj5OnEuPzI1P02KwnzK",
+  "playlist_name": "New Jack City",
+  "playlist_genre": "r&b",
+  "playlist_songs": 56,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "76LIYXBETh3PyHoNUufycb",
+      "track_name": "The Floor",
+      "track_artist": "Johnny Gill",
+      "tempo": 115.577,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.838
+    },
+    {
+      "track_id": "1VvsWao3Tx3QjkWgr6sTaO",
+      "track_name": "Fantastic Voyage",
+      "track_artist": "Coolio",
+      "tempo": 104.653,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.768
+    },
+    {
+      "track_id": "1KONmY3enP3r3nIPQidWAy",
+      "track_name": "Now That We Found Love",
+      "track_artist": "Heavy D & The Boyz",
+      "tempo": 119.955,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.697
+    },
+    {
+      "track_id": "0u4kWPHGLCnNhV1OlDxvpD",
+      "track_name": "Rub You The Right Way - J.G. Classic",
+      "track_artist": "Johnny Gill",
+      "tempo": 111.599,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.961
+    },
+    {
+      "track_id": "3zaXjodcrXLPj6Z8Wm3txR",
+      "track_name": "Humpin' Around",
+      "track_artist": "Bobby Brown",
+      "tempo": 109.903,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.85
+    },
+    {
+      "track_id": "15YDVoPwMNTZOLGW7cT0gA",
+      "track_name": "Live and Learn",
+      "track_artist": "Joe Public",
+      "tempo": 106.649,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.964
+    },
+    {
+      "track_id": "6qXqKNpWw3wtWuEkqm8Ljd",
+      "track_name": "My Fantasy",
+      "track_artist": "Teddy Riley",
+      "tempo": 113.325,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.977
+    },
+    {
+      "track_id": "2EI8uljBPaI23VUr2tv4eS",
+      "track_name": "Jam",
+      "track_artist": "Michael Jackson",
+      "tempo": 116.273,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.96
+    },
+    {
+      "track_id": "4j1Bk0BEIGCF9hR7cSwl9d",
+      "track_name": "Candy Rain",
+      "track_artist": "Soul For Real",
+      "tempo": 188.269,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.699
+    },
+    {
+      "track_id": "058LC5qOG4VDaa4scqYc6v",
+      "track_name": "Motownphilly",
+      "track_artist": "Boyz II Men",
+      "tempo": 114.173,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.942
+    },
+    {
+      "track_id": "0t414ewhjcIiuPVF3QECz2",
+      "track_name": "If",
+      "track_artist": "Janet Jackson",
+      "tempo": 105.575,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.976
+    },
+    {
+      "track_id": "6dEs3CH2goHCTR6XCTctVd",
+      "track_name": "Hey Mr. D.J.",
+      "track_artist": "Zhané",
+      "tempo": 101.309,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.56
+    },
+    {
+      "track_id": "7ITAOjCWbkl2MQcBoPSBzC",
+      "track_name": "Stone Cold Gentleman - Extended Club Mix",
+      "track_artist": "Ralph Tresvant",
+      "tempo": 105.551,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.771
+    },
+    {
+      "track_id": "3an1aoJKoBXJKoIfdDbVwf",
+      "track_name": "Do Me!",
+      "track_artist": "Bell Biv DeVoe",
+      "tempo": 107.823,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.772
+    },
+    {
+      "track_id": "4jnFqNWeJCeCRHc4HCdxfd",
+      "track_name": "Remember the Time",
+      "track_artist": "Michael Jackson",
+      "tempo": 108.002,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.921
+    },
+    {
+      "track_id": "0e3dpXiKdTHRNXZHdfM2JM",
+      "track_name": "Playground",
+      "track_artist": "Another Bad Creation",
+      "tempo": 110.491,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.774
+    }
+  ]
+}

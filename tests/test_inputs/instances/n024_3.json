@@ -1,0 +1,253 @@
+{
+  "name": "n024_3",
+  "set": "main",
+  "n": 24,
+  "seed": 24000243,
+  "playlist_id": "4Gc9TFxlqmoe50m9Yy78ei",
+  "playlist_name": "Top Urban Underground",
+  "playlist_genre": "r&b",
+  "playlist_songs": 47,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6cEN20oV48UUxNDhhoS2XV",
+      "track_name": "2 AM",
+      "track_artist": "Lil Mop",
+      "tempo": 140.035,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.561
+    },
+    {
+      "track_id": "6gZQ5bj2GHJj7sndCgx5ke",
+      "track_name": "Wu Tang Remix",
+      "track_artist": "China Mac",
+      "tempo": 96.036,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.838
+    },
+    {
+      "track_id": "0yw8nPUnMV8hwejQY3XqqU",
+      "track_name": "That's Okay",
+      "track_artist": "Pudgee Tha Phat Bastard",
+      "tempo": 77.643,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.657
+    },
+    {
+      "track_id": "4zodeeJbcglAma86fnv0jy",
+      "track_name": "Dreams In A Wraith",
+      "track_artist": "Jay Critch",
+      "tempo": 120.101,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.627
+    },
+    {
+      "track_id": "2YPw1DSWBuXtWoyUe6hr9i",
+      "track_name": "Straight UP",
+      "track_artist": "Quadd21",
+      "tempo": 124.863,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.386
+    },
+    {
+      "track_id": "6XkqVBDmllKLbh84nlXEZ5",
+      "track_name": "Hit Stick",
+      "track_artist": "Chinese Kitty",
+      "tempo": 101.98,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.316
+    },
+    {
+      "track_id": "2OKJ8pSA2fwVvoLNQVW1PN",
+      "track_name": "What U Gon Do",
+      "track_artist": "Papa Reu",
+      "tempo": 139.941,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.618
+    },
+    {
+      "track_id": "5i3qlYyzV6nc4EvCrS1YVY",
+      "track_name": "Manifest",
+      "track_artist": "Zayvin Lakin",
+      "tempo": 80.015,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.366
+    },
+    {
+      "track_id": "6WdCDpk7NmIYN6NfSdU79l",
+      "track_name": "Snipers",
+      "track_artist": "saud",
+      "tempo": 161.811,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.857
+    },
+    {
+      "track_id": "6gDdeIHjmrXKaVev5PUbIf",
+      "track_name": "Never Liked You",
+      "track_artist": "Roc DaGuard",
+      "tempo": 93.521,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.655
+    },
+    {
+      "track_id": "37Dric0Lb3Vw7uy3W1o1sv",
+      "track_name": "I SEE",
+      "track_artist": "Roc DaGuard",
+      "tempo": 128.975,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.803
+    },
+    {
+      "track_id": "3WUJQpMTbkO4wEV3BvYl9y",
+      "track_name": "Cheat Code",
+      "track_artist": "Stinzo Bucks",
+      "tempo": 76.211,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.798
+    },
+    {
+      "track_id": "4MHTQn6tDm504v4fcl2OdK",
+      "track_name": "Friendo",
+      "track_artist": "H-Rap Bey",
+      "tempo": 75.004,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.578
+    },
+    {
+      "track_id": "4yUZoJivUgls6qxb2MwKiI",
+      "track_name": "Get Rite",
+      "track_artist": "Roc DaGuard",
+      "tempo": 103.102,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.645
+    },
+    {
+      "track_id": "1N03rPhaLta4ADp2BWQlpe",
+      "track_name": "Stories of a Ghetto Kitty",
+      "track_artist": "Chinese Kitty",
+      "tempo": 155.109,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.566
+    },
+    {
+      "track_id": "4Eg0cp8BDbHZOfmxXYJ7Ff",
+      "track_name": "Work",
+      "track_artist": "Roger Hanson",
+      "tempo": 87.98,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.639
+    },
+    {
+      "track_id": "4YKqWcBxjV3KFHfpqZ2Ux2",
+      "track_name": "My Story Is Yours",
+      "track_artist": "AMAZING MAZE",
+      "tempo": 90.002,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.681
+    },
+    {
+      "track_id": "5LRMv2Ypck6hVMtbOxBdaU",
+      "track_name": "Put Em Up",
+      "track_artist": "Boosie Badazz",
+      "tempo": 85.521,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.568
+    },
+    {
+      "track_id": "0b6Tza7ke89ya6aEV0BLzW",
+      "track_name": "Time (Original Soundtrack)",
+      "track_artist": "DeCarlos \"COS\" Waller",
+      "tempo": 125.831,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.187
+    },
+    {
+      "track_id": "6wv9tV7JfZwYak3gC7GD1k",
+      "track_name": "Paralyzed",
+      "track_artist": "Florin Gindu",
+      "tempo": 90.274,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.659
+    },
+    {
+      "track_id": "1qUhvc5I1ShxYy4QMZ7vK2",
+      "track_name": "Irack",
+      "track_artist": "Pudgee Tha Phat Bastard",
+      "tempo": 129.995,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.575
+    },
+    {
+      "track_id": "7FzVZnHzzpcDEBdxbSQJxJ",
+      "track_name": "Doctor Jesus",
+      "track_artist": "Robert Turner",
+      "tempo": 117.092,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.579
+    },
+    {
+      "track_id": "2tFD4j3u6xNStEuXhnzCXc",
+      "track_name": "Attention",
+      "track_artist": "Mandi Macias",
+      "tempo": 142.002,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.521
+    },
+    {
+      "track_id": "5DFCwa7A4dlXLIlAUmam1t",
+      "track_name": "Silver Lining",
+      "track_artist": "Pyrex Plat",
+      "tempo": 85.878,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.716
+    }
+  ]
+}

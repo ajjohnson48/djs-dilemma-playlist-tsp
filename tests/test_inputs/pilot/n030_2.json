@@ -1,0 +1,313 @@
+{
+  "name": "n030_2",
+  "set": "pilot",
+  "n": 30,
+  "seed": 24010302,
+  "playlist_id": "1nFfDHtp8RY3obgen8KODl",
+  "playlist_name": "urban CONTEMPORARY",
+  "playlist_genre": "r&b",
+  "playlist_songs": 90,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "7gpodd2pIunG7VIzJWITrv",
+      "track_name": "Breathe",
+      "track_artist": "JSPH",
+      "tempo": 90.029,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.364
+    },
+    {
+      "track_id": "4S1GTwPVpkSy7CsJIDKPEz",
+      "track_name": "You Deserve Better",
+      "track_artist": "James Arthur",
+      "tempo": 98.94,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.56
+    },
+    {
+      "track_id": "7Cu2COdH93MnuireuKNiS3",
+      "track_name": "Streetcar",
+      "track_artist": "Daniel Caesar",
+      "tempo": 109.651,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.298
+    },
+    {
+      "track_id": "4HjRhkuveBRgHecVPbGTbV",
+      "track_name": "Like I'm Gonna Lose You",
+      "track_artist": "Noah Guthrie",
+      "tempo": 204.474,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.193
+    },
+    {
+      "track_id": "4JehYebiI9JE8sR8MisGVb",
+      "track_name": "Halo",
+      "track_artist": "Beyoncé",
+      "tempo": 79.983,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.72
+    },
+    {
+      "track_id": "4HfLQJtVT1KiX1eVedDyTm",
+      "track_name": "Alaska",
+      "track_artist": "Maggie Rogers",
+      "tempo": 104.001,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.386
+    },
+    {
+      "track_id": "1Umpo1hUyNgLkpNfPR5UTA",
+      "track_name": "2 Cigarettes",
+      "track_artist": "Jack & Jack",
+      "tempo": 111.962,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.686
+    },
+    {
+      "track_id": "7apizLyhMRutg3ccXvr2qv",
+      "track_name": "Hurt Somebody",
+      "track_artist": "Noah Kahan",
+      "tempo": 114.983,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.559
+    },
+    {
+      "track_id": "16IXvk7noDMknHNqmSYvwC",
+      "track_name": "Sailing Away",
+      "track_artist": "AVEC",
+      "tempo": 121.328,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.258
+    },
+    {
+      "track_id": "31YexNcOMVSFTEDGmQusSI",
+      "track_name": "I Am",
+      "track_artist": "James Arthur",
+      "tempo": 81.976,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.592
+    },
+    {
+      "track_id": "1opUrXqkqw5j0LnEkG1Uua",
+      "track_name": "Another Love",
+      "track_artist": "Marco McKinnis",
+      "tempo": 139.561,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.477
+    },
+    {
+      "track_id": "29VCeUfeNgOzgWPvEQN9xm",
+      "track_name": "Love Again",
+      "track_artist": "Brandy",
+      "tempo": 101.637,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.471
+    },
+    {
+      "track_id": "6x5BI1UbcFoxdnl8XlmzvF",
+      "track_name": "Have Mercy",
+      "track_artist": "Eryn Allen Kane",
+      "tempo": 107.592,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.437
+    },
+    {
+      "track_id": "4yEzIx11Di5OPkTTwJt9FV",
+      "track_name": "Never Know",
+      "track_artist": "6LACK",
+      "tempo": 95.213,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.557
+    },
+    {
+      "track_id": "6jEvloulrt9iCYW9IXJ2yi",
+      "track_name": "After the Storm",
+      "track_artist": "Mumford & Sons",
+      "tempo": 77.09,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.16
+    },
+    {
+      "track_id": "45PxuJqJBnPXZKLxoo9Apj",
+      "track_name": "SUPERPOSITION",
+      "track_artist": "Daniel Caesar",
+      "tempo": 115.656,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.279
+    },
+    {
+      "track_id": "7MZeBa8JQRYkXJRe0KBR2r",
+      "track_name": "Forgotten How to Fly",
+      "track_artist": "CLAY",
+      "tempo": 163.854,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.151
+    },
+    {
+      "track_id": "2VQc9orzwE6a5qFfy54P6e",
+      "track_name": "Blessings (feat. Jamila Woods)",
+      "track_artist": "Chance the Rapper",
+      "tempo": 72.348,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.343
+    },
+    {
+      "track_id": "1j4kHkkpqZRBwE0A4CN4Yv",
+      "track_name": "Dusk Till Dawn - Radio Edit",
+      "track_artist": "ZAYN",
+      "tempo": 180.043,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.437
+    },
+    {
+      "track_id": "4KbNHYFNcJhv6tgavWf2Jc",
+      "track_name": "If I Ever Fall In Love",
+      "track_artist": "Shai",
+      "tempo": 144.178,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.254
+    },
+    {
+      "track_id": "0DowsITFvHqUqg96WQR3s5",
+      "track_name": "Famous",
+      "track_artist": "Ty Dolla $ign",
+      "tempo": 77.903,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.298
+    },
+    {
+      "track_id": "1IkjoLXB9LEf3w32Wk07X3",
+      "track_name": "Melatonin (Unplugged)",
+      "track_artist": "Phoria",
+      "tempo": 128.871,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.222
+    },
+    {
+      "track_id": "5nMkd5cq4JPZqAoQTXv8Wm",
+      "track_name": "I'd Rather Go Blind - Live",
+      "track_artist": "Dua Lipa",
+      "tempo": 114.056,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.347
+    },
+    {
+      "track_id": "795p3jKj5stjPf8IFpZkdD",
+      "track_name": "ENTROPY",
+      "track_artist": "Daniel Caesar",
+      "tempo": 133.062,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.527
+    },
+    {
+      "track_id": "2qXicQG06oT0ijKBznpgQv",
+      "track_name": "Younger",
+      "track_artist": "Ruel",
+      "tempo": 136.055,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.477
+    },
+    {
+      "track_id": "39o4wsC2bkrezb5CStK4sG",
+      "track_name": "Labor",
+      "track_artist": "Son Lux",
+      "tempo": 88.336,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.215
+    },
+    {
+      "track_id": "2ssR3TyNZwrxq0pBeb7o0e",
+      "track_name": "In Between (feat. BANKS) - Bonus",
+      "track_artist": "6LACK",
+      "tempo": 160.215,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.573
+    },
+    {
+      "track_id": "1NgCWYuBLfqBDA3b8MgSVU",
+      "track_name": "Twenty One",
+      "track_artist": "Khalid",
+      "tempo": 109.981,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.445
+    },
+    {
+      "track_id": "7rLDARtJALM7QdiJDMXW7m",
+      "track_name": "Pray You Catch Me",
+      "track_artist": "Beyoncé",
+      "tempo": 174.824,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.215
+    },
+    {
+      "track_id": "57nReJa69S1lEJGYHLCKlx",
+      "track_name": "Lavender and Velvet",
+      "track_artist": "Alina Baraz",
+      "tempo": 127.908,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.512
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "name": "n021_1",
+  "set": "main",
+  "n": 21,
+  "seed": 24000211,
+  "playlist_id": "37i9dQZF1DX0JcH25923HT",
+  "playlist_name": "Trap Rewind",
+  "playlist_genre": "rap",
+  "playlist_songs": 46,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "7dNwJbsT0sg1le5kVugGJb",
+      "track_name": "Bubalu",
+      "track_artist": "Becky G",
+      "tempo": 145.929,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.355
+    },
+    {
+      "track_id": "1SRkUC6I28rxLS3XX5DDqE",
+      "track_name": "Abuso",
+      "track_artist": "Brytiago",
+      "tempo": 150.046,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.625
+    },
+    {
+      "track_id": "6jwcchNlcoMZFa0EwfKga6",
+      "track_name": "Perdóname",
+      "track_artist": "FMK",
+      "tempo": 130.121,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.413
+    },
+    {
+      "track_id": "7LeQ55Z5jPBB0ggYJtAiYO",
+      "track_name": "Brindemos",
+      "track_artist": "Anuel AA",
+      "tempo": 140.048,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.66
+    },
+    {
+      "track_id": "66pK7thQ0yw1xlqw8AQSlw",
+      "track_name": "Tacos Altos",
+      "track_artist": "Farruko",
+      "tempo": 139.931,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.562
+    },
+    {
+      "track_id": "5hcisvFMidkMJlElTO9Qmw",
+      "track_name": "Sensualidad",
+      "track_artist": "Bad Bunny",
+      "tempo": 140.006,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.681
+    },
+    {
+      "track_id": "0K0soSt52EhMS9FohRObdK",
+      "track_name": "Cómo Le Digo",
+      "track_artist": "Khea",
+      "tempo": 129.958,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.385
+    },
+    {
+      "track_id": "5VsHkOtg0Llpa6mTGZhp5e",
+      "track_name": "Si Te Vas",
+      "track_artist": "Lit Killah",
+      "tempo": 139.965,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.685
+    },
+    {
+      "track_id": "7aq4mn7HqjIWeEn3YReKWV",
+      "track_name": "Lo Siento",
+      "track_artist": "Kaydy Cain",
+      "tempo": 124.922,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.556
+    },
+    {
+      "track_id": "5I2I0xdHPV5opTDQbItBIb",
+      "track_name": "Buenos Genes",
+      "track_artist": "Rels B",
+      "tempo": 151.957,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.535
+    },
+    {
+      "track_id": "0RHazYjaRGLIYPvn6mtRWY",
+      "track_name": "PURPURA",
+      "track_artist": "WOS",
+      "tempo": 110.214,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.803
+    },
+    {
+      "track_id": "1kK7yrknQvA2wEU5zyG41m",
+      "track_name": "Luna Llena",
+      "track_artist": "Paulo Londra",
+      "tempo": 160.057,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.731
+    },
+    {
+      "track_id": "5UjhWsB5rddZEPlNUcGDLV",
+      "track_name": "Condenado Para el Millon",
+      "track_artist": "Paulo Londra",
+      "tempo": 149.793,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.724
+    },
+    {
+      "track_id": "3iDPALl8BoUbuXZgy6EOWY",
+      "track_name": "Sexto Sentido (feat. Bad Bunny)",
+      "track_artist": "Gigolo Y La Exce",
+      "tempo": 140.984,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.624
+    },
+    {
+      "track_id": "6LfwUHqd9XiRKVbmVXqVd0",
+      "track_name": "High",
+      "track_artist": "Brytiago",
+      "tempo": 75.0,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.693
+    },
+    {
+      "track_id": "0vnrhysrKKRdNYFKLAGzRc",
+      "track_name": "Loca (feat. Duki, Cazzu)",
+      "track_artist": "Khea",
+      "tempo": 113.058,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.753
+    },
+    {
+      "track_id": "4DS7HoqrKq1dDjeYOKBlu9",
+      "track_name": "De las 2 (feat. Bad Bunny & Arcángel)",
+      "track_artist": "Trap Capos",
+      "tempo": 120.146,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.696
+    },
+    {
+      "track_id": "4zBVbv2SUaA6LON2nxtPEj",
+      "track_name": "No Sé Nada",
+      "track_artist": "Lenny Tavárez",
+      "tempo": 141.944,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.624
+    },
+    {
+      "track_id": "0bk8xQ2zIokFe0GoW6ZERx",
+      "track_name": "Secreto",
+      "track_artist": "Lenny Tavárez",
+      "tempo": 138.043,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.718
+    },
+    {
+      "track_id": "1uihSnDxZidO3IMM2hmUBW",
+      "track_name": "Nunca Me Amo",
+      "track_artist": "Jon Z",
+      "tempo": 130.065,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.787
+    },
+    {
+      "track_id": "3TsRqBTufb4Q699WyhanVC",
+      "track_name": "Lejos de Tí",
+      "track_artist": "Rels B",
+      "tempo": 100.996,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.238
+    }
+  ]
+}

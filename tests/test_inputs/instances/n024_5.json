@@ -1,0 +1,253 @@
+{
+  "name": "n024_5",
+  "set": "main",
+  "n": 24,
+  "seed": 24000245,
+  "playlist_id": "37i9dQZF1DWWQRwui0ExPn",
+  "playlist_name": "Lo-Fi Beats",
+  "playlist_genre": "rap",
+  "playlist_songs": 93,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4pI7VTiN59CZnGJUgVZPoy",
+      "track_name": "Murmuration",
+      "track_artist": "Blue Wednesday",
+      "tempo": 83.203,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.373
+    },
+    {
+      "track_id": "1lwCqBqzMEyYxWew1PDktS",
+      "track_name": "Lullabyes",
+      "track_artist": "Aviscerall",
+      "tempo": 85.017,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.648
+    },
+    {
+      "track_id": "05SUJyDZaEJaqwBr6UsKRH",
+      "track_name": "Rxbury 02119",
+      "track_artist": "Jorge Milliano",
+      "tempo": 152.003,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.353
+    },
+    {
+      "track_id": "76fY0vhiDWoyZZ48JH3ulF",
+      "track_name": "Lesson on Counting",
+      "track_artist": "quickly, quickly",
+      "tempo": 125.424,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.873
+    },
+    {
+      "track_id": "3v1O6lndJhBf7BXgnNs42x",
+      "track_name": "Careless",
+      "track_artist": "Coastal",
+      "tempo": 90.026,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.243
+    },
+    {
+      "track_id": "0PO1YxbnvzYayge7GgQFQ2",
+      "track_name": "Better Together",
+      "track_artist": "Koosen",
+      "tempo": 89.98,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.312
+    },
+    {
+      "track_id": "2FllN4dJIdS4BvqJkTrLmZ",
+      "track_name": "Jewelry Remover",
+      "track_artist": "Justnormal",
+      "tempo": 82.013,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.466
+    },
+    {
+      "track_id": "0GKi4sPErVwTzruhuqoDvb",
+      "track_name": "The Finish Line",
+      "track_artist": "Middle School",
+      "tempo": 89.915,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.248
+    },
+    {
+      "track_id": "0FM0FUcs3KpF4BIEv5jYNg",
+      "track_name": "Sometimes",
+      "track_artist": "MARTIN $KY",
+      "tempo": 68.725,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.223
+    },
+    {
+      "track_id": "1rsEvWK5fLi4RABG2V9hWw",
+      "track_name": "Moody",
+      "track_artist": "Yasper",
+      "tempo": 183.07,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.244
+    },
+    {
+      "track_id": "1vpMsMmJbGdfKjNgZY0IPq",
+      "track_name": "orange crunch",
+      "track_artist": "mommy",
+      "tempo": 63.245,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.234
+    },
+    {
+      "track_id": "4XDlW5QgLKZupaJ5VvacsP",
+      "track_name": "Afloat",
+      "track_artist": "Kupla",
+      "tempo": 83.271,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.237
+    },
+    {
+      "track_id": "3GkSDGupydidufnOGZn2FE",
+      "track_name": "Peach",
+      "track_artist": "Glimlip",
+      "tempo": 118.001,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.35
+    },
+    {
+      "track_id": "6NyUKv40Lorxjlet7IltHJ",
+      "track_name": "Quiet Nights",
+      "track_artist": "Epektase",
+      "tempo": 74.972,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.144
+    },
+    {
+      "track_id": "3bPsHHJ6EL2xZSflLsIve3",
+      "track_name": "Tiny Sailboat",
+      "track_artist": "Kupla",
+      "tempo": 174.086,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.322
+    },
+    {
+      "track_id": "0rNpm25xLsckCS9JPAgpwP",
+      "track_name": "With U",
+      "track_artist": "SwuM",
+      "tempo": 90.026,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.309
+    },
+    {
+      "track_id": "15LqhqSSDfZmIylBdlxxVK",
+      "track_name": "sundown",
+      "track_artist": "mt. fujitive",
+      "tempo": 75.962,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.167
+    },
+    {
+      "track_id": "0VhE5PCtSiJzk7v4a8qZj8",
+      "track_name": "we'll stay inside when it rains",
+      "track_artist": "Rook1e",
+      "tempo": 160.033,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.134
+    },
+    {
+      "track_id": "3K5Gqh7UtYJp8MYaAIMWqd",
+      "track_name": "Céleste",
+      "track_artist": "Psalm Trees",
+      "tempo": 79.518,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.308
+    },
+    {
+      "track_id": "42JPhBkcrAn8wfZn9xdSzO",
+      "track_name": "Salt Lamp",
+      "track_artist": "Jobii",
+      "tempo": 154.021,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.54
+    },
+    {
+      "track_id": "3YNUXos2DxxfC4ZwNAfjwi",
+      "track_name": "better things",
+      "track_artist": "Ymori",
+      "tempo": 139.956,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.483
+    },
+    {
+      "track_id": "6n9A3tuLQqYWrQyR4dGLry",
+      "track_name": "selfish, Pt. 1",
+      "track_artist": "frumhere",
+      "tempo": 99.319,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.422
+    },
+    {
+      "track_id": "7Ah5dqNBn8OpGpg2YZGzuX",
+      "track_name": "Paperplanes",
+      "track_artist": "DAO",
+      "tempo": 87.991,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.408
+    },
+    {
+      "track_id": "2QcJ9rR9ddplIADrrNkIBZ",
+      "track_name": "Moon Light",
+      "track_artist": "Ymori",
+      "tempo": 79.945,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.358
+    }
+  ]
+}

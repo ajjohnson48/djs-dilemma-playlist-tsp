@@ -1,0 +1,93 @@
+{
+  "name": "n008_3",
+  "set": "main",
+  "n": 8,
+  "seed": 24000083,
+  "playlist_id": "37i9dQZF1DX0sDai2F5jCQ",
+  "playlist_name": "A1 Hip-Hop",
+  "playlist_genre": "rap",
+  "playlist_songs": 57,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "2jPTHZHHoUJiID90LEYV28",
+      "track_name": "Hectic (feat. J Emz)",
+      "track_artist": "Manu Crooks",
+      "tempo": 130.13,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.493
+    },
+    {
+      "track_id": "6qvfyXGXEPEYwwqBykWw3H",
+      "track_name": "Professor X",
+      "track_artist": "Dave",
+      "tempo": 127.012,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.675
+    },
+    {
+      "track_id": "4pMEp90aY5XZcQQGaH7ahu",
+      "track_name": "German",
+      "track_artist": "No Money Enterprise",
+      "tempo": 139.904,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.847
+    },
+    {
+      "track_id": "6ts0IMQShgewfRUrz3ck9W",
+      "track_name": "Mood Swings (Remix) [feat. Youngn Lipz, Creed Tha Kid & Day1]",
+      "track_artist": "A Boogie Wit da Hoodie",
+      "tempo": 120.047,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.545
+    },
+    {
+      "track_id": "5j1yOqWONR9T6l43AzJ6Es",
+      "track_name": "Tip Toe (feat. A Boogie Wit da Hoodie)",
+      "track_artist": "Roddy Ricch",
+      "tempo": 92.958,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.673
+    },
+    {
+      "track_id": "2FTOLKjQUswhpdMFq15Raf",
+      "track_name": "SPEEDBOAT",
+      "track_artist": "Denzel Curry",
+      "tempo": 120.021,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.628
+    },
+    {
+      "track_id": "2Yr2BzqNDpIh0YQcnFqM09",
+      "track_name": "VOICES (feat. XXXTENTACION)",
+      "track_artist": "Skye",
+      "tempo": 136.933,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.672
+    },
+    {
+      "track_id": "0c6SqvH32BMgbEFvpHc2gs",
+      "track_name": "Let Her Go",
+      "track_artist": "The Kid LAROI",
+      "tempo": 142.031,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.542
+    }
+  ]
+}

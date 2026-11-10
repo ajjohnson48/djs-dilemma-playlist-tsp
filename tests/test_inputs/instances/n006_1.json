@@ -1,0 +1,73 @@
+{
+  "name": "n006_1",
+  "set": "main",
+  "n": 6,
+  "seed": 24000061,
+  "playlist_id": "3xMQTDLOIGvj3lWH5e5x6F",
+  "playlist_name": "Charts 2020 🔥Top 2020🔥Hits 2020🔥Summer 2020🔥Pop 2020🔥Popular Music🔥Clean Pop 2020🔥Sing Alongs",
+  "playlist_genre": "r&b",
+  "playlist_songs": 97,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6b2RcmUt1g9N9mQ3CbjX2Y",
+      "track_name": "How Do You Sleep?",
+      "track_artist": "Sam Smith",
+      "tempo": 110.567,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.682
+    },
+    {
+      "track_id": "3ZCTVFBt2Brf31RLEnCkWJ",
+      "track_name": "everything i wanted",
+      "track_artist": "Billie Eilish",
+      "tempo": 120.006,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.225
+    },
+    {
+      "track_id": "62z2Su8BBGvR50aOvdjPzW",
+      "track_name": "Invisible - from the Netflix Film Klaus",
+      "track_artist": "Zara Larsson",
+      "tempo": 82.967,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.731
+    },
+    {
+      "track_id": "2Mfv5HaqnI18Q9JRv9hqnn",
+      "track_name": "Still Learning",
+      "track_artist": "Halsey",
+      "tempo": 102.046,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.661
+    },
+    {
+      "track_id": "1wixeGVawKbkXC2pnF5rK7",
+      "track_name": "With You",
+      "track_artist": "Kazura",
+      "tempo": 100.138,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.693
+    },
+    {
+      "track_id": "21DA9SV7Men1ukbY7jR5G6",
+      "track_name": "Like A Fool (Back To You)",
+      "track_artist": "Mabryx",
+      "tempo": 120.037,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.757
+    }
+  ]
+}

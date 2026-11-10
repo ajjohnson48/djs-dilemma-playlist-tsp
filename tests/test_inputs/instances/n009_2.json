@@ -1,0 +1,103 @@
+{
+  "name": "n009_2",
+  "set": "main",
+  "n": 9,
+  "seed": 24000092,
+  "playlist_id": "3kvwJXPULhSUalL6ykJbn5",
+  "playlist_name": "post teen pop",
+  "playlist_genre": "pop",
+  "playlist_songs": 9,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5OCJzvD7sykQEKHH7qAC3C",
+      "track_name": "God is a woman",
+      "track_artist": "Ariana Grande",
+      "tempo": 145.031,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.658
+    },
+    {
+      "track_id": "6F5c58TMEs1byxUstkzVeM",
+      "track_name": "Roar",
+      "track_artist": "Katy Perry",
+      "tempo": 179.984,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.772
+    },
+    {
+      "track_id": "0Ryd8975WihbObpp5cPW1t",
+      "track_name": "boyfriend (with Social House)",
+      "track_artist": "Ariana Grande",
+      "tempo": 190.097,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.795
+    },
+    {
+      "track_id": "1P17dC1amhFzptugyAO7Il",
+      "track_name": "Look What You Made Me Do",
+      "track_artist": "Taylor Swift",
+      "tempo": 128.07,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.709
+    },
+    {
+      "track_id": "1ulXmqjktxSdrdT1bzc69H",
+      "track_name": "Hot N Cold",
+      "track_artist": "Katy Perry",
+      "tempo": 132.032,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.841
+    },
+    {
+      "track_id": "6JY1IdkZGeIcPegKxjSKeb",
+      "track_name": "Since U Been Gone",
+      "track_artist": "Kelly Clarkson",
+      "tempo": 130.999,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.739
+    },
+    {
+      "track_id": "1pKeFVVUOPjFsOABub0OaV",
+      "track_name": "Side To Side",
+      "track_artist": "Ariana Grande",
+      "tempo": 159.174,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.736
+    },
+    {
+      "track_id": "1V6gIisPpYqgFeWbMLI0bA",
+      "track_name": "Heart Attack",
+      "track_artist": "Demi Lovato",
+      "tempo": 173.968,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.785
+    },
+    {
+      "track_id": "0OwX5aROoW1Iip8FV51Efg",
+      "track_name": "Alarm",
+      "track_artist": "Anne-Marie",
+      "tempo": 146.928,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.589
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "name": "n025_1",
+  "set": "main",
+  "n": 25,
+  "seed": 24000251,
+  "playlist_id": "1eqVgsNjaX6mxDPoefhocT",
+  "playlist_name": "Neo-Soul",
+  "playlist_genre": "r&b",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5bvnqVuq7UFl0txSlHpsfS",
+      "track_name": "Loyal (feat. Drake)",
+      "track_artist": "PARTYNEXTDOOR",
+      "tempo": 104.952,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.53
+    },
+    {
+      "track_id": "277yPUK7wvfkdMQZLSFSVt",
+      "track_name": "Let Go",
+      "track_artist": "JavyDade",
+      "tempo": 141.967,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.457
+    },
+    {
+      "track_id": "4VlESxa0rw8w54oZDeCP1C",
+      "track_name": "Flex",
+      "track_artist": "Theblackboyjohn",
+      "tempo": 105.922,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.765
+    },
+    {
+      "track_id": "30uQMh0OHHIg74CXSfjAMX",
+      "track_name": "God's Will",
+      "track_artist": "DJ Bode",
+      "tempo": 102.007,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.843
+    },
+    {
+      "track_id": "6hecXwh6EZHcl6rZyJftKQ",
+      "track_name": "Overtime",
+      "track_artist": "Chris Brown",
+      "tempo": 95.979,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.808
+    },
+    {
+      "track_id": "1ZU50JsFvdgThm29i4mRTU",
+      "track_name": "She’s Gone",
+      "track_artist": "Minx",
+      "tempo": 137.883,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.51
+    },
+    {
+      "track_id": "2cezuRJISjaVzjEwO0Sa8f",
+      "track_name": "Adore You",
+      "track_artist": "Richie Benson",
+      "tempo": 190.013,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.668
+    },
+    {
+      "track_id": "5tHy30IHYjYTwln2uBD7Wq",
+      "track_name": "Try",
+      "track_artist": "SAAKB",
+      "tempo": 122.141,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.532
+    },
+    {
+      "track_id": "4JSEMSiKPVcIEBQIlmGuI3",
+      "track_name": "Simmer (feat. Burna Boy)",
+      "track_artist": "Mahalia",
+      "tempo": 91.698,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.746
+    },
+    {
+      "track_id": "0XUHYxHOOctkSXReILAaJV",
+      "track_name": "This Way (Khalid x H.E.R.)",
+      "track_artist": "Khalid",
+      "tempo": 124.609,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.282
+    },
+    {
+      "track_id": "32jcXj1C5zs4IccKkFEf0B",
+      "track_name": "Her Vice",
+      "track_artist": "Rex Stax",
+      "tempo": 119.413,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.541
+    },
+    {
+      "track_id": "59zN1921ag2pVv80Oz3sWz",
+      "track_name": "Love Riddim",
+      "track_artist": "Rotimi",
+      "tempo": 107.074,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.633
+    },
+    {
+      "track_id": "0hVXuCcriWRGvwMV1r5Yn9",
+      "track_name": "I Don't Care (with Justin Bieber)",
+      "track_artist": "Ed Sheeran",
+      "tempo": 101.956,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.675
+    },
+    {
+      "track_id": "5jlLBqK31dOqXECKn3jlMX",
+      "track_name": "Sextasy",
+      "track_artist": "Swae Lee",
+      "tempo": 147.994,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.416
+    },
+    {
+      "track_id": "2rTnVB1bvwxHtaIl4uVu7f",
+      "track_name": "Slide",
+      "track_artist": "H.E.R.",
+      "tempo": 97.028,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.469
+    },
+    {
+      "track_id": "6FmnsSVdJJojBYzecDlpPO",
+      "track_name": "Ride (feat. Kehlani)",
+      "track_artist": "YK Osiris",
+      "tempo": 132.937,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.621
+    },
+    {
+      "track_id": "5uE5KDA3GhXPqhH6tlxrZc",
+      "track_name": "Notice Me",
+      "track_artist": "JoJo2amazing",
+      "tempo": 136.577,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.587
+    },
+    {
+      "track_id": "4nw0S8MtvcLSpXCS9M8ciL",
+      "track_name": "Got Me (with Ari Lennox & Omen feat. Ty Dolla $ign & Dreezy)",
+      "track_artist": "Dreamville",
+      "tempo": 76.024,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.61
+    },
+    {
+      "track_id": "7mvma3mO5hSyhVbJDXxtFz",
+      "track_name": "Grateful",
+      "track_artist": "Mahalia",
+      "tempo": 141.689,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.351
+    },
+    {
+      "track_id": "3TTMUI5dFcbeNSDTTDY9M8",
+      "track_name": "Come Thru (with Usher)",
+      "track_artist": "Summer Walker",
+      "tempo": 152.001,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.728
+    },
+    {
+      "track_id": "20E9JE3J8dHNDj9saOeNgu",
+      "track_name": "Losing",
+      "track_artist": "H.E.R.",
+      "tempo": 172.672,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.31
+    },
+    {
+      "track_id": "53BX9bScZinfUywOiZdm7z",
+      "track_name": "In Between",
+      "track_artist": "dvsn",
+      "tempo": 84.624,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.299
+    },
+    {
+      "track_id": "4Y4uQiiC5sucABEUXdVtjq",
+      "track_name": "Never That",
+      "track_artist": "Aquariuz",
+      "tempo": 95.946,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.178
+    },
+    {
+      "track_id": "2kt06ZsD735FYBZO8yAAQs",
+      "track_name": "Hello Ego",
+      "track_artist": "Jhené Aiko",
+      "tempo": 119.135,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.466
+    },
+    {
+      "track_id": "01J6VdbLfin8BagXInYEIa",
+      "track_name": "Risen",
+      "track_artist": "nej!las",
+      "tempo": 120.091,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.3
+    }
+  ]
+}

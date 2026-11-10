@@ -1,0 +1,163 @@
+{
+  "name": "n015_3",
+  "set": "main",
+  "n": 15,
+  "seed": 24000153,
+  "playlist_id": "2gpKfzXEi8QWvgBNPDPk5R",
+  "playlist_name": "Rock and Rios",
+  "playlist_genre": "rock",
+  "playlist_songs": 31,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "40DlQgMasTSTNt06AyjLa9",
+      "track_name": "Al Andalus - Live",
+      "track_artist": "Miguel Rios",
+      "tempo": 100.441,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.913
+    },
+    {
+      "track_id": "3M9WVp2rdXs4B6a2hzJQZZ",
+      "track_name": "Los Viejos Rockeros Nunca Mueren - Live",
+      "track_artist": "Miguel Rios",
+      "tempo": 98.914,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.77
+    },
+    {
+      "track_id": "3OcSljx3a7Ha50Zjyt5Cwv",
+      "track_name": "Un Caballo Llamado Muerte - Live",
+      "track_artist": "Miguel Rios",
+      "tempo": 135.163,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.928
+    },
+    {
+      "track_id": "2dqhEdgLRNDz8s94Q9ouiF",
+      "track_name": "Nueva Ola (El Neon De Color Rosa) - Live",
+      "track_artist": "Miguel Rios",
+      "tempo": 184.073,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.919
+    },
+    {
+      "track_id": "1Mj7rQgu2HTtDhKD90nnDS",
+      "track_name": "Homenaje A Miguel - Live",
+      "track_artist": "Miguel Rios",
+      "tempo": 63.248,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.421
+    },
+    {
+      "track_id": "4wUcvUiC3ljCSJrhwGz6M6",
+      "track_name": "Generacion Limite - Live",
+      "track_artist": "Miguel Rios",
+      "tempo": 185.577,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.943
+    },
+    {
+      "track_id": "1UrdPGorbZEZsV7o7zSLd4",
+      "track_name": "Maneras De Vivir - Live",
+      "track_artist": "Miguel Rios",
+      "tempo": 116.894,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.832
+    },
+    {
+      "track_id": "70uUF91sbfXOyH4AInWYUw",
+      "track_name": "Todo a Pulmon",
+      "track_artist": "Miguel Rios",
+      "tempo": 63.751,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.413
+    },
+    {
+      "track_id": "24pgFEZBuCv40IQKO3RKkR",
+      "track_name": "Banzai - Live",
+      "track_artist": "Miguel Rios",
+      "tempo": 183.891,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.947
+    },
+    {
+      "track_id": "4JHdcxMIq6cPZMEqUYY7cD",
+      "track_name": "La Basca Vacila - Live",
+      "track_artist": "Miguel Rios",
+      "tempo": 155.049,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.907
+    },
+    {
+      "track_id": "4zQTsDZqgODryotrqkBvED",
+      "track_name": "Himno A La Alegria - Live",
+      "track_artist": "Miguel Rios",
+      "tempo": 82.536,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.65
+    },
+    {
+      "track_id": "4EHa21Wr2EPDZvA3LG0yOk",
+      "track_name": "Mueve Tus Caderas - Live",
+      "track_artist": "Miguel Rios",
+      "tempo": 139.999,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.877
+    },
+    {
+      "track_id": "7k6ntkoyptAT1c665S5LMj",
+      "track_name": "Buscando La Luz - Live",
+      "track_artist": "Miguel Rios",
+      "tempo": 121.176,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.515
+    },
+    {
+      "track_id": "4OYOndzBbcjxfM3UPKmOIF",
+      "track_name": "Mis Amigos Donde Estaran - Live",
+      "track_artist": "Miguel Rios",
+      "tempo": 118.977,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.861
+    },
+    {
+      "track_id": "1RLwpJUmnVkJ5VbhhFTh1j",
+      "track_name": "Reina De La Noche - Live",
+      "track_artist": "Miguel Rios",
+      "tempo": 99.55,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.71
+    }
+  ]
+}

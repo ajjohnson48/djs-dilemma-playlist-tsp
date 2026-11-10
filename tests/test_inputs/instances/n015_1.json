@@ -1,0 +1,163 @@
+{
+  "name": "n015_1",
+  "set": "main",
+  "n": 15,
+  "seed": 24000151,
+  "playlist_id": "7vJOXFe40axY7qS39vGDyH",
+  "playlist_name": "Big Room House",
+  "playlist_genre": "edm",
+  "playlist_songs": 30,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4U0wNvX09APPfe8TGIYHoO",
+      "track_name": "No Style",
+      "track_artist": "Bassjackers",
+      "tempo": 125.079,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.738
+    },
+    {
+      "track_id": "0GDVj31c8AxWXjWFzVFu0d",
+      "track_name": "Reload - Radio Edit",
+      "track_artist": "Sebastian Ingrosso",
+      "tempo": 128.038,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.724
+    },
+    {
+      "track_id": "1sh6lL6cmlcwhqZKGiKBua",
+      "track_name": "I Could Be The One (Avicii Vs. Nicky Romero) - Radio Edit",
+      "track_artist": "Avicii",
+      "tempo": 127.946,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.79
+    },
+    {
+      "track_id": "6YUTL4dYpB9xZO5qExPf05",
+      "track_name": "Summer",
+      "track_artist": "Calvin Harris",
+      "tempo": 127.949,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.856
+    },
+    {
+      "track_id": "48Zk4JAM2sKSHLAWqhuxXc",
+      "track_name": "Animals - Radio Edit",
+      "track_artist": "Martin Garrix",
+      "tempo": 128.015,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.914
+    },
+    {
+      "track_id": "6dMHdkQmWuDuDltWjBLJBd",
+      "track_name": "Karate",
+      "track_artist": "R3HAB",
+      "tempo": 128.01,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.961
+    },
+    {
+      "track_id": "4gWyyOjrQnkJoZBWdFWsNJ",
+      "track_name": "Light It Up",
+      "track_artist": "CALVO",
+      "tempo": 124.953,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.915
+    },
+    {
+      "track_id": "65hRZOQkVjmBdusz1N7aOv",
+      "track_name": "Save The World",
+      "track_artist": "Swedish House Mafia",
+      "tempo": 126.879,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.665
+    },
+    {
+      "track_id": "6g1NlCpW7fgqDnWbCCDrHl",
+      "track_name": "Wake Me Up - Radio Edit",
+      "track_artist": "Avicii",
+      "tempo": 124.08,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.783
+    },
+    {
+      "track_id": "7t7oaaj2ZrMgA6evRFZoIh",
+      "track_name": "Bigroom Never Dies - Mix Cut",
+      "track_artist": "Hardwell",
+      "tempo": 129.969,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.967
+    },
+    {
+      "track_id": "3zf852pgVUpYqQD1FTLa69",
+      "track_name": "Booyah - Original Mix",
+      "track_artist": "Showtek",
+      "tempo": 127.997,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.953
+    },
+    {
+      "track_id": "0mHHOQPGDgDWH5FQRjS9Ib",
+      "track_name": "Tremor (Sensation 2014 Anthem) - Original Mix",
+      "track_artist": "Dimitri Vegas & Like Mike",
+      "tempo": 127.977,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.942
+    },
+    {
+      "track_id": "1stV66277oZEXpVilOxJu4",
+      "track_name": "Magic",
+      "track_artist": "KSHMR",
+      "tempo": 127.875,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.939
+    },
+    {
+      "track_id": "1qZMPmpD1jDcOA7gZ6TCde",
+      "track_name": "One (Your Name) - Radio Edit",
+      "track_artist": "Swedish House Mafia",
+      "tempo": 125.064,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.673
+    },
+    {
+      "track_id": "0bxIveXLEDuH8W9fQL9xap",
+      "track_name": "Tsunami",
+      "track_artist": "DVBBS",
+      "tempo": 128.026,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.839
+    }
+  ]
+}

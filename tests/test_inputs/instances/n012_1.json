@@ -1,0 +1,133 @@
+{
+  "name": "n012_1",
+  "set": "main",
+  "n": 12,
+  "seed": 24000121,
+  "playlist_id": "6TeyryiZ2UEf3CbLXyztFA",
+  "playlist_name": "Classic Rock Greatest Hits",
+  "playlist_genre": "rock",
+  "playlist_songs": 77,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0sOoGrE5PY5EBDQnR7Yysu",
+      "track_name": "The Rain, The Park & Other Things - Single Version",
+      "track_artist": "The Cowsills",
+      "tempo": 63.593,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.699
+    },
+    {
+      "track_id": "65eRcjlStTnk8opG5eIQ8Z",
+      "track_name": "25 or 6 to 4",
+      "track_artist": "Chicago",
+      "tempo": 147.502,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.869
+    },
+    {
+      "track_id": "6lrh9jZ1xoMwoErgPSj2rY",
+      "track_name": "All My Love - 1990 Remaster",
+      "track_artist": "Led Zeppelin",
+      "tempo": 91.259,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.744
+    },
+    {
+      "track_id": "0uvBet3H0Q08SIAl90hIp1",
+      "track_name": "Turn To Stone",
+      "track_artist": "Electric Light Orchestra",
+      "tempo": 140.985,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.534
+    },
+    {
+      "track_id": "0JiEGVMAF8wzdnmXVNxELS",
+      "track_name": "Tempted",
+      "track_artist": "Squeeze",
+      "tempo": 93.76,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.446
+    },
+    {
+      "track_id": "0BTYL86ryKRHvAndNeoiuP",
+      "track_name": "Fly Like An Eagle",
+      "track_artist": "Steve Miller Band",
+      "tempo": 100.08,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.754
+    },
+    {
+      "track_id": "6LnjelBSl5xYpdfhfFTJbX",
+      "track_name": "Some Kind Of Wonderful",
+      "track_artist": "Grand Funk Railroad",
+      "tempo": 121.42,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.721
+    },
+    {
+      "track_id": "5MDgUvbBUi1nu1yt11mzH6",
+      "track_name": "Goodbye Yellow Brick Road",
+      "track_artist": "Elton John",
+      "tempo": 121.007,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.432
+    },
+    {
+      "track_id": "1KYzwQbt73OvhLAta0KQ4j",
+      "track_name": "Give A Little Bit",
+      "track_artist": "Supertramp",
+      "tempo": 90.809,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.451
+    },
+    {
+      "track_id": "74DrA5fFoGSy4xgkZarZtP",
+      "track_name": "Dream Weaver",
+      "track_artist": "Gary Wright",
+      "tempo": 140.243,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.389
+    },
+    {
+      "track_id": "5LFtkeNjLpZAey3Arj3h4M",
+      "track_name": "Bridge over Troubled Water",
+      "track_artist": "Simon & Garfunkel",
+      "tempo": 83.611,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.236
+    },
+    {
+      "track_id": "2WLFdsAANOvUECXFk3OKgK",
+      "track_name": "Keep On Tryin'",
+      "track_artist": "Poco",
+      "tempo": 149.132,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.238
+    }
+  ]
+}

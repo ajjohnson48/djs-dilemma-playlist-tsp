@@ -1,0 +1,313 @@
+{
+  "name": "n030_1",
+  "set": "pilot",
+  "n": 30,
+  "seed": 24010301,
+  "playlist_id": "0cuHKz65ZPqBX1brG8djlg",
+  "playlist_name": "ElectroPop",
+  "playlist_genre": "pop",
+  "playlist_songs": 62,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "7IToVuRoN3NP3mJzLe0RXt",
+      "track_name": "Fade Away (feat. INNA)",
+      "track_artist": "Sam Feldt",
+      "tempo": 105.06,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.713
+    },
+    {
+      "track_id": "1snWlbcbgQpJfknoI30DWG",
+      "track_name": "Darkside",
+      "track_artist": "Alan Walker",
+      "tempo": 170.008,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.642
+    },
+    {
+      "track_id": "4aSfgWmRa9KsISD4Jmx7QB",
+      "track_name": "This Town (feat. Sasha Sloan)",
+      "track_artist": "Kygo",
+      "tempo": 147.971,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.449
+    },
+    {
+      "track_id": "0DhkTGjEaIHaSxTfC14BFm",
+      "track_name": "Lullaby",
+      "track_artist": "R3HAB",
+      "tempo": 127.966,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.8
+    },
+    {
+      "track_id": "3GeeyHU1Q6xjyeXjRAjBoo",
+      "track_name": "Reality (feat. Janieck Devy) - Radio Edit",
+      "track_artist": "Lost Frequencies",
+      "tempo": 122.08,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.639
+    },
+    {
+      "track_id": "2jfCy43LsFbCQoB6HyetlY",
+      "track_name": "Let Me Love You",
+      "track_artist": "SJUR",
+      "tempo": 105.058,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.83
+    },
+    {
+      "track_id": "6LhMds7ayfuDXVm05O2uOs",
+      "track_name": "Criminals",
+      "track_artist": "Xuitcasecity",
+      "tempo": 142.002,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.766
+    },
+    {
+      "track_id": "0IKK48xF4eEdfofyaeKWWO",
+      "track_name": "PILLOWTALK",
+      "track_artist": "ZAYN",
+      "tempo": 124.909,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.702
+    },
+    {
+      "track_id": "6tinFGP1QJuRbyeCekZcLZ",
+      "track_name": "Another Life",
+      "track_artist": "Afrojack",
+      "tempo": 144.815,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.761
+    },
+    {
+      "track_id": "0yxWY5cPaPUpeAoqSIoWfq",
+      "track_name": "Tropic Love",
+      "track_artist": "Diviners",
+      "tempo": 104.989,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.809
+    },
+    {
+      "track_id": "6hmhG1b4LEyNuashVvuIAo",
+      "track_name": "Never Forget You",
+      "track_artist": "Zara Larsson",
+      "tempo": 145.992,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.732
+    },
+    {
+      "track_id": "5gIRPQWULwrvIt0F6pY7ph",
+      "track_name": "Stranger Things (feat. OneRepublic)",
+      "track_artist": "Kygo",
+      "tempo": 107.016,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.661
+    },
+    {
+      "track_id": "7vqUr6K2Js9Paq4kdNSOm6",
+      "track_name": "Here for You",
+      "track_artist": "Kygo",
+      "tempo": 105.005,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.772
+    },
+    {
+      "track_id": "2i3WO0WkrlnrA1I4GdUmxh",
+      "track_name": "I Believe I'm Fine",
+      "track_artist": "Robin Schulz",
+      "tempo": 100.01,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.747
+    },
+    {
+      "track_id": "18AJRdgUoO9EYn11N7xzaT",
+      "track_name": "Habits (Stay High)",
+      "track_artist": "Tove Lo",
+      "tempo": 110.003,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.65
+    },
+    {
+      "track_id": "5dKyZWlgjWw1oJgLa4GCZD",
+      "track_name": "Cool Girl",
+      "track_artist": "Tove Lo",
+      "tempo": 102.022,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.71
+    },
+    {
+      "track_id": "61lDxV5pn2UdumqMpdxCKG",
+      "track_name": "Savannah",
+      "track_artist": "Diviners",
+      "tempo": 108.077,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.776
+    },
+    {
+      "track_id": "2DGa7iaidT5s0qnINlwMjJ",
+      "track_name": "The Spectre",
+      "track_artist": "Alan Walker",
+      "tempo": 127.957,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.711
+    },
+    {
+      "track_id": "1wXtvhUaHymGrhbjPI0KK9",
+      "track_name": "Burn It Down",
+      "track_artist": "AtellaGali",
+      "tempo": 100.018,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.766
+    },
+    {
+      "track_id": "6BnONjR7itGMEqwxKTIlRM",
+      "track_name": "Safe And Sound",
+      "track_artist": "Capital Cities",
+      "tempo": 117.949,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.822
+    },
+    {
+      "track_id": "6lhBJwyNBMPr6ejjscUDCj",
+      "track_name": "Glitterball",
+      "track_artist": "Sigma",
+      "tempo": 140.012,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.812
+    },
+    {
+      "track_id": "6xNSaBtoPKlPhXsNT7ZwLd",
+      "track_name": "The Nights - Felix Jaehn Remix",
+      "track_artist": "Avicii",
+      "tempo": 123.054,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.834
+    },
+    {
+      "track_id": "0lmdsH1MIoLsMymnNpd6HU",
+      "track_name": "Let Me Hold You (Turn Me On)",
+      "track_artist": "Dante Klein",
+      "tempo": 102.949,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.774
+    },
+    {
+      "track_id": "2kLf4myxQME1Nd0voeKZri",
+      "track_name": "Stay Young",
+      "track_artist": "Mike Perry",
+      "tempo": 89.996,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.713
+    },
+    {
+      "track_id": "5eTNdkstwKaNahHf41fJ9u",
+      "track_name": "Hotter Than Hell",
+      "track_artist": "Dua Lipa",
+      "tempo": 110.127,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.868
+    },
+    {
+      "track_id": "00S35gEf40z03JTJgvQMqi",
+      "track_name": "It's You - Radio Edit",
+      "track_artist": "Syn Cole",
+      "tempo": 127.957,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.831
+    },
+    {
+      "track_id": "4F47yMP9WPb2MMvOUxNHKB",
+      "track_name": "Be Like You - Dante Klein RMX",
+      "track_artist": "CVBZ",
+      "tempo": 95.134,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.715
+    },
+    {
+      "track_id": "1XRTXNP8eLpWXfso8Q4dC5",
+      "track_name": "Talk About It",
+      "track_artist": "Mike Perry",
+      "tempo": 123.975,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.594
+    },
+    {
+      "track_id": "5mYNiuzRtpGUJZpbBRWrqo",
+      "track_name": "Call Your Name",
+      "track_artist": "A.M.T",
+      "tempo": 105.01,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.871
+    },
+    {
+      "track_id": "7vfWgVGiLgnGbInU5lvSQg",
+      "track_name": "I Took A Pill In Ibiza - Seeb Remix",
+      "track_artist": "Mike Posner",
+      "tempo": 102.013,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.79
+    }
+  ]
+}

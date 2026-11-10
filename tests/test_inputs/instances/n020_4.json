@@ -1,0 +1,213 @@
+{
+  "name": "n020_4",
+  "set": "main",
+  "n": 20,
+  "seed": 24000204,
+  "playlist_id": "0VsVywryrqLhHmsVFVcOAg",
+  "playlist_name": "Urbano: Latino Vibes",
+  "playlist_genre": "latin",
+  "playlist_songs": 88,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6v0lAdFF4haL8xjBIUjtOw",
+      "track_name": "Te Robaré",
+      "track_artist": "Nicky Jam",
+      "tempo": 175.997,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.752
+    },
+    {
+      "track_id": "0xsAtU9TemtJgyVnlDNWo3",
+      "track_name": "La Bebe",
+      "track_artist": "Secreto \"El Famoso Biberon\"",
+      "tempo": 99.002,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.682
+    },
+    {
+      "track_id": "53ZAPx3Va2YTtRdBCJCyni",
+      "track_name": "Gucci X Supreme",
+      "track_artist": "Midoracks",
+      "tempo": 172.032,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.544
+    },
+    {
+      "track_id": "6owWrsY92TkKE3CvW2LsM9",
+      "track_name": "Ella Tiene Novio - Remix",
+      "track_artist": "Drako \"El Principe\"",
+      "tempo": 170.014,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.47
+    },
+    {
+      "track_id": "6Y4PDQv4XjYjHLeLmvyOt0",
+      "track_name": "Si Te Vas",
+      "track_artist": "Sech",
+      "tempo": 174.1,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.644
+    },
+    {
+      "track_id": "70zg99pT51vB4wlMS7e4q7",
+      "track_name": "La Playa - Remix",
+      "track_artist": "Myke Towers",
+      "tempo": 140.008,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.633
+    },
+    {
+      "track_id": "6K5BsR04ijf3FHNzjbaagD",
+      "track_name": "Si Se Da - Remix",
+      "track_artist": "Myke Towers",
+      "tempo": 93.999,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.672
+    },
+    {
+      "track_id": "6F6BPkZYKQfgwZVBugMpty",
+      "track_name": "Doble Cara",
+      "track_artist": "Arcangel",
+      "tempo": 96.004,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.468
+    },
+    {
+      "track_id": "1KdwnsWOvhM53vezy5ROuf",
+      "track_name": "No Te Debí Besar",
+      "track_artist": "C. Tangana",
+      "tempo": 75.233,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.684
+    },
+    {
+      "track_id": "4bTZeO72FwMa6wKOiqoynL",
+      "track_name": "Otro Trago - Remix",
+      "track_artist": "Sech",
+      "tempo": 175.988,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.79
+    },
+    {
+      "track_id": "7q3NthaBqFI6s0WnAlnIvq",
+      "track_name": "Velitas",
+      "track_artist": "Darell",
+      "tempo": 165.951,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.596
+    },
+    {
+      "track_id": "4AjWbAwRpxk2worpjNH5CS",
+      "track_name": "Quizás",
+      "track_artist": "Rich Music LTD",
+      "tempo": 176.075,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.815
+    },
+    {
+      "track_id": "7tjlKy75efLaSz5JYJq9Ru",
+      "track_name": "Perriando",
+      "track_artist": "Reykon",
+      "tempo": 179.967,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.624
+    },
+    {
+      "track_id": "2EEmzqzM70CybVspgM7YRT",
+      "track_name": "La Boca - Remix",
+      "track_artist": "Mau y Ricky",
+      "tempo": 92.992,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.773
+    },
+    {
+      "track_id": "40rXWke6SnXiGkSmaT8ZUr",
+      "track_name": "Fantasía",
+      "track_artist": "Ozuna",
+      "tempo": 180.074,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.719
+    },
+    {
+      "track_id": "7KbF6AdprOXEEHlsq11Z6d",
+      "track_name": "11 PM",
+      "track_artist": "Maluma",
+      "tempo": 95.692,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.712
+    },
+    {
+      "track_id": "2ohqtT8jp5VeSBAtBEpSqA",
+      "track_name": "Toxico",
+      "track_artist": "Brytiago",
+      "tempo": 90.028,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.63
+    },
+    {
+      "track_id": "79B6ZFqXNEBk1cFMdtXVkz",
+      "track_name": "Infiel",
+      "track_artist": "Eix",
+      "tempo": 87.67,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.514
+    },
+    {
+      "track_id": "7hynhxDoDpgMIV12JuVtNa",
+      "track_name": "UN PESO",
+      "track_artist": "J Balvin",
+      "tempo": 79.31,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.675
+    },
+    {
+      "track_id": "1aUGxXCz9QimNkKeiJtzZ7",
+      "track_name": "105 F Remix",
+      "track_artist": "KEVVO",
+      "tempo": 100.045,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.754
+    }
+  ]
+}

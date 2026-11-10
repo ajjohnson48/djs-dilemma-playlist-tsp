@@ -1,0 +1,413 @@
+{
+  "name": "n040_1",
+  "set": "main",
+  "n": 40,
+  "seed": 24000401,
+  "playlist_id": "37i9dQZF1DXarsfY89zXC6",
+  "playlist_name": "This Is Gloria Estefan",
+  "playlist_genre": "latin",
+  "playlist_songs": 44,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0uuw5iDAOlc0lr6Bco629e",
+      "track_name": "Tres Gotas De Agua Bendita",
+      "track_artist": "Gloria Estefan",
+      "tempo": 110.127,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.793
+    },
+    {
+      "track_id": "2xibZVK28LY9dr6gvqza7r",
+      "track_name": "Hold Me, Thrill Me, Kiss Me",
+      "track_artist": "Gloria Estefan",
+      "tempo": 109.403,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.553
+    },
+    {
+      "track_id": "0i00AL9toLfJeb4VlWLvSi",
+      "track_name": "Reach (NBC Olympic Version)",
+      "track_artist": "Gloria Estefan",
+      "tempo": 156.104,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.832
+    },
+    {
+      "track_id": "056uvAVDFOa7kv9idKPpf0",
+      "track_name": "I See Your Smile",
+      "track_artist": "Gloria Estefan",
+      "tempo": 79.187,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.457
+    },
+    {
+      "track_id": "5ctItM0sdr8V4N0bmPIX7h",
+      "track_name": "Hablemos el Mismo Idioma",
+      "track_artist": "Gloria Estefan",
+      "tempo": 93.743,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.66
+    },
+    {
+      "track_id": "7JjHd7734RnggNeXeOlLGa",
+      "track_name": "It's Too Late",
+      "track_artist": "Gloria Estefan",
+      "tempo": 99.9,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.504
+    },
+    {
+      "track_id": "505MTNh5kvgYCmroWGCTTF",
+      "track_name": "Coming Out of the Dark",
+      "track_artist": "Gloria Estefan",
+      "tempo": 131.865,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.425
+    },
+    {
+      "track_id": "1pZWORSXTFlZnrfxChRBaz",
+      "track_name": "1-2-3 - Single Version",
+      "track_artist": "Gloria Estefan",
+      "tempo": 126.423,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.855
+    },
+    {
+      "track_id": "07TaUxan2koUnBPPzrtU04",
+      "track_name": "Dr. Beat",
+      "track_artist": "Gloria Estefan",
+      "tempo": 117.517,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.679
+    },
+    {
+      "track_id": "3ZJiEiZRYzPkkmEoDX3EoV",
+      "track_name": "A Bailar",
+      "track_artist": "Gloria Estefan",
+      "tempo": 100.024,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.827
+    },
+    {
+      "track_id": "2sse25kdRSbaFvA8i0hynD",
+      "track_name": "Cuts Both Ways",
+      "track_artist": "Gloria Estefan",
+      "tempo": 83.718,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.309
+    },
+    {
+      "track_id": "5EExhZiAXIqw6M5FFGAiUb",
+      "track_name": "Turn the Beat Around",
+      "track_artist": "Gloria Estefan",
+      "tempo": 130.018,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.804
+    },
+    {
+      "track_id": "69FPnlWuRMKkHWfeLwDyNu",
+      "track_name": "No Llores",
+      "track_artist": "Gloria Estefan",
+      "tempo": 107.973,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.823
+    },
+    {
+      "track_id": "34js2TOQm9tf6xhefJ97HI",
+      "track_name": "Oye",
+      "track_artist": "Gloria Estefan",
+      "tempo": 130.102,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.885
+    },
+    {
+      "track_id": "5g0qn8cU7uTzbPwma79XdR",
+      "track_name": "Rhythm Is Gonna Get You",
+      "track_artist": "Gloria Estefan",
+      "tempo": 124.961,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.745
+    },
+    {
+      "track_id": "41LiGcvaTkXHyPjfsxKvWv",
+      "track_name": "Mi Tierra",
+      "track_artist": "Gloria Estefan",
+      "tempo": 99.16,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.668
+    },
+    {
+      "track_id": "413zm3wEjCThE6tMNPqe30",
+      "track_name": "Tu Fotografia",
+      "track_artist": "Gloria Estefan",
+      "tempo": 139.687,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.497
+    },
+    {
+      "track_id": "7awBgmQ3B0YscMXPBwE1gQ",
+      "track_name": "Get on Your Feet",
+      "track_artist": "Gloria Estefan",
+      "tempo": 123.934,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.779
+    },
+    {
+      "track_id": "1NFzONC2FpppkTTzX6eoHo",
+      "track_name": "Oye Mi Canto - Single Version",
+      "track_artist": "Gloria Estefan",
+      "tempo": 119.588,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.84
+    },
+    {
+      "track_id": "0BydwB73NiipwQLCCkQuwI",
+      "track_name": "No Me Dejes de Querer",
+      "track_artist": "Gloria Estefan",
+      "tempo": 83.287,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.889
+    },
+    {
+      "track_id": "1co9HQhp1tMkH3OEkb3vXV",
+      "track_name": "Here We Are",
+      "track_artist": "Gloria Estefan",
+      "tempo": 142.132,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.467
+    },
+    {
+      "track_id": "3PP7TRychfSQiAZgtq1Xjv",
+      "track_name": "Mi Buen Amor",
+      "track_artist": "Gloria Estefan",
+      "tempo": 119.935,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.388
+    },
+    {
+      "track_id": "647hl7pmyBzEhNQ5olMtr8",
+      "track_name": "Tus Ojos",
+      "track_artist": "Gloria Estefan",
+      "tempo": 98.354,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.661
+    },
+    {
+      "track_id": "3bTs8B3BQe3KwP5WQiN08h",
+      "track_name": "Anything for You",
+      "track_artist": "Gloria Estefan",
+      "tempo": 143.73,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.534
+    },
+    {
+      "track_id": "75ltnODzDPQQiralQWDnXm",
+      "track_name": "Abriendo Puertas",
+      "track_artist": "Gloria Estefan",
+      "tempo": 97.297,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.858
+    },
+    {
+      "track_id": "3AloB0Mg11pjqmUvjKfahn",
+      "track_name": "Words Get in the Way",
+      "track_artist": "Gloria Estefan",
+      "tempo": 155.843,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.515
+    },
+    {
+      "track_id": "0gwq583qFgPczMTFBCB9wu",
+      "track_name": "Hoy - Spanish Version",
+      "track_artist": "Gloria Estefan",
+      "tempo": 98.078,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.687
+    },
+    {
+      "track_id": "5qCGWnqTwE8SDbhmFBQWSs",
+      "track_name": "Por un Beso",
+      "track_artist": "Gloria Estefan",
+      "tempo": 92.533,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.455
+    },
+    {
+      "track_id": "0EG1aud0wJV0BneTJDifof",
+      "track_name": "No Será Fácil",
+      "track_artist": "Gloria Estefan",
+      "tempo": 135.427,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.204
+    },
+    {
+      "track_id": "5ujxa8Vbpure9NhencrpyA",
+      "track_name": "Tres Deseos (Three Wishes)",
+      "track_artist": "ITA - CACHAO",
+      "tempo": 130.942,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.899
+    },
+    {
+      "track_id": "4qan0qNCFAEu6A2hcwPETn",
+      "track_name": "Wepa",
+      "track_artist": "Gloria Estefan",
+      "tempo": 144.933,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.749
+    },
+    {
+      "track_id": "0AqqDLLZzjk2Qt2FONlGzG",
+      "track_name": "Un día a la vez",
+      "track_artist": "Gloria Estefan",
+      "tempo": 105.129,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.849
+    },
+    {
+      "track_id": "4aMT5LHe8A2uIc11H8Cx2m",
+      "track_name": "Conga",
+      "track_artist": "Gloria Estefan",
+      "tempo": 122.219,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.805
+    },
+    {
+      "track_id": "0nkzJiXbyX66rnuabOJXBb",
+      "track_name": "One Day at a Time",
+      "track_artist": "Gloria Estefan",
+      "tempo": 105.01,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.872
+    },
+    {
+      "track_id": "7pWtnNjTrdZ4OiCZUK9BQ2",
+      "track_name": "Think I'm In Love Again",
+      "track_artist": "Paul Anka",
+      "tempo": 130.046,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.463
+    },
+    {
+      "track_id": "3RVFcKmgDFuYeYIdxBXK8K",
+      "track_name": "Can't Stay Away from You",
+      "track_artist": "Gloria Estefan",
+      "tempo": 155.467,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.295
+    },
+    {
+      "track_id": "6qQyG6BLQi0hvqdmMxOrlG",
+      "track_name": "No Te Olvidaré",
+      "track_artist": "Gloria Estefan",
+      "tempo": 143.908,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.445
+    },
+    {
+      "track_id": "2JRANskTqp0wzBjxrJd8ek",
+      "track_name": "Si Voy a Perderte",
+      "track_artist": "Gloria Estefan",
+      "tempo": 82.226,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.34
+    },
+    {
+      "track_id": "1FbpSsdmMeqNu226tMXRqP",
+      "track_name": "Ayer",
+      "track_artist": "Gloria Estefan",
+      "tempo": 88.052,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.642
+    },
+    {
+      "track_id": "0DCxAJasKxjhODdqpF4s36",
+      "track_name": "Everlasting Love",
+      "track_artist": "Gloria Estefan",
+      "tempo": 128.871,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.817
+    }
+  ]
+}

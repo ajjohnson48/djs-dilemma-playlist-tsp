@@ -1,0 +1,93 @@
+{
+  "name": "n008_4",
+  "set": "main",
+  "n": 8,
+  "seed": 24000084,
+  "playlist_id": "53CmFroG6MWR5reOOXJX6B",
+  "playlist_name": "Gothic / Industrial / Mittelalter / EBM / Futurepop / Gothik / Electropop",
+  "playlist_genre": "pop",
+  "playlist_songs": 95,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5Du6gEDduLCB9FIm9xIE4w",
+      "track_name": "Tainted Love",
+      "track_artist": "Soft Cell",
+      "tempo": 143.223,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.493
+    },
+    {
+      "track_id": "78cQDh4thpWSE4DeTCBeDE",
+      "track_name": "Such mich find mich",
+      "track_artist": "OOMPH!",
+      "tempo": 127.023,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.885
+    },
+    {
+      "track_id": "7gpRS0qMf9tnSlBRAP1ERX",
+      "track_name": "Periculär (Richtfest II)",
+      "track_artist": "[:SITD:]",
+      "tempo": 105.012,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.918
+    },
+    {
+      "track_id": "34HsljNJ5u8aOTpZMb9O76",
+      "track_name": "Cold Massive Blue",
+      "track_artist": "Wynardtage",
+      "tempo": 125.929,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.766
+    },
+    {
+      "track_id": "5qjdDjPPhb1obzkX3vrjUI",
+      "track_name": "Space & Time",
+      "track_artist": "VNV Nation",
+      "tempo": 126.999,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.794
+    },
+    {
+      "track_id": "5eddlmNETuP9mhjBLWNLOV",
+      "track_name": "Destroy Me",
+      "track_artist": "Unter Null",
+      "tempo": 126.97,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.745
+    },
+    {
+      "track_id": "4bnNwCbIo9vxlIpu88KV0K",
+      "track_name": "Der Mussolini - 1998 - Remaster",
+      "track_artist": "DAF",
+      "tempo": 156.308,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.796
+    },
+    {
+      "track_id": "6WirIUSpGjB8iQ5o4U8JJ8",
+      "track_name": "Hard Bass Hard Soundz",
+      "track_artist": "X-RX",
+      "tempo": 142.959,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.985
+    }
+  ]
+}

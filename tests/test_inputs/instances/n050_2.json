@@ -1,0 +1,513 @@
+{
+  "name": "n050_2",
+  "set": "main",
+  "n": 50,
+  "seed": 24000502,
+  "playlist_id": "3d2JFEbvcx7p2CHkBaQeMZ",
+  "playlist_name": "Happy EDM",
+  "playlist_genre": "edm",
+  "playlist_songs": 87,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5AsC2kPe77WqeeKNVWxrI0",
+      "track_name": "Love You Harder",
+      "track_artist": "Carter",
+      "tempo": 159.799,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.527
+    },
+    {
+      "track_id": "1qcyw35R6PiMBYfSSK7gDm",
+      "track_name": "Say It (feat. Tove Lo) [Illenium Remix]",
+      "track_artist": "Flume",
+      "tempo": 149.69,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.769
+    },
+    {
+      "track_id": "1x5sYLZiu9r5E43kMlt9f8",
+      "track_name": "Symphony (feat. Zara Larsson)",
+      "track_artist": "Clean Bandit",
+      "tempo": 122.863,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.629
+    },
+    {
+      "track_id": "5lNuqFVMca4vPupY10cH0J",
+      "track_name": "No Promises (feat. Demi Lovato)",
+      "track_artist": "Cheat Codes",
+      "tempo": 112.961,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.619
+    },
+    {
+      "track_id": "1nas007nDbzLwDGwvMdz79",
+      "track_name": "How You Love Me",
+      "track_artist": "3LAU",
+      "tempo": 127.961,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.789
+    },
+    {
+      "track_id": "5knuzwU65gJK7IF5yJsuaW",
+      "track_name": "Rockabye (feat. Sean Paul & Anne-Marie)",
+      "track_artist": "Clean Bandit",
+      "tempo": 101.965,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.763
+    },
+    {
+      "track_id": "0jPU39bL0SrCmYc1RwbFkX",
+      "track_name": "Hero (feat. Christina Perri)",
+      "track_artist": "Cash Cash",
+      "tempo": 149.876,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.85
+    },
+    {
+      "track_id": "12mGwph2YzDIlChtq3EdXP",
+      "track_name": "Alone",
+      "track_artist": "Marshmello",
+      "tempo": 142.011,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.953
+    },
+    {
+      "track_id": "0bmB3nzQuHBfI6nM4SETVu",
+      "track_name": "Surrender",
+      "track_artist": "Cash Cash",
+      "tempo": 127.947,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.894
+    },
+    {
+      "track_id": "6vit6hVkFt5cf3eWTG2oDC",
+      "track_name": "I'm Not Over (Radio Edit) [feat. Tash]",
+      "track_artist": "Hellberg",
+      "tempo": 127.975,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.791
+    },
+    {
+      "track_id": "1lCfZOuD64LR9J1woSivou",
+      "track_name": "Dark Side - Shew Remix",
+      "track_artist": "Phoebe Ryan",
+      "tempo": 166.056,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.844
+    },
+    {
+      "track_id": "4Uem7GbHwFucQQUS2f01dU",
+      "track_name": "Collide (feat. Collin McLoughlin) - Radio Edit",
+      "track_artist": "Laidback Luke",
+      "tempo": 127.928,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.948
+    },
+    {
+      "track_id": "6hJSH3jS9jG6khVclppBJw",
+      "track_name": "Till It Hurts",
+      "track_artist": "Yellow Claw",
+      "tempo": 145.055,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.886
+    },
+    {
+      "track_id": "7d370xeaJldl9wZ6QnL3zs",
+      "track_name": "Powerful",
+      "track_artist": "Major Lazer",
+      "tempo": 97.479,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.792
+    },
+    {
+      "track_id": "4m44w58OgkMpRrFaw6f4QJ",
+      "track_name": "A Sky Full of Stars - Hardwell Remix",
+      "track_artist": "Coldplay",
+      "tempo": 127.954,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.648
+    },
+    {
+      "track_id": "3qO8p5ccCElEk2MMAI0u4J",
+      "track_name": "It's All on U (feat. Liam O'Donnell)",
+      "track_artist": "ILLENIUM",
+      "tempo": 147.946,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.82
+    },
+    {
+      "track_id": "1oUb2nyyq0IWVj1nsuft0H",
+      "track_name": "How to Love (feat. Sofia Reyes)",
+      "track_artist": "Cash Cash",
+      "tempo": 118.894,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.894
+    },
+    {
+      "track_id": "44906V2WC6k59u06A8CO9D",
+      "track_name": "Lights - Single Version",
+      "track_artist": "Ellie Goulding",
+      "tempo": 120.031,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.799
+    },
+    {
+      "track_id": "7j3HTSCtsbMGDUBwiAP7pw",
+      "track_name": "Limitless (feat. Delaney Jane)",
+      "track_artist": "Adventure Club",
+      "tempo": 80.01,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.724
+    },
+    {
+      "track_id": "1HfPcQ3c2HyGeID3u1lmCa",
+      "track_name": "She Wolf (Falling to Pieces) (feat. Sia)",
+      "track_artist": "David Guetta",
+      "tempo": 129.973,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.857
+    },
+    {
+      "track_id": "6BaCraQ9xeLYg4Sb9TBT2X",
+      "track_name": "Feels (feat. Pharrell Williams, Katy Perry & Big Sean)",
+      "track_artist": "Calvin Harris",
+      "tempo": 101.018,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.745
+    },
+    {
+      "track_id": "3WtCu35qpzGCLIGa8pczdu",
+      "track_name": "Colors - Audien Remix",
+      "track_artist": "Halsey",
+      "tempo": 134.932,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.885
+    },
+    {
+      "track_id": "14eqkkICgX9BTqL8qykxJ7",
+      "track_name": "Emergency",
+      "track_artist": "Pegboard Nerds",
+      "tempo": 127.992,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.961
+    },
+    {
+      "track_id": "3ebXMykcMXOcLeJ9xZ17XH",
+      "track_name": "Scared to Be Lonely",
+      "track_artist": "Martin Garrix",
+      "tempo": 137.972,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.54
+    },
+    {
+      "track_id": "3mha0HzD52axbosG3H4Xsm",
+      "track_name": "Rise Up",
+      "track_artist": "Imagine Dragons",
+      "tempo": 93.702,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.73
+    },
+    {
+      "track_id": "3D6FxHXduqSEY5uBfEPuSD",
+      "track_name": "Aftershock (feat. Jacquie)",
+      "track_artist": "Cash Cash",
+      "tempo": 129.011,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.811
+    },
+    {
+      "track_id": "05dL7chWJaVjMJnGO1YCKk",
+      "track_name": "Untouchable",
+      "track_artist": "Tritonal",
+      "tempo": 128.959,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.795
+    },
+    {
+      "track_id": "0KKkJNfGyhkQ5aFogxQAPU",
+      "track_name": "That's What I Like",
+      "track_artist": "Bruno Mars",
+      "tempo": 134.066,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.56
+    },
+    {
+      "track_id": "6BLOGv41SktD5DjhCcqwah",
+      "track_name": "Truth (Dabin Remix)",
+      "track_artist": "Tristam",
+      "tempo": 140.059,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.748
+    },
+    {
+      "track_id": "4qABfS1RaGVXdBhj2BQyhO",
+      "track_name": "Runaway (U & I)",
+      "track_artist": "Galantis",
+      "tempo": 126.008,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.805
+    },
+    {
+      "track_id": "5mOVGtU5mxgZWfdo8FyxMf",
+      "track_name": "Electricity",
+      "track_artist": "Culture Code",
+      "tempo": 125.922,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.754
+    },
+    {
+      "track_id": "7MmG8p0F9N3C4AXdK6o6Eb",
+      "track_name": "Outside",
+      "track_artist": "Calvin Harris",
+      "tempo": 128.035,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.823
+    },
+    {
+      "track_id": "2TsMgZTaacXikcOAEezzyk",
+      "track_name": "The Girl (feat. Cozi Zuehlsdorff)",
+      "track_artist": "Hellberg",
+      "tempo": 125.993,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.72
+    },
+    {
+      "track_id": "6TCk1yecQRDU5sXG3vjTYj",
+      "track_name": "This Is Living",
+      "track_artist": "Hillsong Young & Free",
+      "tempo": 128.013,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.856
+    },
+    {
+      "track_id": "4UIAJ1WnUvAPPdkzq2rn1i",
+      "track_name": "Catch Me (feat. Naaz)",
+      "track_artist": "Flux Pavilion",
+      "tempo": 144.933,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.916
+    },
+    {
+      "track_id": "07nH4ifBxUB4lZcsf44Brn",
+      "track_name": "Blame",
+      "track_artist": "Calvin Harris",
+      "tempo": 128.017,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.856
+    },
+    {
+      "track_id": "7j56HrjR9cGzvekvZY3Faz",
+      "track_name": "HandClap",
+      "track_artist": "Fitz and The Tantrums",
+      "tempo": 139.956,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.836
+    },
+    {
+      "track_id": "0aAVBcORefVNADGxgqh8XM",
+      "track_name": "Getaway",
+      "track_artist": "Tritonal",
+      "tempo": 128.138,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.723
+    },
+    {
+      "track_id": "2ULg8Cw0Ckn5JDGUkCNXko",
+      "track_name": "Hung Up",
+      "track_artist": "Tritonal",
+      "tempo": 119.824,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.726
+    },
+    {
+      "track_id": "4nP6jRqPZjFGDfBZpwxwh2",
+      "track_name": "Our Story - Radio Edit",
+      "track_artist": "Mako",
+      "tempo": 128.097,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.689
+    },
+    {
+      "track_id": "0ByMNEPAPpOR5H69DVrTNy",
+      "track_name": "Don't Stop The Music",
+      "track_artist": "Rihanna",
+      "tempo": 122.668,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.669
+    },
+    {
+      "track_id": "47zREtxQZ3cHHIZwUQnuuN",
+      "track_name": "Never Be Like You (feat. Kai)",
+      "track_artist": "Flume",
+      "tempo": 119.907,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.552
+    },
+    {
+      "track_id": "2QD4C6RRHgRNRAyrfnoeAo",
+      "track_name": "Play Hard (feat. Ne-Yo & Akon)",
+      "track_artist": "David Guetta",
+      "tempo": 130.072,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.921
+    },
+    {
+      "track_id": "2UPXQ1UumX1qBh8COMbo6K",
+      "track_name": "Staring At The Sun",
+      "track_artist": "Vanic",
+      "tempo": 105.034,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.737
+    },
+    {
+      "track_id": "6QprbmHDb3yVNVTwlmaTkS",
+      "track_name": "Blackout",
+      "track_artist": "Tritonal",
+      "tempo": 141.889,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.739
+    },
+    {
+      "track_id": "4YK48OgaAKpBEaRS7ZhCuf",
+      "track_name": "Wake - Live",
+      "track_artist": "Hillsong Young & Free",
+      "tempo": 131.03,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.979
+    },
+    {
+      "track_id": "0SWR0r19WhdCRFzkxBlYJW",
+      "track_name": "Lightning (feat. John Rzeznik)",
+      "track_artist": "Cash Cash",
+      "tempo": 129.068,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.785
+    },
+    {
+      "track_id": "3rfhI32Il2hVRKDkuGeeen",
+      "track_name": "Hey Baby (Drop It to the Floor)",
+      "track_artist": "Pitbull",
+      "tempo": 128.021,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.913
+    },
+    {
+      "track_id": "2nHYDKaWCLNGYMPF0mNLCr",
+      "track_name": "Bonbon",
+      "track_artist": "Era Istrefi",
+      "tempo": 126.477,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.681
+    },
+    {
+      "track_id": "0gE8dn0iFfXoSLLakAPDKZ",
+      "track_name": "Gravity - Radio Edit",
+      "track_artist": "Kevin Wild",
+      "tempo": 127.929,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.978
+    }
+  ]
+}

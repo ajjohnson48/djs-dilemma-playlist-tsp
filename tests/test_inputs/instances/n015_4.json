@@ -1,0 +1,163 @@
+{
+  "name": "n015_4",
+  "set": "main",
+  "n": 15,
+  "seed": 24000154,
+  "playlist_id": "5vIdb67lQcdFwoVkE4UMep",
+  "playlist_name": "The Edge of Indie Poptimism",
+  "playlist_genre": "pop",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "3sevlI1P7FQdW3enywfz1O",
+      "track_name": "I Read U Like a Book",
+      "track_artist": "Simon Loof",
+      "tempo": 125.956,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.58
+    },
+    {
+      "track_id": "4E35NIHOYy1kV01EFr04B0",
+      "track_name": "Miss Me",
+      "track_artist": "Cadence Floria",
+      "tempo": 130.045,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.37
+    },
+    {
+      "track_id": "3IB6XJvP4GlaUl1TOBeVoO",
+      "track_name": "Party City",
+      "track_artist": "Charlotte Rose Benjamin",
+      "tempo": 144.971,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.693
+    },
+    {
+      "track_id": "6qONQJm59lYOH2Ioa5bb9X",
+      "track_name": "Love Letters and Cigarettes",
+      "track_artist": "Liv Young",
+      "tempo": 94.111,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.678
+    },
+    {
+      "track_id": "5Ng5imfPCY4S1RxugcYd3g",
+      "track_name": "Did I Do Something Wrong?",
+      "track_artist": "Bex",
+      "tempo": 123.828,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.28
+    },
+    {
+      "track_id": "0UreG2A8t2D4s0DycjmAbS",
+      "track_name": "don't give up on me",
+      "track_artist": "pink roses",
+      "tempo": 177.896,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.74
+    },
+    {
+      "track_id": "1OJMt4A0eFFg5xHwTu0D08",
+      "track_name": "Orange",
+      "track_artist": "Sophie Holohan",
+      "tempo": 113.98,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.554
+    },
+    {
+      "track_id": "3qfoXvz6lLGKE8Ry0All1K",
+      "track_name": "To Comprehend",
+      "track_artist": "Marrakesh",
+      "tempo": 141.997,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.656
+    },
+    {
+      "track_id": "63hp6LPXZ4OcrhBCuipNoN",
+      "track_name": "She Got the Moon",
+      "track_artist": "Berry Juice",
+      "tempo": 115.991,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.632
+    },
+    {
+      "track_id": "65vbAXYhz1L3pa0SRxw9Tw",
+      "track_name": "Could Be Fun",
+      "track_artist": "Banana Club",
+      "tempo": 118.011,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.49
+    },
+    {
+      "track_id": "0afR4ctrn6l22hzCFh8RYY",
+      "track_name": "All Over Me",
+      "track_artist": "Cards",
+      "tempo": 145.91,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.596
+    },
+    {
+      "track_id": "7pWweQxIFyIV7OGkJZLyib",
+      "track_name": "Break The Sky",
+      "track_artist": "Dust of Apollon",
+      "tempo": 75.984,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.536
+    },
+    {
+      "track_id": "0Dm6IRxyvcPamWqUXOLATr",
+      "track_name": "Access",
+      "track_artist": "Jungle Animals",
+      "tempo": 91.982,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.55
+    },
+    {
+      "track_id": "7aFti8ewDDCJtNvFcijJZ3",
+      "track_name": "Odeia",
+      "track_artist": "I See Colors",
+      "tempo": 139.986,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.63
+    },
+    {
+      "track_id": "5KwVSqf6TkzKQk0bG7owyH",
+      "track_name": "Shut It Down",
+      "track_artist": "Georgia Dutton",
+      "tempo": 103.027,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.324
+    }
+  ]
+}

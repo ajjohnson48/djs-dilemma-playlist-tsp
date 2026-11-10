@@ -1,0 +1,20 @@
+# Python bytecode and tool caches
+__pycache__/
+*.egg-info
+.pytest_cache/
+
+# Virtual environments
+.venv/
+
+# The Spotify dataset is downloaded by `make data` (data/fetch_dataset.py), not committed
+data/raw/
+
+# Scratch output from experiment runs
+results/tmp/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# AI Statement: Generative AI (Claude Opus 5.5) was used while making this code

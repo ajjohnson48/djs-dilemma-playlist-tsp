@@ -1,0 +1,123 @@
+{
+  "name": "n011_5",
+  "set": "main",
+  "n": 11,
+  "seed": 24000115,
+  "playlist_id": "37i9dQZF1DXcZDD7cfEKhW",
+  "playlist_name": "Pop Remix",
+  "playlist_genre": "pop",
+  "playlist_songs": 70,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6e0CvGZf7CouOpYF8toXHC",
+      "track_name": "Body On My",
+      "track_artist": "Loud Luxury",
+      "tempo": 121.985,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.726
+    },
+    {
+      "track_id": "5Vwgf4MVO0vLv8fbxaGGiW",
+      "track_name": "Paradise - Bazzi vs. Black Caviar Remix",
+      "track_artist": "Bazzi vs.",
+      "tempo": 124.019,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.815
+    },
+    {
+      "track_id": "08rBIlTMXlF5uEHobZglxv",
+      "track_name": "Million Pieces - M-22 Remix",
+      "track_artist": "Bastille",
+      "tempo": 123.951,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.992
+    },
+    {
+      "track_id": "5Shjuje8PRcX7ueEVajrLH",
+      "track_name": "Loco Contigo (with J. Balvin & Tyga) - Cedric Gervais Remix",
+      "track_artist": "DJ Snake",
+      "tempo": 124.002,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.84
+    },
+    {
+      "track_id": "7p4jpmyBnOpqQ3rSGJzZ7w",
+      "track_name": "Quite Miss Home - Steve Void Remix",
+      "track_artist": "James Arthur",
+      "tempo": 124.975,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.815
+    },
+    {
+      "track_id": "55nMnifaQWKe3f9cbwOXwx",
+      "track_name": "Summer Days (feat. Macklemore & Patrick Stump of Fall Out Boy) - Tiësto Remix",
+      "track_artist": "Martin Garrix",
+      "tempo": 126.07,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.78
+    },
+    {
+      "track_id": "5qCrT9lVmIGxqB8i6bb83P",
+      "track_name": "Lovers + Strangers - GATTÜSO Remix",
+      "track_artist": "Starley",
+      "tempo": 125.977,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.821
+    },
+    {
+      "track_id": "1ppOGANOzMT01Cxh9jx4hN",
+      "track_name": "Cool Kids",
+      "track_artist": "Olympis",
+      "tempo": 126.1,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.5
+    },
+    {
+      "track_id": "5scxjvcdozadBoRRN0UMaM",
+      "track_name": "White Mercedes - EDX's Miami Sunset Remix",
+      "track_artist": "Charli XCX",
+      "tempo": 124.008,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.773
+    },
+    {
+      "track_id": "4sqABRRGU7CzcHXCyxUzFw",
+      "track_name": "Do You Mean (feat. Ty Dolla $ign & bülow) - Myon Remix",
+      "track_artist": "The Chainsmokers",
+      "tempo": 110.018,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.889
+    },
+    {
+      "track_id": "4YaU1EjXIkdRdkOI4cCZys",
+      "track_name": "Signs - Eden Prince Remix",
+      "track_artist": "Starley",
+      "tempo": 121.993,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.814
+    }
+  ]
+}

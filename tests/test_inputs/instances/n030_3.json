@@ -1,0 +1,313 @@
+{
+  "name": "n030_3",
+  "set": "main",
+  "n": 30,
+  "seed": 24000303,
+  "playlist_id": "3X4HmijjKdwwLonCrOOEAZ",
+  "playlist_name": "80s-90s R&B / New Jack Swing / Funk / Dance / Soul",
+  "playlist_genre": "r&b",
+  "playlist_songs": 57,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "2kWJXkOSbEHAF2NucFv9SN",
+      "track_name": "Roll the Dice",
+      "track_artist": "Color Me Badd",
+      "tempo": 111.366,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.899
+    },
+    {
+      "track_id": "3naqVKAWQJyghdX9VzYEJA",
+      "track_name": "His Story",
+      "track_artist": "TLC",
+      "tempo": 106.74,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.714
+    },
+    {
+      "track_id": "2vG1yrWSMiL6egg6w4e9ma",
+      "track_name": "Free Your Mind",
+      "track_artist": "En Vogue",
+      "tempo": 100.026,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.831
+    },
+    {
+      "track_id": "4zAxfkmJqsaHqFu1YPMS5a",
+      "track_name": "You're Always On My Mind",
+      "track_artist": "SWV",
+      "tempo": 137.534,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.583
+    },
+    {
+      "track_id": "6hazdpTPlt5W2BTCGYKBoj",
+      "track_name": "Delirious",
+      "track_artist": "Prince",
+      "tempo": 99.91,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.402
+    },
+    {
+      "track_id": "2H7PHVdQ3mXqEHXcvclTB0",
+      "track_name": "1999",
+      "track_artist": "Prince",
+      "tempo": 118.523,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.73
+    },
+    {
+      "track_id": "2tUBqZG2AbRi7Q0BIrVrEj",
+      "track_name": "I Wanna Dance with Somebody (Who Loves Me)",
+      "track_artist": "Whitney Houston",
+      "tempo": 118.814,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.824
+    },
+    {
+      "track_id": "66BlLSG6ImOYNPttwSw3Wl",
+      "track_name": "Jezebel",
+      "track_artist": "Sade",
+      "tempo": 92.439,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.228
+    },
+    {
+      "track_id": "0QJO0Pb4yfzXIbVcidpy4m",
+      "track_name": "Love Is Stronger Than Pride",
+      "track_artist": "Sade",
+      "tempo": 87.617,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.335
+    },
+    {
+      "track_id": "3KwBXx4v79jKrITc0WBw6H",
+      "track_name": "Whip Appeal",
+      "track_artist": "Babyface",
+      "tempo": 109.616,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.453
+    },
+    {
+      "track_id": "0t6DdFmFQhQYWhmfa5FJer",
+      "track_name": "You Give Good Love",
+      "track_artist": "Whitney Houston",
+      "tempo": 74.802,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.365
+    },
+    {
+      "track_id": "2X6okzhnNPSzh9yxDMHHe3",
+      "track_name": "U Got the Look",
+      "track_artist": "Prince",
+      "tempo": 122.363,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.453
+    },
+    {
+      "track_id": "1VmXoVzoyD6Jr1dFLcrOTx",
+      "track_name": "Coming Home",
+      "track_artist": "SWV",
+      "tempo": 108.093,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.752
+    },
+    {
+      "track_id": "4PUgCtazseRV9gXm8topvU",
+      "track_name": "You Can Be Mine",
+      "track_artist": "Janet Jackson",
+      "tempo": 113.707,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.787
+    },
+    {
+      "track_id": "5hWdgGVcfTeLPAiHM6EZG9",
+      "track_name": "Good Vibrations",
+      "track_artist": "Marky Mark And The Funky Bunch",
+      "tempo": 121.656,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.951
+    },
+    {
+      "track_id": "0N2qqQyAeMwXJpYRLlaKr3",
+      "track_name": "I Wanna Sex You Up - Single Mix",
+      "track_artist": "Color Me Badd",
+      "tempo": 201.799,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.591
+    },
+    {
+      "track_id": "40kJxdeSmQieEgTgShXumm",
+      "track_name": "Because Of Love",
+      "track_artist": "Janet Jackson",
+      "tempo": 112.37,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.878
+    },
+    {
+      "track_id": "6yK7QgE4H7dIzHa9EV4FKL",
+      "track_name": "If I Was Your Girlfriend",
+      "track_artist": "Prince",
+      "tempo": 96.74,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.366
+    },
+    {
+      "track_id": "51H2y6YrNNXcy3dfc3qSbA",
+      "track_name": "When Doves Cry",
+      "track_artist": "Prince",
+      "tempo": 126.47,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.989
+    },
+    {
+      "track_id": "0CeOseGlRvn6zFoMLDvtsa",
+      "track_name": "Beside You",
+      "track_artist": "Karyn White",
+      "tempo": 74.77,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.486
+    },
+    {
+      "track_id": "0QeI79sp1vS8L3JgpEO7mD",
+      "track_name": "Let's Go Crazy",
+      "track_artist": "Prince",
+      "tempo": 195.815,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.93
+    },
+    {
+      "track_id": "765k9tDIFOnoOfkO2cgitB",
+      "track_name": "Take Me with U",
+      "track_artist": "Prince",
+      "tempo": 121.92,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.814
+    },
+    {
+      "track_id": "3IuRN5tplfZD56XYAHPvZ9",
+      "track_name": "Whatta Man",
+      "track_artist": "Salt-N-Pepa",
+      "tempo": 173.086,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.667
+    },
+    {
+      "track_id": "3333YXdcyths5CB8v28dZj",
+      "track_name": "Let's Wait Awhile",
+      "track_artist": "Janet Jackson",
+      "tempo": 172.647,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.2
+    },
+    {
+      "track_id": "1QObH6m6jPyOHBLW2RLEpo",
+      "track_name": "Color Me Badd",
+      "track_artist": "Color Me Badd",
+      "tempo": 107.886,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.512
+    },
+    {
+      "track_id": "49JVirKEYzK7SE2Nxnrk4K",
+      "track_name": "Shock Dat Monkey",
+      "track_artist": "TLC",
+      "tempo": 110.943,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.826
+    },
+    {
+      "track_id": "1lx8ddGT5wCD6W2xmLeRKG",
+      "track_name": "Saving All My Love for You",
+      "track_artist": "Whitney Houston",
+      "tempo": 99.304,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.264
+    },
+    {
+      "track_id": "0Bpi22ShKYtb49C9Bty7Ke",
+      "track_name": "The Bomb",
+      "track_artist": "All-4-One",
+      "tempo": 100.133,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.616
+    },
+    {
+      "track_id": "7mJq5UJOfh5yzyjCaiPaZH",
+      "track_name": "Some Kind Of Lover",
+      "track_artist": "Jody Watley",
+      "tempo": 118.73,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.596
+    },
+    {
+      "track_id": "64M7vSptOdMCuHwYzKuplj",
+      "track_name": "Looking For A New Love",
+      "track_artist": "Jody Watley",
+      "tempo": 109.18,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.432
+    }
+  ]
+}

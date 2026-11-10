@@ -1,0 +1,413 @@
+{
+  "name": "n040_5",
+  "set": "main",
+  "n": 40,
+  "seed": 24000405,
+  "playlist_id": "1T0ed6Mg0QIruHvcoWWIKy",
+  "playlist_name": "EDM 2019",
+  "playlist_genre": "edm",
+  "playlist_songs": 92,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5MhS1baQEdM4tTcK7DliM4",
+      "track_name": "Limitless",
+      "track_artist": "Bassjackers",
+      "tempo": 140.032,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.94
+    },
+    {
+      "track_id": "1Rmxhk9QkgjJAPifwkA4uM",
+      "track_name": "The Same Way",
+      "track_artist": "Don Diablo",
+      "tempo": 124.106,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.71
+    },
+    {
+      "track_id": "7gbYL4WYj0QgvILOQIMkSv",
+      "track_name": "Good To Go",
+      "track_artist": "Aexcit",
+      "tempo": 120.04,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.658
+    },
+    {
+      "track_id": "4Bl3vhxLgSmTxbHTFR7eyd",
+      "track_name": "World At Our Feet",
+      "track_artist": "Timmy Trumpet",
+      "tempo": 137.958,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.749
+    },
+    {
+      "track_id": "2ItO4ZVCtwEHuLL6ygajGM",
+      "track_name": "Let The Music Take Control",
+      "track_artist": "W&W",
+      "tempo": 194.956,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.971
+    },
+    {
+      "track_id": "0Bk4P8WODpjxTzu4ry5PGQ",
+      "track_name": "LUNA",
+      "track_artist": "Sick Individuals",
+      "tempo": 128.081,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.982
+    },
+    {
+      "track_id": "78XfOXpUShe7mFwhjBEd94",
+      "track_name": "My Best Life (feat. Mike Waters) - Club Mix",
+      "track_artist": "KSHMR",
+      "tempo": 120.201,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.921
+    },
+    {
+      "track_id": "5oxq2hf8u0S8RVypWZgjLf",
+      "track_name": "Trouble",
+      "track_artist": "VASSY",
+      "tempo": 125.053,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.698
+    },
+    {
+      "track_id": "68LU6iCy4H9j83fge97fGI",
+      "track_name": "Life",
+      "track_artist": "Uche",
+      "tempo": 118.964,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.873
+    },
+    {
+      "track_id": "087jDrmvAvTnduKPgGEUWp",
+      "track_name": "Dignity",
+      "track_artist": "Martin Silence",
+      "tempo": 120.056,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.698
+    },
+    {
+      "track_id": "4LRezd065bAMvBlpwMAkx6",
+      "track_name": "Thing For You - Don Diablo Remix",
+      "track_artist": "David Guetta",
+      "tempo": 124.071,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.886
+    },
+    {
+      "track_id": "1yZUIRNVfCMfdKs9h4i7Ij",
+      "track_name": "River",
+      "track_artist": "Sal & Smit",
+      "tempo": 124.983,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.596
+    },
+    {
+      "track_id": "34lSXdfXd2Xt75hi3mrfnN",
+      "track_name": "Fly",
+      "track_artist": "Cuebrick",
+      "tempo": 149.951,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.688
+    },
+    {
+      "track_id": "77rj41HJ2iSYuJYdcsucFq",
+      "track_name": "No Regrets (feat. Krewella) - KAAZE Remix",
+      "track_artist": "KSHMR",
+      "tempo": 127.873,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.897
+    },
+    {
+      "track_id": "7d40MrlRZ750AMf0J76uZT",
+      "track_name": "Orca",
+      "track_artist": "Oscar House",
+      "tempo": 124.022,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.615
+    },
+    {
+      "track_id": "4CVOUJki8YUWol3jhLphgs",
+      "track_name": "Power",
+      "track_artist": "Hardwell",
+      "tempo": 132.057,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.907
+    },
+    {
+      "track_id": "1cbrv9YOCoolOt1EGBLR2n",
+      "track_name": "Runnin'",
+      "track_artist": "Leo Salom",
+      "tempo": 125.978,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.733
+    },
+    {
+      "track_id": "6esyghesXQx99GiYex9zad",
+      "track_name": "Black Magic",
+      "track_artist": "Beathunterz",
+      "tempo": 128.022,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.634
+    },
+    {
+      "track_id": "5nvTSFuZHCKiuV4WCwCuTd",
+      "track_name": "Bleu Chanel (NA-NO Remix)",
+      "track_artist": "ARIA",
+      "tempo": 122.024,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.613
+    },
+    {
+      "track_id": "1BizaeYrg1YFBrbgi450AV",
+      "track_name": "The World Was Made for You",
+      "track_artist": "Galardo",
+      "tempo": 119.954,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.379
+    },
+    {
+      "track_id": "2grnKcEIRT8TPztjZDMJbh",
+      "track_name": "We Were Younger",
+      "track_artist": "Martin Silence",
+      "tempo": 124.035,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.828
+    },
+    {
+      "track_id": "4lDMA5DuVCCjGE5O7koap5",
+      "track_name": "Rock It (Radio Edit)",
+      "track_artist": "Ozi",
+      "tempo": 128.031,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.597
+    },
+    {
+      "track_id": "2devxXJUTEIFmgt8cXaqmO",
+      "track_name": "Why Boy",
+      "track_artist": "Steff da Campo",
+      "tempo": 120.018,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.924
+    },
+    {
+      "track_id": "6PqUdUGS4h5aGY7YyEGXr8",
+      "track_name": "All The Lies",
+      "track_artist": "Alok",
+      "tempo": 102.023,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.835
+    },
+    {
+      "track_id": "6osaMSJh9NguagEDQcZaKx",
+      "track_name": "Loco Contigo (feat. J. Balvin & Tyga)",
+      "track_artist": "DJ Snake",
+      "tempo": 192.091,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.758
+    },
+    {
+      "track_id": "1WoYl4FAEAv4Sy0kTCRle4",
+      "track_name": "Ontas (Te Pago El Uber)",
+      "track_artist": "Leandro Da Silva",
+      "tempo": 125.018,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.881
+    },
+    {
+      "track_id": "0u8G4v3ys9EM5zbdkRStOP",
+      "track_name": "Oh Mama Shake That Booty (feat. Lunar)",
+      "track_artist": "Martin Silence",
+      "tempo": 130.028,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.867
+    },
+    {
+      "track_id": "40UbcJWyWPqOWFvv4Dpvfc",
+      "track_name": "The King (with Dzeko)",
+      "track_artist": "Dimitri Vangelis & Wyman",
+      "tempo": 128.001,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.726
+    },
+    {
+      "track_id": "2LEBkdbw0xrvGDEJXaqsPa",
+      "track_name": "Young Love",
+      "track_artist": "Martin Silence",
+      "tempo": 125.963,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.838
+    },
+    {
+      "track_id": "3fpvPauIXMlx1WKeLvHNh0",
+      "track_name": "My World",
+      "track_artist": "Martin Silence",
+      "tempo": 120.038,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.948
+    },
+    {
+      "track_id": "0fbXFYtHPpq5fVNRGjxZrC",
+      "track_name": "Scrub The Ground (feat. DJ Funk)",
+      "track_artist": "Chocolate Puma",
+      "tempo": 126.982,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.887
+    },
+    {
+      "track_id": "3utCCAlvSP0yRCrqq0Wrpp",
+      "track_name": "TUTUTU",
+      "track_artist": "Quintino",
+      "tempo": 128.036,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.95
+    },
+    {
+      "track_id": "4EouOqmuTn64vk1CGhKL4G",
+      "track_name": "Blackout",
+      "track_artist": "Blasterjaxx",
+      "tempo": 130.048,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.919
+    },
+    {
+      "track_id": "592JiALLj5xL5Z6LuMmaOV",
+      "track_name": "Spaceship (feat. Uffie) - MOTi Remix",
+      "track_artist": "Galantis",
+      "tempo": 125.989,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.883
+    },
+    {
+      "track_id": "0nxYyX5PIHJqF4VSb4CIFV",
+      "track_name": "All This Love (feat. Harlœ)",
+      "track_artist": "Robin Schulz",
+      "tempo": 124.068,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.801
+    },
+    {
+      "track_id": "5NTDpRBKYzdsq2m77oNKyY",
+      "track_name": "Alive",
+      "track_artist": "R3HAB",
+      "tempo": 137.989,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.857
+    },
+    {
+      "track_id": "3F7LKUuasfyLrNCS1thKq0",
+      "track_name": "Turn Up",
+      "track_artist": "Dimitri Vegas & Like Mike",
+      "tempo": 130.017,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.949
+    },
+    {
+      "track_id": "6dwVoXGSsQ1TTL5aw987pi",
+      "track_name": "The Flight",
+      "track_artist": "Dimitri Vegas & Like Mike",
+      "tempo": 129.855,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.825
+    },
+    {
+      "track_id": "4tknhO5RmXIxnpoipMKBmG",
+      "track_name": "Monster - Robin Schulz Remix",
+      "track_artist": "LUM!X",
+      "tempo": 126.164,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.815
+    },
+    {
+      "track_id": "3GT2CBmJWIEdCpHiB31WYK",
+      "track_name": "Never Be Alone (feat. Aloe Blacc)",
+      "track_artist": "David Guetta",
+      "tempo": 126.012,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.906
+    }
+  ]
+}

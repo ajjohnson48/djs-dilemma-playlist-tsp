@@ -1,0 +1,213 @@
+{
+  "name": "n020_5",
+  "set": "main",
+  "n": 20,
+  "seed": 24000205,
+  "playlist_id": "5DyJsJZOpMJh34WvUrQzMV",
+  "playlist_name": "HIP&HOP",
+  "playlist_genre": "rap",
+  "playlist_songs": 94,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "45GtRWedzDAzG55MPosniU",
+      "track_name": "Show Me",
+      "track_artist": "Kid Ink",
+      "tempo": 98.092,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.512
+    },
+    {
+      "track_id": "4tCtwWceOPWzenK2HAIJSb",
+      "track_name": "Work from Home (feat. Ty Dolla $ign)",
+      "track_artist": "Fifth Harmony",
+      "tempo": 105.017,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.585
+    },
+    {
+      "track_id": "5cukM53srEM6uLvHxDEc2E",
+      "track_name": "No L's",
+      "track_artist": "Jerry Purpdrank",
+      "tempo": 134.912,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.729
+    },
+    {
+      "track_id": "1283wAzqC0bPu6Hdkgkqa8",
+      "track_name": "Ego - Radio Edit",
+      "track_artist": "Willy William",
+      "tempo": 99.999,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.919
+    },
+    {
+      "track_id": "4OqlUZGcMmd2s0SXxd8Jn3",
+      "track_name": "Wizard - Radio Edit",
+      "track_artist": "Martin Garrix",
+      "tempo": 127.844,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.916
+    },
+    {
+      "track_id": "0qy5D3OJre7SPJNMOL9I71",
+      "track_name": "Broccoli",
+      "track_artist": "DRAM",
+      "tempo": 145.99,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.525
+    },
+    {
+      "track_id": "4lb1T6jlPaavgh8MAUEeJY",
+      "track_name": "Trumpets - Radio Mix",
+      "track_artist": "Sak Noel",
+      "tempo": 199.891,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.731
+    },
+    {
+      "track_id": "2tlkU66loXhmV2JqTHlz5T",
+      "track_name": "Why You Always Hatin?",
+      "track_artist": "YG",
+      "tempo": 93.008,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.362
+    },
+    {
+      "track_id": "4AtfPLLTc3Pi1eP6mXGej8",
+      "track_name": "Trap Queen",
+      "track_artist": "Fetty Wap",
+      "tempo": 148.075,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.873
+    },
+    {
+      "track_id": "7iL6o9tox1zgHpKUfh9vuC",
+      "track_name": "In Da Club",
+      "track_artist": "50 Cent",
+      "tempo": 90.051,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.713
+    },
+    {
+      "track_id": "4JDZl9nKIAhAhDjw753u4X",
+      "track_name": "For Free",
+      "track_artist": "DJ Khaled",
+      "tempo": 103.521,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.571
+    },
+    {
+      "track_id": "4Li2WHPkuyCdtmokzW2007",
+      "track_name": "Ni**as In Paris",
+      "track_artist": "JAY-Z",
+      "tempo": 140.027,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.859
+    },
+    {
+      "track_id": "5yPpCPB5D4RLFpCvaK3n0f",
+      "track_name": "Bitch Betta Have My Money",
+      "track_artist": "Tyga",
+      "tempo": 97.978,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.741
+    },
+    {
+      "track_id": "0vPHA6ipjSD2B5lHKub21I",
+      "track_name": "Afro Trap Pt. 3 (Champions League)",
+      "track_artist": "MHD",
+      "tempo": 123.061,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.726
+    },
+    {
+      "track_id": "6JyuJFedEvPmdWQW0PkbGJ",
+      "track_name": "Purple Lamborghini (with Rick Ross)",
+      "track_artist": "Skrillex",
+      "tempo": 147.268,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.899
+    },
+    {
+      "track_id": "1NpW5kyvO4XrNJ3rnfcNy3",
+      "track_name": "Wild Ones (feat. Sia)",
+      "track_artist": "Flo Rida",
+      "tempo": 127.075,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.86
+    },
+    {
+      "track_id": "0azC730Exh71aQlOt9Zj3y",
+      "track_name": "This Is What You Came For",
+      "track_artist": "Calvin Harris",
+      "tempo": 123.963,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.928
+    },
+    {
+      "track_id": "6rQSrBHf7HlZjtcMZ4S4bO",
+      "track_name": "Safari",
+      "track_artist": "J Balvin",
+      "tempo": 180.044,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.687
+    },
+    {
+      "track_id": "7xVLFuuYdAvcTfcP3IG3dS",
+      "track_name": "Work REMIX (feat. A$AP Rocky, French Montana, Trinidad James & ScHoolboy Q)",
+      "track_artist": "A$AP Ferg",
+      "tempo": 130.009,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.733
+    },
+    {
+      "track_id": "44wmHY3GhgS4yRVBy7ykmG",
+      "track_name": "Baller Alert",
+      "track_artist": "Tyga",
+      "tempo": 162.093,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.635
+    }
+  ]
+}

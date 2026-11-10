@@ -1,0 +1,143 @@
+{
+  "name": "n013_4",
+  "set": "main",
+  "n": 13,
+  "seed": 24000134,
+  "playlist_id": "5glAD13obyL0G9SH9ukBz2",
+  "playlist_name": "Permanent Wave",
+  "playlist_genre": "rock",
+  "playlist_songs": 42,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "2aSqq7claHAcS7KJWI6lmO",
+      "track_name": "Evil",
+      "track_artist": "Interpol",
+      "tempo": 128.997,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.747
+    },
+    {
+      "track_id": "4qoikTP7LVRTkoCaNj8rgG",
+      "track_name": "Slow Hands",
+      "track_artist": "Interpol",
+      "tempo": 141.916,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.975
+    },
+    {
+      "track_id": "0Ui05Ov0s4PnRc4JI3Pilg",
+      "track_name": "My Favourite Game",
+      "track_artist": "The Cardigans",
+      "tempo": 143.339,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.777
+    },
+    {
+      "track_id": "1EyRK6kk3yW8ZmtqAPLZKJ",
+      "track_name": "All the Rage Back Home",
+      "track_artist": "Interpol",
+      "tempo": 84.491,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.91
+    },
+    {
+      "track_id": "2cop62KNgi55QqIozb5bMf",
+      "track_name": "Aviation",
+      "track_artist": "The Last Shadow Puppets",
+      "tempo": 172.978,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.915
+    },
+    {
+      "track_id": "1wo3UYTeizJHkwYIuLuBPF",
+      "track_name": "Champagne Supernova - Remastered",
+      "track_artist": "Oasis",
+      "tempo": 150.338,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.825
+    },
+    {
+      "track_id": "5ibELGcXGqX5x9TWFeNPxY",
+      "track_name": "Motorcycle Emptiness",
+      "track_artist": "Manic Street Preachers",
+      "tempo": 112.448,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.799
+    },
+    {
+      "track_id": "5dKBaysNJtfpyNTRa5lqDb",
+      "track_name": "A-Punk",
+      "track_artist": "Vampire Weekend",
+      "tempo": 174.923,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.821
+    },
+    {
+      "track_id": "3FzKPS0oVknVlCW3PhxIHl",
+      "track_name": "Debaser",
+      "track_artist": "Pixies",
+      "tempo": 135.516,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.885
+    },
+    {
+      "track_id": "3ufbsUF0fpOjHmBOGjYSQ0",
+      "track_name": "We Share The Same Skies",
+      "track_artist": "The Cribs",
+      "tempo": 147.368,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.931
+    },
+    {
+      "track_id": "1RTk31cNoWdx1HBRbkc02a",
+      "track_name": "The Rover",
+      "track_artist": "Interpol",
+      "tempo": 198.468,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.893
+    },
+    {
+      "track_id": "59XNy4523UcEvQfYM8fdQB",
+      "track_name": "Somebody Told Me",
+      "track_artist": "The Killers",
+      "tempo": 138.039,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.981
+    },
+    {
+      "track_id": "7GASUNtLpNwSmvLNkRSRiU",
+      "track_name": "Obstacle 1",
+      "track_artist": "Interpol",
+      "tempo": 120.533,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.941
+    }
+  ]
+}

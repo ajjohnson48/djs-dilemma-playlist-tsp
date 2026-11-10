@@ -1,0 +1,1013 @@
+{
+  "name": "n100_5",
+  "set": "main",
+  "n": 100,
+  "seed": 24001005,
+  "playlist_id": "0JmBB9HfrzDiZoPVRdv8ns",
+  "playlist_name": "Groovy // Funky // Neo-Soul",
+  "playlist_genre": "r&b",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6f5TuB9WtbA1g49A4DcMQ4",
+      "track_name": "Be Alright",
+      "track_artist": "Ariana Grande",
+      "tempo": 108.801,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.456
+    },
+    {
+      "track_id": "4TAob1aRbfOiNqlE8qSISX",
+      "track_name": "Late Night - ROM Remix",
+      "track_artist": "GoldLink",
+      "tempo": 102.999,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.746
+    },
+    {
+      "track_id": "5BtRfJTqNCdUiSpyapwmno",
+      "track_name": "Luh You",
+      "track_artist": "Anderson .Paak",
+      "tempo": 117.051,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.719
+    },
+    {
+      "track_id": "1UjyF6okUHhnVxaLV8ojsA",
+      "track_name": "Am I Wrong (feat. ScHoolboy Q)",
+      "track_artist": "Anderson .Paak",
+      "tempo": 115.04,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.799
+    },
+    {
+      "track_id": "7xsdtQsh9LsEbozDga5X8D",
+      "track_name": "Weight in Gold - Louis Futon",
+      "track_artist": "Gallant",
+      "tempo": 179.313,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.703
+    },
+    {
+      "track_id": "6r6C5X5flyxMfLDXcv9oVn",
+      "track_name": "Superstitious - Chris McClenney Remix",
+      "track_artist": "MKTO",
+      "tempo": 116.983,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.496
+    },
+    {
+      "track_id": "6KugjM6PRQO7eqLo9AfWiL",
+      "track_name": "Stay Close",
+      "track_artist": "Barney Artist",
+      "tempo": 110.135,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.647
+    },
+    {
+      "track_id": "5fqt5nfPEgbOuIajbZmkBv",
+      "track_name": "Me and Your Mama",
+      "track_artist": "Childish Gambino",
+      "tempo": 117.951,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.451
+    },
+    {
+      "track_id": "0t2myRMEMCi2SRyg5TEFLp",
+      "track_name": "Love$ick",
+      "track_artist": "Mura Masa",
+      "tempo": 88.89,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.776
+    },
+    {
+      "track_id": "0eWxDnXDbsR4h1kVk6rZdy",
+      "track_name": "Foggy Windows",
+      "track_artist": "Zacari",
+      "tempo": 114.046,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.385
+    },
+    {
+      "track_id": "1Z5B5x1vsgwmR6M4B8ndwU",
+      "track_name": "Palm Trees - Motez Remix",
+      "track_artist": "GoldLink",
+      "tempo": 113.007,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.67
+    },
+    {
+      "track_id": "1fSWxeRWN393cHwMmGMayj",
+      "track_name": "Let Me Be (feat. Bo Saris)",
+      "track_artist": "Bondax",
+      "tempo": 90.026,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.591
+    },
+    {
+      "track_id": "2qVKzWL2OhghV6nLOT6pBw",
+      "track_name": "Love Somebody - Mr. Carmack Remix",
+      "track_artist": "Ta-ku",
+      "tempo": 104.936,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.56
+    },
+    {
+      "track_id": "4LFW2NJj1rjAYXN724MiOb",
+      "track_name": "Illuminate",
+      "track_artist": "Good Times Ahead",
+      "tempo": 104.665,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.832
+    },
+    {
+      "track_id": "4YA0OHXqNGyNCTD4Mybpvq",
+      "track_name": "Like I'm on Fire (Kartell Remix)",
+      "track_artist": "Karma Kid",
+      "tempo": 123.001,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.391
+    },
+    {
+      "track_id": "4sv8shEvVY9iDo3cmJRWwU",
+      "track_name": "Spectrum - GEOTHEORY Remix",
+      "track_artist": "GoldLink",
+      "tempo": 115.108,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.796
+    },
+    {
+      "track_id": "0EDfF4djtCu48KZtSHx5jW",
+      "track_name": "Just A Lover - Pomo Remix",
+      "track_artist": "Hayden James",
+      "tempo": 113.879,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.755
+    },
+    {
+      "track_id": "2Nh2cMryoXl7BrZoIeN2Pr",
+      "track_name": "Dapper (feat. Anderson .Paak)",
+      "track_artist": "Domo Genesis",
+      "tempo": 112.568,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.594
+    },
+    {
+      "track_id": "0yelbFU0gJpmEOxJVahtD7",
+      "track_name": "Sober Thoughts - Chris McClenney Remix",
+      "track_artist": "GoldLink",
+      "tempo": 107.677,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.719
+    },
+    {
+      "track_id": "2RISD4aJrioDB54exm5WWM",
+      "track_name": "Fall in Love",
+      "track_artist": "GoldLink",
+      "tempo": 105.105,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.837
+    },
+    {
+      "track_id": "4JJIj448WHVYw2kEYfIj94",
+      "track_name": "Blood On Me",
+      "track_artist": "Sampha",
+      "tempo": 104.024,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.518
+    },
+    {
+      "track_id": "7EJzriJMDG1dLsTVyPKAzF",
+      "track_name": "Bruh",
+      "track_artist": "Jengi",
+      "tempo": 111.971,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.531
+    },
+    {
+      "track_id": "0z9PMxrUVfCLc3e7itESJL",
+      "track_name": "Whole Lotta Lovin' - LeMarquis Remix",
+      "track_artist": "Mustard",
+      "tempo": 120.043,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.786
+    },
+    {
+      "track_id": "002xjHwzEx66OWFV2IP9dk",
+      "track_name": "The Others",
+      "track_artist": "RIKA",
+      "tempo": 150.863,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.704
+    },
+    {
+      "track_id": "62tnsScYuep18LnQiQqHmX",
+      "track_name": "Kiss It Better - KAYTRANADA Edition",
+      "track_artist": "Rihanna",
+      "tempo": 108.049,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.498
+    },
+    {
+      "track_id": "1OklZefA3QDQIocxzTbpRQ",
+      "track_name": "Special Eyes",
+      "track_artist": "Xavier Omär",
+      "tempo": 110.982,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.539
+    },
+    {
+      "track_id": "68C7eNW6Mi1833mjPWlibs",
+      "track_name": "Disconnected",
+      "track_artist": "Thilo",
+      "tempo": 93.088,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.496
+    },
+    {
+      "track_id": "7iXVkTHMB42Mz9EtI90rzu",
+      "track_name": "Your Love",
+      "track_artist": "Tom Misch",
+      "tempo": 116.038,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.463
+    },
+    {
+      "track_id": "7aqsbyCyEGZCz94DBQvOvs",
+      "track_name": "Gypsy Woman",
+      "track_artist": "GEOTHEORY",
+      "tempo": 119.937,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.705
+    },
+    {
+      "track_id": "3bcVlSWtjktTZAczUbfzlG",
+      "track_name": "BREAKDANCE LESSON N.1",
+      "track_artist": "KAYTRANADA",
+      "tempo": 119.961,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.786
+    },
+    {
+      "track_id": "3hqwWUExarTAm9v1Nei0uU",
+      "track_name": "Loudmouth",
+      "track_artist": "Cailin Russo",
+      "tempo": 101.03,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.706
+    },
+    {
+      "track_id": "0fRsAGSCbEjdSYM1U3NYx2",
+      "track_name": "Down On My Luck",
+      "track_artist": "Vic Mensa",
+      "tempo": 125.022,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.751
+    },
+    {
+      "track_id": "7yDMMrGs1qyF0DSJPQ0cze",
+      "track_name": "In My Nature (feat. Karina)",
+      "track_artist": "Good Times Ahead",
+      "tempo": 115.995,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.859
+    },
+    {
+      "track_id": "3HPOsgVwY8AWsh1jsceqOI",
+      "track_name": "Skylines",
+      "track_artist": "Zekl",
+      "tempo": 94.06,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.519
+    },
+    {
+      "track_id": "12GnlylbGCoHldjYsMoz0C",
+      "track_name": "All I See - Pomo Remix",
+      "track_artist": "Bondax",
+      "tempo": 115.753,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.735
+    },
+    {
+      "track_id": "57ol0VGQfdqoHfhRfG9k0i",
+      "track_name": "My Own Throne",
+      "track_artist": "Pat Lok",
+      "tempo": 112.941,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.718
+    },
+    {
+      "track_id": "5NrSSLgHeNpSLGWB2wLSCt",
+      "track_name": "Fire & Brew",
+      "track_artist": "Kai Exos",
+      "tempo": 120.009,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.842
+    },
+    {
+      "track_id": "5u7YjfqsRbUser2DXX8LN2",
+      "track_name": "Wifeable (With Sax) feat. Xavier Omär",
+      "track_artist": "Masego",
+      "tempo": 119.978,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.657
+    },
+    {
+      "track_id": "2TD9wVSR6dKi7R0arHRFWT",
+      "track_name": "The Sideshow (feat. Ernie Fresh)",
+      "track_artist": "DJ Shadow",
+      "tempo": 101.015,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.809
+    },
+    {
+      "track_id": "2ifq6nK8BTXl9gfY3dCiqO",
+      "track_name": "I Need Your Love",
+      "track_artist": "Tanaë",
+      "tempo": 96.977,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.734
+    },
+    {
+      "track_id": "2Uvy6SkNqxvnH1W68dymxG",
+      "track_name": "Redbone",
+      "track_artist": "Childish Gambino",
+      "tempo": 160.123,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.359
+    },
+    {
+      "track_id": "52yAJNEvLjD5wRMnSDa3na",
+      "track_name": "I Can't Lose (feat. Keyone Starr) - Pomo Remix",
+      "track_artist": "Mark Ronson",
+      "tempo": 115.234,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.639
+    },
+    {
+      "track_id": "68owi91PuuLlARM4BTvNHv",
+      "track_name": "Dark Skin Women - Pomo Remix",
+      "track_artist": "GoldLink",
+      "tempo": 108.002,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.669
+    },
+    {
+      "track_id": "5ZbJR1AfdOsvsYNuCvgqKX",
+      "track_name": "I'M DEAD",
+      "track_artist": "Duckwrth",
+      "tempo": 114.907,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.751
+    },
+    {
+      "track_id": "3TZlgEx70yynsLjKyPaCfY",
+      "track_name": "No One Else",
+      "track_artist": "AMiR",
+      "tempo": 105.97,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.676
+    },
+    {
+      "track_id": "7nmNw9sUOiwIlnSwReWDFF",
+      "track_name": "Instinct - MXXWLL Edit",
+      "track_artist": "BB Diamond",
+      "tempo": 114.081,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.37
+    },
+    {
+      "track_id": "08V9Lvq19LbR3IlgL2AYXv",
+      "track_name": "Drop Your Love (feat. Dirty Radio)",
+      "track_artist": "Young Franco",
+      "tempo": 121.216,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.806
+    },
+    {
+      "track_id": "5ZnZelwYbsrBsi2QmBcTXC",
+      "track_name": "THE MOVE - prod. KAYTRANADA",
+      "track_artist": "Reva DeVito",
+      "tempo": 109.963,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.374
+    },
+    {
+      "track_id": "1XMgFNqrmnSHIKp2YXkPyp",
+      "track_name": "Drops",
+      "track_artist": "Solarrio",
+      "tempo": 159.062,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.692
+    },
+    {
+      "track_id": "2y3dqVPQraN7SfKqMbDcmB",
+      "track_name": "Disappear",
+      "track_artist": "Christian Rich",
+      "tempo": 108.122,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.197
+    },
+    {
+      "track_id": "0EM0yABJzbFOvZQkfvuvCy",
+      "track_name": "TOGETHER",
+      "track_artist": "KAYTRANADA",
+      "tempo": 112.017,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.694
+    },
+    {
+      "track_id": "655ph5p7eDKMQwbdoQkQHk",
+      "track_name": "X2UO",
+      "track_artist": "Honors",
+      "tempo": 84.334,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.475
+    },
+    {
+      "track_id": "10RvGIXsTshuoX5zfHNGb7",
+      "track_name": "Holding On - Pomo Remix",
+      "track_artist": "Disclosure",
+      "tempo": 123.999,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.553
+    },
+    {
+      "track_id": "0eTX0DeAdYZGCUIpUNNbLw",
+      "track_name": "Kaleidoscope Love - Kaytranada Edition",
+      "track_artist": "AlunaGeorge",
+      "tempo": 115.096,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.469
+    },
+    {
+      "track_id": "3Qru36Ylp86E2Q4dWB4OnQ",
+      "track_name": "Love For That",
+      "track_artist": "Mura Masa",
+      "tempo": 112.864,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.523
+    },
+    {
+      "track_id": "0DPkIJha3NGgjPdC9hNyk6",
+      "track_name": "Get Your Way (feat. Roses Gabor)",
+      "track_artist": "Brasstracks",
+      "tempo": 117.98,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.726
+    },
+    {
+      "track_id": "26E5XogqhqTvmjH5nPW2Q6",
+      "track_name": "What I'm Used To",
+      "track_artist": "Nick Luebke",
+      "tempo": 100.005,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.608
+    },
+    {
+      "track_id": "2b4SSorCTQ2VzmllaeWuuT",
+      "track_name": "YOU'RE THE ONE",
+      "track_artist": "KAYTRANADA",
+      "tempo": 118.053,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.396
+    },
+    {
+      "track_id": "0HOq63A8H2BMIJzGFdWs79",
+      "track_name": "TRACK UNO",
+      "track_artist": "KAYTRANADA",
+      "tempo": 119.564,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.448
+    },
+    {
+      "track_id": "4yLxnsxbnXiyMwtwothlfU",
+      "track_name": "Take You There",
+      "track_artist": "Eko Zu",
+      "tempo": 99.936,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.607
+    },
+    {
+      "track_id": "2J0PjjzjI787k1ASre2O6e",
+      "track_name": "Blueberry Cadillac",
+      "track_artist": "Landon Sears",
+      "tempo": 128.114,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.514
+    },
+    {
+      "track_id": "2cRm43WgDFpOX0oqr6ujbB",
+      "track_name": "Unique - Louis Futon Remix",
+      "track_artist": "GoldLink",
+      "tempo": 114.993,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.795
+    },
+    {
+      "track_id": "3xy8karhdpkltgdwj9FGbQ",
+      "track_name": "Stay Lost - Cabu Remix",
+      "track_artist": "Joe Hertz",
+      "tempo": 109.192,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.498
+    },
+    {
+      "track_id": "1zGEEP77I5C6xaJMUoWEVv",
+      "track_name": "Street Lights",
+      "track_artist": "Ries Brothers",
+      "tempo": 117.941,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.862
+    },
+    {
+      "track_id": "6EqzQj41ouk0ANwJXCgK6M",
+      "track_name": "73 Degrees (feat. Masego)",
+      "track_artist": "Mars Today",
+      "tempo": 121.006,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.668
+    },
+    {
+      "track_id": "6dazSbGP7uiyr9eowlBkDo",
+      "track_name": "1997",
+      "track_artist": "Moo Latte",
+      "tempo": 84.417,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.673
+    },
+    {
+      "track_id": "6bS5OiM8fa9UQ2WxPT2QIl",
+      "track_name": "The One - Wantigga Remix",
+      "track_artist": "Triggerfinger",
+      "tempo": 112.033,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.733
+    },
+    {
+      "track_id": "3DdQbt1EdmUN7saVPf3JHy",
+      "track_name": "We Go Back - Jarami Remix",
+      "track_artist": "CHINAH",
+      "tempo": 106.998,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.504
+    },
+    {
+      "track_id": "3q7CL3dh2u23ZQEwixtAIi",
+      "track_name": "ONE TOO MANY",
+      "track_artist": "KAYTRANADA",
+      "tempo": 109.925,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.665
+    },
+    {
+      "track_id": "7L7KnCltNM8yXWs3ozuUY1",
+      "track_name": "Dang! (feat. Anderson .Paak)",
+      "track_artist": "Mac Miller",
+      "tempo": 107.018,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.67
+    },
+    {
+      "track_id": "01V5Y0jmzA90hs83nedB3z",
+      "track_name": "House Bump For Joe Kay",
+      "track_artist": "PYRMDPLAZA",
+      "tempo": 125.169,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.6
+    },
+    {
+      "track_id": "7B7D4GjK8fx4XeNZRU9rDt",
+      "track_name": "Enough - Jengi Beats Remix",
+      "track_artist": "Wantigga",
+      "tempo": 117.985,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.723
+    },
+    {
+      "track_id": "4P9ebbQAHTkWXonjOkND2t",
+      "track_name": "Flight Mode - Jengi Beats Remix",
+      "track_artist": "Mr Sanka",
+      "tempo": 118.026,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.652
+    },
+    {
+      "track_id": "1vHYWQyOTfdh6tGRLq3Twr",
+      "track_name": "Good Feeling - MXXWLL Remix",
+      "track_artist": "Jodie Abacus",
+      "tempo": 109.667,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.42
+    },
+    {
+      "track_id": "3HEn14GqygLCNfroOnYiZb",
+      "track_name": "Free Room (feat. Appleby)",
+      "track_artist": "Ravyn Lenae",
+      "tempo": 120.172,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.465
+    },
+    {
+      "track_id": "0DWQYGNx63qrkYOLVX8FQB",
+      "track_name": "My Oh My",
+      "track_artist": "starRo",
+      "tempo": 120.044,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.5
+    },
+    {
+      "track_id": "6VkGvZnA3wNQnnp4ipzQjP",
+      "track_name": "Put My Hands On You",
+      "track_artist": "DEAN",
+      "tempo": 105.871,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.657
+    },
+    {
+      "track_id": "200OfxLpaRBYzIg02cBcgt",
+      "track_name": "Small Talk",
+      "track_artist": "Jarreau Vandal",
+      "tempo": 123.074,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.636
+    },
+    {
+      "track_id": "3K8tRD2Prik7FXbD8lZ6DC",
+      "track_name": "I Wouldn't Know Any Better Than You",
+      "track_artist": "Gentle Bones",
+      "tempo": 139.99,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.485
+    },
+    {
+      "track_id": "5HycJMEM8MyX4i0ErSeuC4",
+      "track_name": "Good Love (feat. Jay Prince)",
+      "track_artist": "Brasstracks",
+      "tempo": 96.795,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.774
+    },
+    {
+      "track_id": "7zKj7SWOeFKPqDqjL7kk2B",
+      "track_name": "Link Up",
+      "track_artist": "NxWorries",
+      "tempo": 100.086,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.814
+    },
+    {
+      "track_id": "3CUz9uazoEvF9kS8rloHGI",
+      "track_name": "Good Together - Jarami Remix",
+      "track_artist": "HONNE",
+      "tempo": 105.949,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.504
+    },
+    {
+      "track_id": "6zWLmJxa1AjS9fhlDtgSKA",
+      "track_name": "Something Good (feat. Speelburg)",
+      "track_artist": "Bondax",
+      "tempo": 106.997,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.921
+    },
+    {
+      "track_id": "7qveFKh99XSlkED6hTPAoX",
+      "track_name": "Typically Her (Kaytranada Edition)",
+      "track_artist": "Beverlay",
+      "tempo": 114.943,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.565
+    },
+    {
+      "track_id": "7FVFloQe45NEVyt7VmntKz",
+      "track_name": "We Want Love",
+      "track_artist": "Snacks",
+      "tempo": 112.12,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.489
+    },
+    {
+      "track_id": "79nopNMm3rJSUfQfMkG0Ur",
+      "track_name": "Firefly",
+      "track_artist": "Mura Masa",
+      "tempo": 109.982,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.449
+    },
+    {
+      "track_id": "7JR4XCmH1f5Aq5WFsDWW0g",
+      "track_name": "Knew About Me",
+      "track_artist": "Homaze",
+      "tempo": 122.969,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.621
+    },
+    {
+      "track_id": "4CWy5RH0DiSJtOUCcqKjbX",
+      "track_name": "Trouble - Jengi Beats Remix",
+      "track_artist": "OFFAIAH",
+      "tempo": 116.032,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.613
+    },
+    {
+      "track_id": "63Ly2sEzloc9s0yAXlMi6r",
+      "track_name": "Warm Water - Snakehips Remix",
+      "track_artist": "BANKS",
+      "tempo": 212.137,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.678
+    },
+    {
+      "track_id": "0ocEoJywYw7g0GKXd4qqCr",
+      "track_name": "I Wanna",
+      "track_artist": "Con Brio",
+      "tempo": 114.925,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.748
+    },
+    {
+      "track_id": "60EBukQJSlpJVp6pEa1trC",
+      "track_name": "Bedtime Story",
+      "track_artist": "GoldLink",
+      "tempo": 115.064,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.812
+    },
+    {
+      "track_id": "4wkWWZDqc7lgqOUA70pHMw",
+      "track_name": "SADE IN THE 90s",
+      "track_artist": "Qveen Herby",
+      "tempo": 125.049,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.491
+    },
+    {
+      "track_id": "3onyYH4No2rAdchHOy9KXY",
+      "track_name": "Two of Us",
+      "track_artist": "Pat Clifton",
+      "tempo": 90.925,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.647
+    },
+    {
+      "track_id": "60xaS8mYBKUW4VQQ666N0T",
+      "track_name": "All Night (feat. Knox Fortune)",
+      "track_artist": "Chance the Rapper",
+      "tempo": 111.921,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.777
+    },
+    {
+      "track_id": "6P4uWkUqr0M6eVYjmbKdAf",
+      "track_name": "Eagle Eye",
+      "track_artist": "Ava Raiin",
+      "tempo": 159.97,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.668
+    },
+    {
+      "track_id": "1ohXrU5DLEfUlfo4tIYbqJ",
+      "track_name": "Where You Belong",
+      "track_artist": "Jay Prince",
+      "tempo": 109.944,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.592
+    },
+    {
+      "track_id": "0F12Vh1or5kJaCZmQH0acA",
+      "track_name": "Come Thru",
+      "track_artist": "Sophia Danai",
+      "tempo": 103.987,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.558
+    },
+    {
+      "track_id": "2W0PgbJmayLcgbSyqGDqjq",
+      "track_name": "January - Kaytranada Edition",
+      "track_artist": "Disclosure",
+      "tempo": 119.931,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.625
+    },
+    {
+      "track_id": "43EsFRsE1oBbiVZn9Ewfem",
+      "track_name": "Start Again (feat. Andrea Cormier)",
+      "track_artist": "Pomo",
+      "tempo": 214.516,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.791
+    },
+    {
+      "track_id": "5VhDYAIGxYBsc8gxFgpZs2",
+      "track_name": "De Nada",
+      "track_artist": "(dc)",
+      "tempo": 120.014,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.607
+    }
+  ]
+}

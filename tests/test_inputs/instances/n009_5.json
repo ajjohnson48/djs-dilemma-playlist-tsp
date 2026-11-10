@@ -1,0 +1,103 @@
+{
+  "name": "n009_5",
+  "set": "main",
+  "n": 9,
+  "seed": 24000095,
+  "playlist_id": "2ExyzXAbukW7I8bDqdGvPB",
+  "playlist_name": "Permanent Wave",
+  "playlist_genre": "rock",
+  "playlist_songs": 89,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "3mNecsYFb6LQg7822DPXCP",
+      "track_name": "Absolutely (Story of a Girl) - Radio Mix",
+      "track_artist": "Nine Days",
+      "tempo": 96.493,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.94
+    },
+    {
+      "track_id": "0Jur3mZsQba3vqSpcmsOPm",
+      "track_name": "Smoke Two Joints",
+      "track_artist": "Sublime",
+      "tempo": 95.089,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.687
+    },
+    {
+      "track_id": "0QVf7U1E5qxHHill6UnYtE",
+      "track_name": "Adrienne",
+      "track_artist": "The Calling",
+      "tempo": 184.049,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.878
+    },
+    {
+      "track_id": "6SpLc7EXZIPpy0sVko0aoU",
+      "track_name": "Misery Business",
+      "track_artist": "Paramore",
+      "tempo": 172.977,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.906
+    },
+    {
+      "track_id": "3e2KBwxibC1rq4bA5TNKW2",
+      "track_name": "Psycho",
+      "track_artist": "Puddle Of Mudd",
+      "tempo": 126.034,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.897
+    },
+    {
+      "track_id": "3uPfVXcjnpOjyzI3jb3js4",
+      "track_name": "Fly",
+      "track_artist": "Sugar Ray",
+      "tempo": 99.701,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.648
+    },
+    {
+      "track_id": "0W7AbEauB7cP4pidLclApe",
+      "track_name": "Hunger Strike",
+      "track_artist": "Temple Of The Dog",
+      "tempo": 137.789,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.567
+    },
+    {
+      "track_id": "0ADZ5dmXhlfzjMw6lefoPl",
+      "track_name": "Far Away",
+      "track_artist": "Nickelback",
+      "tempo": 132.915,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.797
+    },
+    {
+      "track_id": "2Aqc48sn8He26hmTvQ2BMj",
+      "track_name": "Hey",
+      "track_artist": "Pixies",
+      "tempo": 99.81,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.317
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "name": "n017_3",
+  "set": "main",
+  "n": 17,
+  "seed": 24000173,
+  "playlist_id": "0y8MUle9Lf8VDNjPsskzJB",
+  "playlist_name": "Rock Ballads 80s 90s | Best Rock Love Songs 80's 90's Music Hits",
+  "playlist_genre": "rock",
+  "playlist_songs": 49,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4rcHWl68ai6KvpXlc8vbnE",
+      "track_name": "Keep on Loving You",
+      "track_artist": "REO Speedwagon",
+      "tempo": 174.732,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.722
+    },
+    {
+      "track_id": "18DfMhEx4ddoreHrvZDF6Q",
+      "track_name": "The Power of Love",
+      "track_artist": "Jennifer Rush",
+      "tempo": 139.071,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.654
+    },
+    {
+      "track_id": "6fqLce5TNAmNgbFwXD2DdG",
+      "track_name": "I'd Do Anything For Love (But I Won't Do That) - Live From The Beacon Theatre, New York, U.S.A./1995",
+      "track_artist": "Meat Loaf",
+      "tempo": 76.114,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.553
+    },
+    {
+      "track_id": "4C8qZRxrteBY9F8r2oZrV3",
+      "track_name": "You're All I Need",
+      "track_artist": "White Lion",
+      "tempo": 117.53,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.514
+    },
+    {
+      "track_id": "3pyTksNccLM1jRvzQ4zTke",
+      "track_name": "Never Tear Us Apart",
+      "track_artist": "INXS",
+      "tempo": 96.6,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.613
+    },
+    {
+      "track_id": "1Ui4pQVNf9qpwk6mUfiR1A",
+      "track_name": "Heaven Isn't Too Far Away",
+      "track_artist": "Luck Wallace",
+      "tempo": 144.065,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.498
+    },
+    {
+      "track_id": "67cIB8595L7mYG1DWCqWNG",
+      "track_name": "Without You",
+      "track_artist": "Mötley Crüe",
+      "tempo": 118.002,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.783
+    },
+    {
+      "track_id": "4jDmJ51x1o9NZB5Nxxc7gY",
+      "track_name": "Careless Whisper",
+      "track_artist": "George Michael",
+      "tempo": 153.119,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.629
+    },
+    {
+      "track_id": "3evppwc8rJ86Y0jFHqyF8A",
+      "track_name": "I Wanna Be with You Everywhere",
+      "track_artist": "Soul&Roll",
+      "tempo": 114.984,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.539
+    },
+    {
+      "track_id": "2SbsvihBJmgNKZ4qkXFWrp",
+      "track_name": "More Than Words",
+      "track_artist": "Extreme",
+      "tempo": 91.625,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.127
+    },
+    {
+      "track_id": "51H2y6YrNNXcy3dfc3qSbA",
+      "track_name": "When Doves Cry",
+      "track_artist": "Prince",
+      "tempo": 126.47,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.989
+    },
+    {
+      "track_id": "1eyq8cjUQ2daFthW2PC2GM",
+      "track_name": "Glory of Love",
+      "track_artist": "Peter Cetera",
+      "tempo": 144.998,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.585
+    },
+    {
+      "track_id": "6DHv5Uiag2uDDgyytTThkZ",
+      "track_name": "Time After Time",
+      "track_artist": "Carla Tous",
+      "tempo": 129.967,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.467
+    },
+    {
+      "track_id": "0tKjVEJlX3IZ5L1rEJc5hh",
+      "track_name": "When I See You Smile",
+      "track_artist": "Bad English",
+      "tempo": 135.671,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.609
+    },
+    {
+      "track_id": "4aYLAF6ckQ5ooGGGM7sWAa",
+      "track_name": "The Unforgiven",
+      "track_artist": "Metallica",
+      "tempo": 139.261,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.584
+    },
+    {
+      "track_id": "3Nf8oGn1okobzjDcFCvT6n",
+      "track_name": "I'll Stand by You",
+      "track_artist": "Pretenders",
+      "tempo": 133.822,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.606
+    },
+    {
+      "track_id": "5prTs2HAw2G4idHZyeFp8o",
+      "track_name": "Total Eclipse of the Heart",
+      "track_artist": "Bonnie Tyler",
+      "tempo": 130.276,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.658
+    }
+  ]
+}

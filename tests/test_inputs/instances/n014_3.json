@@ -1,0 +1,153 @@
+{
+  "name": "n014_3",
+  "set": "main",
+  "n": 14,
+  "seed": 24000143,
+  "playlist_id": "2UsEj2GUukV0GLbsE3rldz",
+  "playlist_name": "ELECTROPOP",
+  "playlist_genre": "pop",
+  "playlist_songs": 80,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0r4SsYcwvd8URat6AS2m6f",
+      "track_name": "Lush Life",
+      "track_artist": "Zara Larsson",
+      "tempo": 98.022,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.712
+    },
+    {
+      "track_id": "7oGZAicScQt96OAW4AruYy",
+      "track_name": "Want to Want Me",
+      "track_artist": "Jason Derulo",
+      "tempo": 114.025,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.68
+    },
+    {
+      "track_id": "7ks6AZmFcm3Y6PGGxGSmlB",
+      "track_name": "Where Them Girls At (feat. Nicki Minaj & Flo Rida)",
+      "track_artist": "David Guetta",
+      "tempo": 129.884,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.876
+    },
+    {
+      "track_id": "2cGxRwrMyEAp8dEbuZaVv6",
+      "track_name": "Instant Crush",
+      "track_artist": "Daft Punk",
+      "tempo": 109.942,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.585
+    },
+    {
+      "track_id": "7HW01sQy5UOxyezzZg98nd",
+      "track_name": "The Days",
+      "track_artist": "Avicii",
+      "tempo": 127.009,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.735
+    },
+    {
+      "track_id": "07nH4ifBxUB4lZcsf44Brn",
+      "track_name": "Blame",
+      "track_artist": "Calvin Harris",
+      "tempo": 128.017,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.856
+    },
+    {
+      "track_id": "6UcTHiP25meOD9ox8Rspgx",
+      "track_name": "Sing Me to Sleep",
+      "track_artist": "Alan Walker",
+      "tempo": 176.112,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.607
+    },
+    {
+      "track_id": "6Ep6BzIOB9tz3P4sWqiiAB",
+      "track_name": "Radioactive",
+      "track_artist": "Imagine Dragons",
+      "tempo": 136.249,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.777
+    },
+    {
+      "track_id": "06KyNuuMOX1ROXRhj787tj",
+      "track_name": "We Don't Talk Anymore",
+      "track_artist": "Charlie Puth",
+      "tempo": 100.017,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.563
+    },
+    {
+      "track_id": "6lDo13SSgTv0WbyUQKgnjk",
+      "track_name": "Light It Up (feat. Nyla & Fuse ODG) - Remix",
+      "track_artist": "Major Lazer",
+      "tempo": 107.985,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.877
+    },
+    {
+      "track_id": "0gb1J5UrTpzaU1s3nupgCd",
+      "track_name": "No Money",
+      "track_artist": "Galantis",
+      "tempo": 126.01,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.916
+    },
+    {
+      "track_id": "2jfmh71b4cFtelf8KOJT60",
+      "track_name": "Sex",
+      "track_artist": "Cheat Codes",
+      "tempo": 102.42,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.692
+    },
+    {
+      "track_id": "05SBRd4fXgn8FX7bf8BCAE",
+      "track_name": "I Need Your Love (feat. Ellie Goulding)",
+      "track_artist": "Calvin Harris",
+      "tempo": 124.989,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.869
+    },
+    {
+      "track_id": "1SgdUjvppHnIp6L7DZSnwc",
+      "track_name": "She Wolf (Falling to Pieces) (feat. Sia)",
+      "track_artist": "David Guetta",
+      "tempo": 129.973,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.857
+    }
+  ]
+}

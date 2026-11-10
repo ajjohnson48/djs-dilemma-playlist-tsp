@@ -1,0 +1,53 @@
+{
+  "name": "n004_4",
+  "set": "main",
+  "n": 4,
+  "seed": 24000044,
+  "playlist_id": "3e6gYPyrTbaB8BWgSHCt5j",
+  "playlist_name": "I didn’t know perm stood for permanent (wave)",
+  "playlist_genre": "rock",
+  "playlist_songs": 83,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6fAADiK2jnjdm5QRI7hSYc",
+      "track_name": "When We Was Fab - 2004 Mix",
+      "track_artist": "George Harrison",
+      "tempo": 92.416,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.6
+    },
+    {
+      "track_id": "3ccAZx3wLZDVB2Nq6rikf9",
+      "track_name": "Half a Person - 2011 Remaster",
+      "track_artist": "The Smiths",
+      "tempo": 120.601,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.73
+    },
+    {
+      "track_id": "2VXjgueoSOIxAEswR3uRsp",
+      "track_name": "Awaiting On You All",
+      "track_artist": "George Harrison",
+      "tempo": 180.03,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.877
+    },
+    {
+      "track_id": "1Qa0Y05al633fG8f9Peytc",
+      "track_name": "Maybe I’m Amazed - Remastered 2011",
+      "track_artist": "Paul McCartney",
+      "tempo": 79.255,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.494
+    }
+  ]
+}

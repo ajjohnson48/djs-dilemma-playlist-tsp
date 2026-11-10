@@ -1,0 +1,513 @@
+{
+  "name": "n050_1",
+  "set": "main",
+  "n": 50,
+  "seed": 24000501,
+  "playlist_id": "6UJw1egIcZVfrBmcKs5uHH",
+  "playlist_name": "2015 songs",
+  "playlist_genre": "edm",
+  "playlist_songs": 91,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4tnnfGGLBYWwotE4Q8H5jf",
+      "track_name": "Sugar - Remix",
+      "track_artist": "Maroon 5",
+      "tempo": 120.074,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.787
+    },
+    {
+      "track_id": "1HNkqx9Ahdgi1Ixy2xkKkL",
+      "track_name": "Photograph",
+      "track_artist": "Ed Sheeran",
+      "tempo": 107.989,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.379
+    },
+    {
+      "track_id": "6b8Be6ljOzmkOmFslEb23P",
+      "track_name": "24K Magic",
+      "track_artist": "Bruno Mars",
+      "tempo": 106.97,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.803
+    },
+    {
+      "track_id": "0lYBSQXN6rCTvUZvg9S0lU",
+      "track_name": "Let Me Love You",
+      "track_artist": "DJ Snake",
+      "tempo": 99.988,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.716
+    },
+    {
+      "track_id": "6TwfdLbaxTKzQi3AgsZNzx",
+      "track_name": "Daylight",
+      "track_artist": "Maroon 5",
+      "tempo": 120.007,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.679
+    },
+    {
+      "track_id": "5xTtaWoae3wi06K5WfVUUH",
+      "track_name": "Shake It Off",
+      "track_artist": "Taylor Swift",
+      "tempo": 160.02,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.785
+    },
+    {
+      "track_id": "1Hpe55FfvUHQF9rAT9iXB5",
+      "track_name": "Alone Again",
+      "track_artist": "Alyssa Reid",
+      "tempo": 86.01,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.809
+    },
+    {
+      "track_id": "6i0V12jOa3mr6uu4WYhUBr",
+      "track_name": "Heathens",
+      "track_artist": "Twenty One Pilots",
+      "tempo": 90.024,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.396
+    },
+    {
+      "track_id": "6YUTL4dYpB9xZO5qExPf05",
+      "track_name": "Summer",
+      "track_artist": "Calvin Harris",
+      "tempo": 127.949,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.856
+    },
+    {
+      "track_id": "1pwo8l3Ko7idwaz4LVUEC4",
+      "track_name": "Shout Out to My Ex",
+      "track_artist": "Little Mix",
+      "tempo": 126.014,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.747
+    },
+    {
+      "track_id": "1CS7Sd1u5tWkstBhpssyjP",
+      "track_name": "Take Me to Church",
+      "track_artist": "Hozier",
+      "tempo": 128.945,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.664
+    },
+    {
+      "track_id": "2GyA33q5rti5IxkMQemRDH",
+      "track_name": "I Know What You Did Last Summer",
+      "track_artist": "Shawn Mendes",
+      "tempo": 113.965,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.761
+    },
+    {
+      "track_id": "4B0JvthVoAAuygILe3n4Bs",
+      "track_name": "What Do You Mean?",
+      "track_artist": "Justin Bieber",
+      "tempo": 125.02,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.567
+    },
+    {
+      "track_id": "63OtmHACoP4tm1aho2vWGe",
+      "track_name": "3000",
+      "track_artist": "Jeffrey Eli",
+      "tempo": 75.015,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.531
+    },
+    {
+      "track_id": "5sOch9Cf4uxcMtwFzMtNqQ",
+      "track_name": "Delicate",
+      "track_artist": "Taylor Swift",
+      "tempo": 95.045,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.404
+    },
+    {
+      "track_id": "190jyVPHYjAqEaOGmMzdyk",
+      "track_name": "Beauty And A Beat",
+      "track_artist": "Justin Bieber",
+      "tempo": 128.002,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.843
+    },
+    {
+      "track_id": "3KwwE4sgCzMaKWq6QBebmX",
+      "track_name": "Me Too",
+      "track_artist": "Meghan Trainor",
+      "tempo": 123.829,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.694
+    },
+    {
+      "track_id": "6IwKcFdiRQZOWeYNhUiWIv",
+      "track_name": "No One",
+      "track_artist": "Alicia Keys",
+      "tempo": 90.042,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.548
+    },
+    {
+      "track_id": "3bC1ahPIYt1btJzSSEyyrF",
+      "track_name": "Whistle",
+      "track_artist": "Flo Rida",
+      "tempo": 103.976,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.937
+    },
+    {
+      "track_id": "4cdgQp78RyRzI04Bmw8o44",
+      "track_name": "Payphone - Edit",
+      "track_artist": "Maroon 5",
+      "tempo": 110.002,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.783
+    },
+    {
+      "track_id": "50RJdoxw8iajGNtHQe6QeS",
+      "track_name": "Something Just Like This - Alesso Remix",
+      "track_artist": "The Chainsmokers",
+      "tempo": 120.008,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.73
+    },
+    {
+      "track_id": "1c7ksvu2hPfVcMqQeHebkg",
+      "track_name": "Back for You",
+      "track_artist": "Kalom",
+      "tempo": 125.871,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.614
+    },
+    {
+      "track_id": "4VrWlk8IQxevMvERoX08iC",
+      "track_name": "Chandelier",
+      "track_artist": "Sia",
+      "tempo": 117.089,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.787
+    },
+    {
+      "track_id": "5RIVoVdkDLEygELLCniZFr",
+      "track_name": "Watch Me (Whip / Nae Nae)",
+      "track_artist": "Silentó",
+      "tempo": 140.01,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.759
+    },
+    {
+      "track_id": "2E0fhpXbNfksy2mdjm57bf",
+      "track_name": "Salute",
+      "track_artist": "Little Mix",
+      "tempo": 82.027,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.732
+    },
+    {
+      "track_id": "4B3RmT3cGvh8By3WY9pbIx",
+      "track_name": "Skyscraper",
+      "track_artist": "Demi Lovato",
+      "tempo": 103.82,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.581
+    },
+    {
+      "track_id": "6kwAbEjseqBob48jCus7Sz",
+      "track_name": "Elastic Heart",
+      "track_artist": "Sia",
+      "tempo": 130.075,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.791
+    },
+    {
+      "track_id": "5jsw9uXEGuKyJzs0boZ1bT",
+      "track_name": "Stitches",
+      "track_artist": "Shawn Mendes",
+      "tempo": 149.882,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.754
+    },
+    {
+      "track_id": "7BKLCZ1jbUBVqRi2FVlTVw",
+      "track_name": "Closer (feat. Halsey)",
+      "track_artist": "The Chainsmokers",
+      "tempo": 95.01,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.524
+    },
+    {
+      "track_id": "0Qh38w01QRXK6KHIv0e3hb",
+      "track_name": "What About Us",
+      "track_artist": "P!nk",
+      "tempo": 113.617,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.588
+    },
+    {
+      "track_id": "0wwPcA6wtMf6HUMpIRdeP7",
+      "track_name": "Hotline Bling",
+      "track_artist": "Drake",
+      "tempo": 134.967,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.625
+    },
+    {
+      "track_id": "3KZcrZ36LW9RnChK1iIkth",
+      "track_name": "Send My Love (To Your New Lover)",
+      "track_artist": "Adele",
+      "tempo": 164.068,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.532
+    },
+    {
+      "track_id": "7JJmb5XwzOO8jgpou264Ml",
+      "track_name": "There's Nothing Holdin' Me Back",
+      "track_artist": "Shawn Mendes",
+      "tempo": 121.998,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.813
+    },
+    {
+      "track_id": "7GJClzimvMSghjcrKxuf1M",
+      "track_name": "Budapest",
+      "track_artist": "George Ezra",
+      "tempo": 127.787,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.451
+    },
+    {
+      "track_id": "7iNIg7XDEaYECfWD5dJ9Va",
+      "track_name": "Friends (with BloodPop®)",
+      "track_artist": "Justin Bieber",
+      "tempo": 104.977,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.733
+    },
+    {
+      "track_id": "27SdWb2rFzO6GWiYDBTD9j",
+      "track_name": "Cheap Thrills",
+      "track_artist": "Sia",
+      "tempo": 89.976,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.698
+    },
+    {
+      "track_id": "3ehS7brEPi3Pc8yitrFdbG",
+      "track_name": "Chains - Remix",
+      "track_artist": "Nick Jonas",
+      "tempo": 76.847,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.674
+    },
+    {
+      "track_id": "2RqtfcLB7iOZj0zYB8Auhu",
+      "track_name": "Jealous",
+      "track_artist": "Nick Jonas",
+      "tempo": 93.012,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.701
+    },
+    {
+      "track_id": "5XMkENs3GfeRza8MfVAhjK",
+      "track_name": "Finesse",
+      "track_artist": "Bruno Mars",
+      "tempo": 104.953,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.798
+    },
+    {
+      "track_id": "10GJQkjRJcZhGTLagFOC62",
+      "track_name": "Most Girls",
+      "track_artist": "Hailee Steinfeld",
+      "tempo": 102.986,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.572
+    },
+    {
+      "track_id": "2S5LNtRVRPbXk01yRQ14sZ",
+      "track_name": "I Don't Like It, I Love It (feat. Robin Thicke & Verdine White)",
+      "track_artist": "Flo Rida",
+      "tempo": 118.004,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.766
+    },
+    {
+      "track_id": "6ukMqDxnOPOgoHdak7Kyp3",
+      "track_name": "Marvin Gaye",
+      "track_artist": "Charlie Puth",
+      "tempo": 110.015,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.616
+    },
+    {
+      "track_id": "7ciLq0Cip0yxiz6KANrOUq",
+      "track_name": "Toothbrush",
+      "track_artist": "DNCE",
+      "tempo": 104.957,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.786
+    },
+    {
+      "track_id": "4esOae7i4rqTbAu9o5Pxco",
+      "track_name": "Girl On Fire",
+      "track_artist": "Alicia Keys",
+      "tempo": 92.494,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.706
+    },
+    {
+      "track_id": "4boQG2JUmRWIDOoC3coBBl",
+      "track_name": "Crying Out for Me",
+      "track_artist": "Joshua Perez",
+      "tempo": 86.967,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.468
+    },
+    {
+      "track_id": "2iXBZ32Fz5VDCLeE0JIdX5",
+      "track_name": "Better in Time",
+      "track_artist": "Leona Lewis",
+      "tempo": 163.953,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.7
+    },
+    {
+      "track_id": "0pwYLVXVknPSGUQb39cePC",
+      "track_name": "As Long As You Love Me",
+      "track_artist": "Justin Bieber",
+      "tempo": 139.691,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.873
+    },
+    {
+      "track_id": "273dCMFseLcVsoSWx59IoE",
+      "track_name": "Bad Blood",
+      "track_artist": "Taylor Swift",
+      "tempo": 170.157,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.802
+    },
+    {
+      "track_id": "4fwbGKNExPtPHbor1TBSY4",
+      "track_name": "Unconditionally",
+      "track_artist": "Katy Perry",
+      "tempo": 128.861,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.725
+    },
+    {
+      "track_id": "2Z8WuEywRWYTKe1NybPQEW",
+      "track_name": "Ride",
+      "track_artist": "Twenty One Pilots",
+      "tempo": 74.989,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.713
+    }
+  ]
+}

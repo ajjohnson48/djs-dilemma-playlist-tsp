@@ -1,0 +1,243 @@
+{
+  "name": "n023_2",
+  "set": "main",
+  "n": 23,
+  "seed": 24000232,
+  "playlist_id": "0UXwwVDipbBQeEX7h4YuKU",
+  "playlist_name": "Chixtape 5 - Tory Lanez",
+  "playlist_genre": "r&b",
+  "playlist_songs": 92,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0UtnpKaReKUg2GquaSxCyD",
+      "track_name": "Money Trees",
+      "track_artist": "Kendrick Lamar",
+      "tempo": 71.994,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.531
+    },
+    {
+      "track_id": "33NEAJosK5zyLY2D4OG7AE",
+      "track_name": "SLAY (feat. Quavo)",
+      "track_artist": "YG",
+      "tempo": 87.985,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.44
+    },
+    {
+      "track_id": "0Xw5Jg9aFglPqfH163thrA",
+      "track_name": "Tell Me",
+      "track_artist": "Krept & Konan",
+      "tempo": 163.563,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.672
+    },
+    {
+      "track_id": "7eqKxh6djiu1NqW6GMjHIJ",
+      "track_name": "Mon ami",
+      "track_artist": "Still Fresh",
+      "tempo": 96.948,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.742
+    },
+    {
+      "track_id": "3WRIaWsws011vHMd9uzPjG",
+      "track_name": "First Off (feat. Travis Scott)",
+      "track_artist": "Future",
+      "tempo": 162.038,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.683
+    },
+    {
+      "track_id": "3hhs1XHsWvbH0mP9D1BT2Z",
+      "track_name": "Stop Snitchin",
+      "track_artist": "YG",
+      "tempo": 90.468,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.714
+    },
+    {
+      "track_id": "7J2DtwsxdoyrhgNV3Vzmos",
+      "track_name": "MAYDAY (feat. Sheck Wes & Young Thug)",
+      "track_artist": "CHASE B",
+      "tempo": 120.114,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.726
+    },
+    {
+      "track_id": "735RSTb2xbtWbDtKD9XDYi",
+      "track_name": "Somebody",
+      "track_artist": "Internet Money",
+      "tempo": 89.921,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.671
+    },
+    {
+      "track_id": "2qDIUqozjOR5TkRQfw9TXV",
+      "track_name": "Wave Time 2 (feat. Chip & Nafe Smallz)",
+      "track_artist": "Mastermind",
+      "tempo": 93.657,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.537
+    },
+    {
+      "track_id": "2xUHiyGeGrWmmfv7NbDTWC",
+      "track_name": "Jodeci Freestyle (feat. J. Cole)",
+      "track_artist": "Drake",
+      "tempo": 88.435,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.844
+    },
+    {
+      "track_id": "5Z8HZM6iQMhhqyPcCGY5g9",
+      "track_name": "Hot (feat. Gunna)",
+      "track_artist": "Young Thug",
+      "tempo": 111.997,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.651
+    },
+    {
+      "track_id": "0YTXcXihG2qpxb3U3LbPfc",
+      "track_name": "Rich (feat. D Block Europe & Offset)",
+      "track_artist": "The Plug",
+      "tempo": 89.971,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.658
+    },
+    {
+      "track_id": "6QZs13sDmhvSjsABGnZ8B9",
+      "track_name": "Late Nights",
+      "track_artist": "Burna Bandz",
+      "tempo": 142.938,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.666
+    },
+    {
+      "track_id": "4yn0ftNHQSwsWE81h33y4K",
+      "track_name": "Legendary (feat. Gunna)",
+      "track_artist": "Tyga",
+      "tempo": 100.041,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.492
+    },
+    {
+      "track_id": "1q9jq5X5vwmewjOa2mHtQ1",
+      "track_name": "Same Yung Nigga (feat. Playboi Carti)",
+      "track_artist": "Gunna",
+      "tempo": 81.526,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.568
+    },
+    {
+      "track_id": "00X2yv2vrtritPt2CZnUTZ",
+      "track_name": "Bené",
+      "track_artist": "PNL",
+      "tempo": 82.028,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.7
+    },
+    {
+      "track_id": "2xs2L5ijdDwFOOHeEaMHN9",
+      "track_name": "County Lines 1",
+      "track_artist": "Frosty",
+      "tempo": 140.04,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.491
+    },
+    {
+      "track_id": "33tNYw9oMtSkGe27NpgS64",
+      "track_name": "WORKIN ME",
+      "track_artist": "Quavo",
+      "tempo": 170.023,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.629
+    },
+    {
+      "track_id": "3TXKwYk2H7hZQFB0j8z4yq",
+      "track_name": "On Chill (feat. Jeremih)",
+      "track_artist": "Wale",
+      "tempo": 171.016,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.733
+    },
+    {
+      "track_id": "74LMZPCWbRGmJSCk5pDR5O",
+      "track_name": "Big Mood",
+      "track_artist": "PAST",
+      "tempo": 150.035,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.59
+    },
+    {
+      "track_id": "1qyFlfPREPbRcS2BNszdYI",
+      "track_name": "Dreams Money Can Buy",
+      "track_artist": "Drake",
+      "tempo": 180.331,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.587
+    },
+    {
+      "track_id": "1Qo0d8zRMFYfbfmjpBecwS",
+      "track_name": "Cellophané",
+      "track_artist": "Rim'K",
+      "tempo": 180.135,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.672
+    },
+    {
+      "track_id": "4aPB8rSxGFISs0o6V2LrTy",
+      "track_name": "Gold Roses (feat. Drake)",
+      "track_artist": "Rick Ross",
+      "tempo": 80.142,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.642
+    }
+  ]
+}

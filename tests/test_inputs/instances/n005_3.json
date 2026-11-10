@@ -1,0 +1,63 @@
+{
+  "name": "n005_3",
+  "set": "main",
+  "n": 5,
+  "seed": 24000053,
+  "playlist_id": "1N5dPU0Ca9N9AwBbUeyzX5",
+  "playlist_name": "ELECTRO HOUSE 2020",
+  "playlist_genre": "edm",
+  "playlist_songs": 28,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "3MhHtVleD0oI1NjWv7Ce3m",
+      "track_name": "Funk Accelerator",
+      "track_artist": "Botnek",
+      "tempo": 125.988,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.964
+    },
+    {
+      "track_id": "10HvNBMPsYz6Yc2l0Dw594",
+      "track_name": "All Over Me",
+      "track_artist": "Ibranovski",
+      "tempo": 126.011,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.688
+    },
+    {
+      "track_id": "0C3Y9kst8c4UmLzomWeTTw",
+      "track_name": "Big Ting Vibe",
+      "track_artist": "SQWAD",
+      "tempo": 125.988,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.943
+    },
+    {
+      "track_id": "7pAC4ebO3MVIMAROkUrEyN",
+      "track_name": "911",
+      "track_artist": "Saint Punk",
+      "tempo": 125.032,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.974
+    },
+    {
+      "track_id": "7nGVAzJ4S7WLCe21qqWlN6",
+      "track_name": "Nightline",
+      "track_artist": "Shift K3Y",
+      "tempo": 126.997,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.704
+    }
+  ]
+}

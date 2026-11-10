@@ -1,0 +1,243 @@
+{
+  "name": "n023_5",
+  "set": "main",
+  "n": 23,
+  "seed": 24000235,
+  "playlist_id": "2wP2UAYC4Nqb6oUXkMJlAz",
+  "playlist_name": "Gospel Neo Soul",
+  "playlist_genre": "r&b",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6oxTmdk5xBuOTgUMKEqBKu",
+      "track_name": "So Into You",
+      "track_artist": "Antonio Neal",
+      "tempo": 157.998,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.605
+    },
+    {
+      "track_id": "3yeBgHJfWqR7i1wIRw4Oeb",
+      "track_name": "Still Alive",
+      "track_artist": "Lisa McClendon",
+      "tempo": 95.613,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.52
+    },
+    {
+      "track_id": "2lTL3S3KG0b728s6FuJNLf",
+      "track_name": "Push Myself",
+      "track_artist": "Adrianne Archie",
+      "tempo": 120.049,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.592
+    },
+    {
+      "track_id": "6tUuAUCUdl2yrhjRQDftMi",
+      "track_name": "Heavenly Father",
+      "track_artist": "PJ Morton",
+      "tempo": 77.436,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.491
+    },
+    {
+      "track_id": "4CuwGrquqpJYOqbBkYtIY0",
+      "track_name": "More Than A...",
+      "track_artist": "Lisa McClendon",
+      "tempo": 85.162,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.491
+    },
+    {
+      "track_id": "0HDTxa1k2In5hGS1GrbE4I",
+      "track_name": "Surrender All",
+      "track_artist": "Sean C. Johnson",
+      "tempo": 88.547,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.615
+    },
+    {
+      "track_id": "1zwvZLb6YWNDWBm7oCOtDq",
+      "track_name": "What A Time",
+      "track_artist": "Daniel Johnson",
+      "tempo": 103.005,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.931
+    },
+    {
+      "track_id": "3hbizHj0zEkZvam9mVk8if",
+      "track_name": "Send Me I'll Go",
+      "track_artist": "Sunny Hawkins",
+      "tempo": 77.656,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.581
+    },
+    {
+      "track_id": "5ciOELC8e3GeHoER1o5SSg",
+      "track_name": "Trippin'",
+      "track_artist": "Canton Jones",
+      "tempo": 80.933,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.61
+    },
+    {
+      "track_id": "1co5vl3ZGNEtkbH8xDrAV9",
+      "track_name": "Extra Credit",
+      "track_artist": "Adrianne Archie",
+      "tempo": 161.968,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.536
+    },
+    {
+      "track_id": "4SWUAEniXOiGiwXYPAEiLV",
+      "track_name": "Manifest ( The Foundation)",
+      "track_artist": "Lisa McClendon",
+      "tempo": 143.982,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.646
+    },
+    {
+      "track_id": "2Y9pYS0xxZB6a1xduvl885",
+      "track_name": "No One",
+      "track_artist": "Dave Hollister",
+      "tempo": 100.047,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.487
+    },
+    {
+      "track_id": "2T3jxtnKXLobkJNLQfbCcf",
+      "track_name": "Come Back",
+      "track_artist": "Green Tea",
+      "tempo": 88.015,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.618
+    },
+    {
+      "track_id": "7dqidLW8nhtTA4sfJl3naQ",
+      "track_name": "You Satisfy",
+      "track_artist": "Daniel Johnson",
+      "tempo": 119.704,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.597
+    },
+    {
+      "track_id": "6BgRXHZK7xJYbazlQvKYJV",
+      "track_name": "Summer Dayz",
+      "track_artist": "Jamie Jones",
+      "tempo": 86.003,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.49
+    },
+    {
+      "track_id": "1QUoLBpquFd6S6Kuicd58b",
+      "track_name": "In the Morning",
+      "track_artist": "Deonna Martin",
+      "tempo": 95.041,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.624
+    },
+    {
+      "track_id": "2IFsKfIyb9haLY109j3z41",
+      "track_name": "Soul Tied",
+      "track_artist": "Green Tea",
+      "tempo": 83.349,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.464
+    },
+    {
+      "track_id": "0q7yWiUCIuoWnDWL295iFb",
+      "track_name": "You Make Me",
+      "track_artist": "Daniel Johnson",
+      "tempo": 78.524,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.702
+    },
+    {
+      "track_id": "2k5SlRwPcIla0W22nC43Nk",
+      "track_name": "Thank U",
+      "track_artist": "Jamie Jones",
+      "tempo": 87.106,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.597
+    },
+    {
+      "track_id": "0olvHwDoIER4aPIrCVeHXc",
+      "track_name": "With You",
+      "track_artist": "J.R.",
+      "tempo": 178.02,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.501
+    },
+    {
+      "track_id": "0TEGzVIGosKI7M5m2unDjq",
+      "track_name": "The Dayz",
+      "track_artist": "Jamie Jones",
+      "tempo": 111.983,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.532
+    },
+    {
+      "track_id": "2MXnOfWDP2wDO34WFqP5JF",
+      "track_name": "Daddy's Got You",
+      "track_artist": "Sunny Hawkins",
+      "tempo": 83.985,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.552
+    },
+    {
+      "track_id": "3mIanzjhThM2MCNfoI4hGF",
+      "track_name": "Live Right",
+      "track_artist": "Cynthia Jones",
+      "tempo": 78.981,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.384
+    }
+  ]
+}

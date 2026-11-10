@@ -1,0 +1,203 @@
+{
+  "name": "n019_4",
+  "set": "main",
+  "n": 19,
+  "seed": 24000194,
+  "playlist_id": "5glAD13obyL0G9SH9ukBz2",
+  "playlist_name": "Permanent Wave",
+  "playlist_genre": "rock",
+  "playlist_songs": 42,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5CeL9C3bsoe4yzYS1Qz8cw",
+      "track_name": "Girls and Boys",
+      "track_artist": "Blur",
+      "tempo": 120.048,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.875
+    },
+    {
+      "track_id": "3qel23hQWhHT3qGewBQ0pE",
+      "track_name": "Men's Needs",
+      "track_artist": "The Cribs",
+      "tempo": 121.994,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.94
+    },
+    {
+      "track_id": "6vLwOFz5BYeEJPyvgUea2D",
+      "track_name": "Factory of Faith",
+      "track_artist": "Red Hot Chili Peppers",
+      "tempo": 141.409,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.854
+    },
+    {
+      "track_id": "59XNy4523UcEvQfYM8fdQB",
+      "track_name": "Somebody Told Me",
+      "track_artist": "The Killers",
+      "tempo": 138.039,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.981
+    },
+    {
+      "track_id": "35b08f3X5XiuTV0oJHZB9g",
+      "track_name": "Club Foot",
+      "track_artist": "Kasabian",
+      "tempo": 102.297,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.916
+    },
+    {
+      "track_id": "4c9WmjVlQMr0s1IjbYO52Z",
+      "track_name": "My Number",
+      "track_artist": "Foals",
+      "tempo": 128.047,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.744
+    },
+    {
+      "track_id": "2QN3pPQYoKsh5dIgEVnsYG",
+      "track_name": "Munich",
+      "track_artist": "Editors",
+      "tempo": 149.366,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.875
+    },
+    {
+      "track_id": "5ibELGcXGqX5x9TWFeNPxY",
+      "track_name": "Motorcycle Emptiness",
+      "track_artist": "Manic Street Preachers",
+      "tempo": 112.448,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.799
+    },
+    {
+      "track_id": "2V6n1Pq26T0Rdp0jgy77xp",
+      "track_name": "Walk Away",
+      "track_artist": "Franz Ferdinand",
+      "tempo": 124.103,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.834
+    },
+    {
+      "track_id": "1f2V8U1BiWaC9aJWmpOARe",
+      "track_name": "By the Way",
+      "track_artist": "Red Hot Chili Peppers",
+      "tempo": 122.444,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.97
+    },
+    {
+      "track_id": "2cop62KNgi55QqIozb5bMf",
+      "track_name": "Aviation",
+      "track_artist": "The Last Shadow Puppets",
+      "tempo": 172.978,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.915
+    },
+    {
+      "track_id": "4qoikTP7LVRTkoCaNj8rgG",
+      "track_name": "Slow Hands",
+      "track_artist": "Interpol",
+      "tempo": 141.916,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.975
+    },
+    {
+      "track_id": "3ufbsUF0fpOjHmBOGjYSQ0",
+      "track_name": "We Share The Same Skies",
+      "track_artist": "The Cribs",
+      "tempo": 147.368,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.931
+    },
+    {
+      "track_id": "75ARkUKb54dQ86YezuoNhn",
+      "track_name": "Hate To Say I Told You So",
+      "track_artist": "The Hives",
+      "tempo": 135.861,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.9
+    },
+    {
+      "track_id": "3FzKPS0oVknVlCW3PhxIHl",
+      "track_name": "Debaser",
+      "track_artist": "Pixies",
+      "tempo": 135.516,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.885
+    },
+    {
+      "track_id": "1RTk31cNoWdx1HBRbkc02a",
+      "track_name": "The Rover",
+      "track_artist": "Interpol",
+      "tempo": 198.468,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.893
+    },
+    {
+      "track_id": "5quv9YDjbVlXddPEk08N0H",
+      "track_name": "Seven - Remastered",
+      "track_artist": "Sunny Day Real Estate",
+      "tempo": 140.202,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.964
+    },
+    {
+      "track_id": "3RciEQxS7PxtLqMs7OwRsU",
+      "track_name": "Stand Inside Your Love",
+      "track_artist": "The Smashing Pumpkins",
+      "tempo": 136.081,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.759
+    },
+    {
+      "track_id": "7GASUNtLpNwSmvLNkRSRiU",
+      "track_name": "Obstacle 1",
+      "track_artist": "Interpol",
+      "tempo": 120.533,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.941
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "name": "n014_5",
+  "set": "main",
+  "n": 14,
+  "seed": 24000145,
+  "playlist_id": "0jilq2XZP9F2fwzp2k6iXK",
+  "playlist_name": "L' ALBUM ROCK",
+  "playlist_genre": "rock",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "1UEraN1dxpAjEQwqrgYaYf",
+      "track_name": "On my shoulders",
+      "track_artist": "The Dø",
+      "tempo": 116.0,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.703
+    },
+    {
+      "track_id": "2AeVt1I87bc51FMKBauPGU",
+      "track_name": "I Want Love",
+      "track_artist": "Jehro",
+      "tempo": 108.029,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.339
+    },
+    {
+      "track_id": "0lP4HYLmvowOKdsQ7CVkuq",
+      "track_name": "The Kill",
+      "track_artist": "Thirty Seconds To Mars",
+      "tempo": 183.035,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.912
+    },
+    {
+      "track_id": "0UFDKFqW2oGspYeYqo9wjA",
+      "track_name": "Bleed It Out",
+      "track_artist": "Linkin Park",
+      "tempo": 140.127,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.967
+    },
+    {
+      "track_id": "6EhC21cpA8PyzPctiOn0A2",
+      "track_name": "On vit d'amour",
+      "track_artist": "Jean-Louis Aubert",
+      "tempo": 112.206,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.642
+    },
+    {
+      "track_id": "4JYX9gxAGrRduTHDVMqYXj",
+      "track_name": "L'indécision",
+      "track_artist": "Da Silva",
+      "tempo": 142.263,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.611
+    },
+    {
+      "track_id": "6xM8oBy40nK1rOd8WmoOPx",
+      "track_name": "Last Request",
+      "track_artist": "Paolo Nutini",
+      "tempo": 80.925,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.704
+    },
+    {
+      "track_id": "2YIkyCfSVOoMUfN22gqttg",
+      "track_name": "A Pain That I'm Used To - Live",
+      "track_artist": "Depeche Mode",
+      "tempo": 125.011,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.918
+    },
+    {
+      "track_id": "1hwJKpe0BPUsq6UUrwBWTw",
+      "track_name": "Boulevard of Broken Dreams",
+      "track_artist": "Green Day",
+      "tempo": 167.046,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.679
+    },
+    {
+      "track_id": "2hYGXe0QDxegyHwiZnWUeY",
+      "track_name": "Jimmy Gets High",
+      "track_artist": "Daniel Powter",
+      "tempo": 148.106,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.789
+    },
+    {
+      "track_id": "6nTiIhLmQ3FWhvrGafw2zj",
+      "track_name": "American Idiot",
+      "track_artist": "Green Day",
+      "tempo": 186.113,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.988
+    },
+    {
+      "track_id": "172u95XX2JxIfBZi1v0vKN",
+      "track_name": "Banquet",
+      "track_artist": "Bloc Party",
+      "tempo": 150.227,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.935
+    },
+    {
+      "track_id": "0vg4WnUWvze6pBOJDTq99k",
+      "track_name": "You're Beautiful",
+      "track_artist": "James Blunt",
+      "tempo": 81.998,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.479
+    },
+    {
+      "track_id": "2r9210ixI5FD7YPopfJXnf",
+      "track_name": "J'veux un mec - Marlon B",
+      "track_artist": "Adrienne Pauly",
+      "tempo": 122.049,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.794
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "name": "n040_3",
+  "set": "main",
+  "n": 40,
+  "seed": 24000403,
+  "playlist_id": "1gAeQGQ7hr2q7IYmaejDW6",
+  "playlist_name": "Classic Hard Rock",
+  "playlist_genre": "rock",
+  "playlist_songs": 89,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0usYFHAPoXjEK1UpzwPy0i",
+      "track_name": "Where Eagles Dare - 1998 Remastered Version",
+      "track_artist": "Iron Maiden",
+      "tempo": 113.288,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.95
+    },
+    {
+      "track_id": "2eMxI1qN0ft88sasJrARw3",
+      "track_name": "Hey Joe",
+      "track_artist": "Jimi Hendrix",
+      "tempo": 167.4,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.773
+    },
+    {
+      "track_id": "4DEwVUDlGnVdJhzrb4IEYt",
+      "track_name": "Stormtroopin'",
+      "track_artist": "Ted Nugent",
+      "tempo": 155.707,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.829
+    },
+    {
+      "track_id": "77NNZQSqzLNqh2A9JhLRkg",
+      "track_name": "Don't Stop Believin'",
+      "track_artist": "Journey",
+      "tempo": 119.25,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.802
+    },
+    {
+      "track_id": "56oiTsf5I580TNx3dGVB2m",
+      "track_name": "Slam Dunk (Way To Go!)",
+      "track_artist": "Quiet Riot",
+      "tempo": 95.068,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.841
+    },
+    {
+      "track_id": "1MpkOrGvHUe23gtL19NpsO",
+      "track_name": "Girls, Girls, Girls",
+      "track_artist": "Mötley Crüe",
+      "tempo": 140.102,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.909
+    },
+    {
+      "track_id": "3N4tKKBTxNI8OQIZbpS3u6",
+      "track_name": "I Wanna Rock",
+      "track_artist": "Twisted Sister",
+      "tempo": 106.244,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.911
+    },
+    {
+      "track_id": "06YVA5Ajbk0Kv4ddFSEuBM",
+      "track_name": "You Really Got Me - 2004 Remaster",
+      "track_artist": "Van Halen",
+      "tempo": 138.324,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.95
+    },
+    {
+      "track_id": "6CfjAVG9FwmwRtxE8yEWlu",
+      "track_name": "Cum on Feel the Noize",
+      "track_artist": "Quiet Riot",
+      "tempo": 145.105,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.935
+    },
+    {
+      "track_id": "26yRRQ1l9J2jhrCrPp3R1g",
+      "track_name": "Breaking The Law",
+      "track_artist": "Motörhead",
+      "tempo": 165.971,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.951
+    },
+    {
+      "track_id": "7vNgFQlOb4cQMqBh67XkI5",
+      "track_name": "Razamanaz",
+      "track_artist": "Nazareth",
+      "tempo": 190.077,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.954
+    },
+    {
+      "track_id": "745PEogChr9LC3ctmXeijC",
+      "track_name": "Dr. Feelgood",
+      "track_artist": "Mötley Crüe",
+      "tempo": 110.964,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.968
+    },
+    {
+      "track_id": "1RvuWdj9YsXn4cMMLXr85Z",
+      "track_name": "(I Can't Get No) Satisfaction - Mono Version / Remastered 2002",
+      "track_artist": "The Rolling Stones",
+      "tempo": 135.595,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.841
+    },
+    {
+      "track_id": "02gIQlGYI0KVK87Uo9Ekjj",
+      "track_name": "I Heard It Through The Grapevine - Single Version",
+      "track_artist": "Creedence Clearwater Revival",
+      "tempo": 117.626,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.643
+    },
+    {
+      "track_id": "3SNIh3OFpp5twMP0DJHuSE",
+      "track_name": "Long Way Back From Hell",
+      "track_artist": "Danzig",
+      "tempo": 172.757,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.76
+    },
+    {
+      "track_id": "48PBqbMjiYPq3VsY7vG5n4",
+      "track_name": "I Was Made For Lovin' You",
+      "track_artist": "KISS",
+      "tempo": 128.385,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.847
+    },
+    {
+      "track_id": "4xB8DfbPm18bflN7fI5c1w",
+      "track_name": "Stand",
+      "track_artist": "Motörhead",
+      "tempo": 195.217,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.97
+    },
+    {
+      "track_id": "0DQtwZLpvln583U1WWv6To",
+      "track_name": "Sympathy For The Devil",
+      "track_artist": "The Rolling Stones",
+      "tempo": 115.574,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.675
+    },
+    {
+      "track_id": "0q9YVW7oLuDqxfjGTxb7Lx",
+      "track_name": "Lick It Up",
+      "track_artist": "KISS",
+      "tempo": 120.276,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.846
+    },
+    {
+      "track_id": "1A4nZYL9FOOlOLMZxRAN3y",
+      "track_name": "Rock Rock (Till You Drop)",
+      "track_artist": "Def Leppard",
+      "tempo": 133.022,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.958
+    },
+    {
+      "track_id": "4Ld00UQYL3aPcK4yOnv0JP",
+      "track_name": "Rainbow In The Dark",
+      "track_artist": "Dio",
+      "tempo": 117.564,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.917
+    },
+    {
+      "track_id": "0zPlMUMeYe9GoqN8mzaFst",
+      "track_name": "The Seeker - Edit",
+      "track_artist": "The Who",
+      "tempo": 89.567,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.768
+    },
+    {
+      "track_id": "0x6sp8GeimTiAUVGkp3ZGv",
+      "track_name": "Little Wing",
+      "track_artist": "Jimi Hendrix",
+      "tempo": 139.601,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.537
+    },
+    {
+      "track_id": "2nKOUDSm0EhVvQWoDyjl27",
+      "track_name": "Crazy Train",
+      "track_artist": "Ozzy Osbourne",
+      "tempo": 137.239,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.915
+    },
+    {
+      "track_id": "4x7gAMNYaYJbAP1A7OEQ2s",
+      "track_name": "Breaking the Law",
+      "track_artist": "Judas Priest",
+      "tempo": 164.001,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.948
+    },
+    {
+      "track_id": "7oLPStzymWKxwHlCUkAwNm",
+      "track_name": "Cat Scratch Fever",
+      "track_artist": "Ted Nugent",
+      "tempo": 127.491,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.785
+    },
+    {
+      "track_id": "1WROQ5j0KmM2dEYxKcL6xN",
+      "track_name": "The Boys Are Back In Town",
+      "track_artist": "Thin Lizzy",
+      "tempo": 76.904,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.811
+    },
+    {
+      "track_id": "6fl9npjIxV6oEFrWqJ6tnp",
+      "track_name": "Anarchy In The UK",
+      "track_artist": "Sex Pistols",
+      "tempo": 134.201,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.933
+    },
+    {
+      "track_id": "1kDYCn9VIDmOIbLZ2Xc7OO",
+      "track_name": "Sweet Child O' Mine",
+      "track_artist": "Guns N' Roses",
+      "tempo": 125.072,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.904
+    },
+    {
+      "track_id": "1s4Ie0cT6P73SRSfh3oyGW",
+      "track_name": "The Number Of The Beast - 1998 Remastered Version",
+      "track_artist": "Iron Maiden",
+      "tempo": 99.641,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.93
+    },
+    {
+      "track_id": "0wkQ1NGp0D1QjC59vmbYNY",
+      "track_name": "Youth Gone Wild",
+      "track_artist": "Skid Row",
+      "tempo": 117.349,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.818
+    },
+    {
+      "track_id": "1GuflZBOKGX6uCFXdysSU2",
+      "track_name": "Highway Star - Deep Purple",
+      "track_artist": "Megarock Hits",
+      "tempo": 173.66,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.895
+    },
+    {
+      "track_id": "6ofXkTz5zCaEQG2qQcSo2f",
+      "track_name": "Sunshine Of Your Love",
+      "track_artist": "Cream",
+      "tempo": 114.917,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.584
+    },
+    {
+      "track_id": "2QnpQuh1qFzcn3ajc4OIwv",
+      "track_name": "Let's Spend The Night Together - Stereo Version",
+      "track_artist": "The Rolling Stones",
+      "tempo": 140.85,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.796
+    },
+    {
+      "track_id": "1sPTEnb7kZhNRavK7BQEW4",
+      "track_name": "Iron Man",
+      "track_artist": "Black Sabbath",
+      "tempo": 156.654,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.849
+    },
+    {
+      "track_id": "76IcyIbm2z4TJ7VjQ1tCkS",
+      "track_name": "Who Are You - Single Edit",
+      "track_artist": "The Who",
+      "tempo": 156.331,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.75
+    },
+    {
+      "track_id": "3S7hCLF0tbxelnFZMdkn32",
+      "track_name": "Motor City Madhouse - Edit",
+      "track_artist": "Ted Nugent",
+      "tempo": 119.373,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.93
+    },
+    {
+      "track_id": "521gC8oqqmUknLZpodHOh9",
+      "track_name": "Perfect Strangers",
+      "track_artist": "Deep Purple",
+      "tempo": 97.578,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.721
+    },
+    {
+      "track_id": "2pxAohyJptQWTQ5ZRWYijN",
+      "track_name": "The Trooper - 1998 Remastered Version",
+      "track_artist": "Iron Maiden",
+      "tempo": 162.12,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.856
+    },
+    {
+      "track_id": "5VKU0Lh9deNkVq046FVIir",
+      "track_name": "Baba O'Riley - Remixed Version",
+      "track_artist": "The Who",
+      "tempo": 118.039,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.668
+    }
+  ]
+}

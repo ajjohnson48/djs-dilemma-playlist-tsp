@@ -1,0 +1,113 @@
+{
+  "name": "n010_1",
+  "set": "main",
+  "n": 10,
+  "seed": 24000101,
+  "playlist_id": "7rPsfDTqiZYIT4PVzQ4c0c",
+  "playlist_name": "permanent wave",
+  "playlist_genre": "rock",
+  "playlist_songs": 87,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6aBUnkXuCEQQHAlTokv9or",
+      "track_name": "This Must Be the Place (Naive Melody) - 2005 Remaster",
+      "track_artist": "Talking Heads",
+      "tempo": 114.443,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.641
+    },
+    {
+      "track_id": "6iqQCvQ33Ss0SiAgl6MRnz",
+      "track_name": "Promised Land",
+      "track_artist": "Skeletal Family",
+      "tempo": 169.361,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.808
+    },
+    {
+      "track_id": "27r5xwtP8VRqdkeWfaEtQ9",
+      "track_name": "Unloveable - 2011 Remaster",
+      "track_artist": "The Smiths",
+      "tempo": 97.212,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.518
+    },
+    {
+      "track_id": "0F0MA0ns8oXwGw66B2BSXm",
+      "track_name": "Let's Dance - 1999 Remaster",
+      "track_artist": "David Bowie",
+      "tempo": 115.043,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.703
+    },
+    {
+      "track_id": "15049rGLXHwrWtE4euUb5C",
+      "track_name": "The Killing Moon",
+      "track_artist": "Echo & the Bunnymen",
+      "tempo": 124.216,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.85
+    },
+    {
+      "track_id": "7twcwXwtIqOEmQPCejrSPK",
+      "track_name": "First Of The Gang To Die - Remastered",
+      "track_artist": "Morrissey",
+      "tempo": 134.339,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.919
+    },
+    {
+      "track_id": "3c4bJL7mARZvd387847GsC",
+      "track_name": "Precious",
+      "track_artist": "Depeche Mode",
+      "tempo": 104.988,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.838
+    },
+    {
+      "track_id": "3XGBFBUEalGmIDcjvu4nrj",
+      "track_name": "Bringing Home the Ashes",
+      "track_artist": "The Wild Swans",
+      "tempo": 129.42,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.748
+    },
+    {
+      "track_id": "325ipyWkzIGakH2DJgDlOT",
+      "track_name": "Happy When It Rains",
+      "track_artist": "The Jesus and Mary Chain",
+      "tempo": 125.319,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.84
+    },
+    {
+      "track_id": "76GlO5H5RT6g7y0gev86Nk",
+      "track_name": "Just Like Heaven",
+      "track_artist": "The Cure",
+      "tempo": 151.219,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.971
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "name": "n060_3",
+  "set": "main",
+  "n": 60,
+  "seed": 24000603,
+  "playlist_id": "3nH8aytdqNeRbcRCg3dw9q",
+  "playlist_name": "latin hip hop",
+  "playlist_genre": "latin",
+  "playlist_songs": 89,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6s6CFPmlvquc5rc47aTblX",
+      "track_name": "Buscando Huellas",
+      "track_artist": "Major Lazer",
+      "tempo": 108.127,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.849
+    },
+    {
+      "track_id": "3DtqXRrp2DTv1eTT9a28rN",
+      "track_name": "Ya Tú Sabes",
+      "track_artist": "CNCO",
+      "tempo": 142.106,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.697
+    },
+    {
+      "track_id": "6KuqAtoeVzxAYOaMveLNpH",
+      "track_name": "Dura",
+      "track_artist": "Daddy Yankee",
+      "tempo": 95.001,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.84
+    },
+    {
+      "track_id": "2hNwoBCLppnljA7HVvwZns",
+      "track_name": "Me Gusta",
+      "track_artist": "Natti Natasha",
+      "tempo": 96.013,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.699
+    },
+    {
+      "track_id": "3EFzexdYFIzbM2dusddMVk",
+      "track_name": "Muñequita Linda",
+      "track_artist": "Juan Magán",
+      "tempo": 130.054,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.851
+    },
+    {
+      "track_id": "2IA8cFA46DkjgbsRG7kKbp",
+      "track_name": "Baby",
+      "track_artist": "Amenazzy",
+      "tempo": 167.971,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.71
+    },
+    {
+      "track_id": "2xNXEpSclsYQEnh2zEPtOu",
+      "track_name": "Callao",
+      "track_artist": "Wisin & Yandel",
+      "tempo": 92.037,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.836
+    },
+    {
+      "track_id": "5xMzazov0IHYllrc8U2K6F",
+      "track_name": "Ni Tú Ni Yo (feat. Gente de Zona)",
+      "track_artist": "Jennifer Lopez",
+      "tempo": 109.04,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.907
+    },
+    {
+      "track_id": "4XP6qLtHI0n9UjIPTsuqe8",
+      "track_name": "Mi Mala",
+      "track_artist": "Mau y Ricky",
+      "tempo": 172.036,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.624
+    },
+    {
+      "track_id": "1WniHvhq9zTkny0WvGXX8o",
+      "track_name": "Chantaje",
+      "track_artist": "Shakira",
+      "tempo": 102.033,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.756
+    },
+    {
+      "track_id": "3WM3XDNCzEsLvtp59D9oF7",
+      "track_name": "Sólo Mía",
+      "track_artist": "Yandel",
+      "tempo": 174.05,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.733
+    },
+    {
+      "track_id": "4pg1CRAajCYbb1q2sZypPf",
+      "track_name": "Echa Pa'lla (Manos Pa'rriba)",
+      "track_artist": "Pitbull",
+      "tempo": 86.818,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.806
+    },
+    {
+      "track_id": "2SmgFAhQkQCQPyBiBxR6Te",
+      "track_name": "Criminal",
+      "track_artist": "Natti Natasha",
+      "tempo": 79.987,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.806
+    },
+    {
+      "track_id": "06nmhf5qFcn3qTB0anQkpJ",
+      "track_name": "Safari",
+      "track_artist": "J Balvin",
+      "tempo": 180.065,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.675
+    },
+    {
+      "track_id": "5kdTuoKeqdnblCop75wMuX",
+      "track_name": "Bobo",
+      "track_artist": "J Balvin",
+      "tempo": 177.879,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.893
+    },
+    {
+      "track_id": "257pdVX9mv429bZ7iUfkWq",
+      "track_name": "Lejos De Aquí",
+      "track_artist": "Farruko",
+      "tempo": 93.019,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.918
+    },
+    {
+      "track_id": "5YTMV11r6H8eeKuHghbBql",
+      "track_name": "Te Quiero Pa´Mi",
+      "track_artist": "Don Omar",
+      "tempo": 89.005,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.816
+    },
+    {
+      "track_id": "7h9sdbDEBfkWSmO4mzGED6",
+      "track_name": "Amor, Amor, Amor (feat. Wisin)",
+      "track_artist": "Jennifer Lopez",
+      "tempo": 112.941,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.917
+    },
+    {
+      "track_id": "4gv9eyEf7cXViNTBXS2g5C",
+      "track_name": "Vaivén",
+      "track_artist": "Daddy Yankee",
+      "tempo": 105.962,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.894
+    },
+    {
+      "track_id": "7DrluKkTviBwCc8AV3VGmf",
+      "track_name": "Clandestino",
+      "track_artist": "Shakira",
+      "tempo": 165.842,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.822
+    },
+    {
+      "track_id": "2ijef6ni2amuunRoKTlgww",
+      "track_name": "Sin Pijama",
+      "track_artist": "Becky G",
+      "tempo": 94.014,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.745
+    },
+    {
+      "track_id": "5qFeMRz4TvetPmzjre9Dq7",
+      "track_name": "No Es Justo",
+      "track_artist": "J Balvin",
+      "tempo": 87.866,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.811
+    },
+    {
+      "track_id": "2DAULesb1U4Qz4FSTZpEUJ",
+      "track_name": "Por Fin Te Encontré",
+      "track_artist": "Cali Y El Dandee",
+      "tempo": 179.968,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.821
+    },
+    {
+      "track_id": "0tY3FSfVVnnvnh7WXI7uaJ",
+      "track_name": "Lamento Tu Pérdida",
+      "track_artist": "Natti Natasha",
+      "tempo": 95.062,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.819
+    },
+    {
+      "track_id": "5YzA563GXTuwQaRq24z1k5",
+      "track_name": "Como Antes (feat. Wisin)",
+      "track_artist": "Yandel",
+      "tempo": 94.987,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.876
+    },
+    {
+      "track_id": "3zoYkqS4y2BsGVShPL2nTE",
+      "track_name": "Reggaetón Lento (Remix)",
+      "track_artist": "CNCO",
+      "tempo": 93.813,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.907
+    },
+    {
+      "track_id": "5YRpDfCCBCNAKDGIlBODbU",
+      "track_name": "La Venganza",
+      "track_artist": "J Balvin",
+      "tempo": 177.944,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.865
+    },
+    {
+      "track_id": "2alIsNw1mqEShbWyO1HXZZ",
+      "track_name": "Por Perro",
+      "track_artist": "Sebastian Yatra",
+      "tempo": 172.009,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.762
+    },
+    {
+      "track_id": "0atfY1ew83Ql9nNnJiD2t5",
+      "track_name": "Bonita",
+      "track_artist": "J Balvin",
+      "tempo": 96.038,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.867
+    },
+    {
+      "track_id": "1A5yplwEk6cJbAL63L6bkp",
+      "track_name": "Bailar (feat. Pitbull & Elvis Crespo)",
+      "track_artist": "Deorro",
+      "tempo": 128.065,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.891
+    },
+    {
+      "track_id": "4ipnJyDU3Lq15qBAYNqlqK",
+      "track_name": "Mi Gente",
+      "track_artist": "J Balvin",
+      "tempo": 104.959,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.687
+    },
+    {
+      "track_id": "5qaTxvR8tsEfivYI4lK3rh",
+      "track_name": "Te Boté II",
+      "track_artist": "Casper Magico",
+      "tempo": 96.54,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.651
+    },
+    {
+      "track_id": "6PWnBXeGVy2fQVSeloKuc8",
+      "track_name": "Enamorado de Ti",
+      "track_artist": "Yandel",
+      "tempo": 97.934,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.755
+    },
+    {
+      "track_id": "1m69ELEgE6k5ZWsap40ozt",
+      "track_name": "Se Preparó",
+      "track_artist": "Ozuna",
+      "tempo": 171.077,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.821
+    },
+    {
+      "track_id": "6jA8JUuPCGYjFcgw0AoM5T",
+      "track_name": "Me Niego (feat. Ozuna & Wisin)",
+      "track_artist": "Reik",
+      "tempo": 94.023,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.779
+    },
+    {
+      "track_id": "6ixvuvnE27lFE2SvCXpWce",
+      "track_name": "Ay MI Dios (feat. Pitbull, Yandel & Chacal)",
+      "track_artist": "IAmChino",
+      "tempo": 92.033,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.829
+    },
+    {
+      "track_id": "6ymFl8Gdfz0TiwPVDokgDS",
+      "track_name": "Me Gustas",
+      "track_artist": "Kevin Roldan",
+      "tempo": 96.884,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.649
+    },
+    {
+      "track_id": "3VoQDi87LnR500mgLkTtgW",
+      "track_name": "Made For Now - Latin Version",
+      "track_artist": "Janet Jackson",
+      "tempo": 115.742,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.868
+    },
+    {
+      "track_id": "7CUYHcu0RnbOnMz4RuN07w",
+      "track_name": "Despacito (Featuring Daddy Yankee)",
+      "track_artist": "Luis Fonsi",
+      "tempo": 177.936,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.802
+    },
+    {
+      "track_id": "5a7zThH0zptON85G6c50R1",
+      "track_name": "Ese Amor (feat. Jimmy Dub)",
+      "track_artist": "Andeeno Damassy",
+      "tempo": 99.992,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.801
+    },
+    {
+      "track_id": "39N9RPD9MRb5WmoLzNzPeA",
+      "track_name": "X",
+      "track_artist": "Nicky Jam",
+      "tempo": 180.073,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.773
+    },
+    {
+      "track_id": "69gRFGOWY9OMpFJgFol1u0",
+      "track_name": "NA",
+      "track_artist": "NA",
+      "tempo": 95.999,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.821
+    },
+    {
+      "track_id": "5hEM0JchdVzQ5PwvSfITeX",
+      "track_name": "Me Llamas (feat. Maluma) - Remix",
+      "track_artist": "Piso 21",
+      "tempo": 93.05,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.838
+    },
+    {
+      "track_id": "32lm3769IRfcnrQV11LO4E",
+      "track_name": "Bailando - Spanish Version",
+      "track_artist": "Enrique Iglesias",
+      "tempo": 91.017,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.777
+    },
+    {
+      "track_id": "5TysCiZtv1HnSWcTcUFusI",
+      "track_name": "Suena El Dembow",
+      "track_artist": "Joey Montana",
+      "tempo": 92.042,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.859
+    },
+    {
+      "track_id": "4qknM1pQz53QOyfDVTjcM9",
+      "track_name": "Me Enamoré",
+      "track_artist": "Shakira",
+      "tempo": 103.71,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.879
+    },
+    {
+      "track_id": "3ofJQlyeMIigLD3hSJUyME",
+      "track_name": "Ya Llego (Captain Planet Remix)",
+      "track_artist": "Willie Colón",
+      "tempo": 115.003,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.847
+    },
+    {
+      "track_id": "6u0EAxf1OJTLS7CvInuNd7",
+      "track_name": "Vai malandra (feat. Tropkillaz & DJ Yuri Martins)",
+      "track_artist": "Anitta",
+      "tempo": 129.924,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.55
+    },
+    {
+      "track_id": "42k1KeBehAd83lrGt1okiC",
+      "track_name": "Loca",
+      "track_artist": "Shakira",
+      "tempo": 112.002,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.692
+    },
+    {
+      "track_id": "6Zosz8w6CmdGMZM6p4JlbQ",
+      "track_name": "Me Rehúso",
+      "track_artist": "Danny Ocean",
+      "tempo": 104.827,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.794
+    },
+    {
+      "track_id": "00EPIEnX1JFjff8sC6bccd",
+      "track_name": "No Me Acuerdo",
+      "track_artist": "Thalía",
+      "tempo": 94.033,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.799
+    },
+    {
+      "track_id": "2SpfMQ5TuKsMj1trNwrLVA",
+      "track_name": "El Anillo",
+      "track_artist": "Jennifer Lopez",
+      "tempo": 130.056,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.691
+    },
+    {
+      "track_id": "7jowCMiXsGLxJp9LTw6ole",
+      "track_name": "Báilame",
+      "track_artist": "Nacho",
+      "tempo": 95.984,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.876
+    },
+    {
+      "track_id": "3whrwq4DtvucphBPUogRuJ",
+      "track_name": "Havana - Remix",
+      "track_artist": "Camila Cabello",
+      "tempo": 105.031,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.579
+    },
+    {
+      "track_id": "0pCSdxwSZHrabJ4X1YH74t",
+      "track_name": "Tiimmy Turner",
+      "track_artist": "Almighty",
+      "tempo": 123.055,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.679
+    },
+    {
+      "track_id": "6ClrUcM3YpKlJhihx94Oel",
+      "track_name": "El Peor",
+      "track_artist": "Chyno Miranda",
+      "tempo": 94.998,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.903
+    },
+    {
+      "track_id": "2EzRdhuoPyNJDlep7lnNf2",
+      "track_name": "Dembow",
+      "track_artist": "Danny Ocean",
+      "tempo": 99.983,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.744
+    },
+    {
+      "track_id": "1s2B5cndbqK8rPJEIcKJRQ",
+      "track_name": "Vaina Loca",
+      "track_artist": "Ozuna",
+      "tempo": 93.983,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.805
+    },
+    {
+      "track_id": "1KSqYYJFyfTecXFk9M0prc",
+      "track_name": "Escápate Conmigo (feat. Ozuna)",
+      "track_artist": "Wisin",
+      "tempo": 91.977,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.859
+    },
+    {
+      "track_id": "3uvypVUsiIr1B0BccIcsEh",
+      "track_name": "6 AM",
+      "track_artist": "J Balvin",
+      "tempo": 175.965,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.746
+    }
+  ]
+}

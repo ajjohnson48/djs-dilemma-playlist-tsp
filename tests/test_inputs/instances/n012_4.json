@@ -1,0 +1,133 @@
+{
+  "name": "n012_4",
+  "set": "main",
+  "n": 12,
+  "seed": 24000124,
+  "playlist_id": "4frhr6RQM2fMOm2mpvOVo6",
+  "playlist_name": "ElectroPop 2020",
+  "playlist_genre": "pop",
+  "playlist_songs": 58,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "2KHGTpNTXeD9Z9GjaKTwAV",
+      "track_name": "First Time",
+      "track_artist": "Kygo",
+      "tempo": 180.101,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.59
+    },
+    {
+      "track_id": "3WRQUvzRvBDr4AxMWhXc5E",
+      "track_name": "Sunset Lover",
+      "track_artist": "Petit Biscuit",
+      "tempo": 90.853,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.525
+    },
+    {
+      "track_id": "3DXncPQOG4VBw3QHh3S817",
+      "track_name": "I'm the One (feat. Justin Bieber, Quavo, Chance the Rapper & Lil Wayne)",
+      "track_artist": "DJ Khaled",
+      "tempo": 80.924,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.668
+    },
+    {
+      "track_id": "2E01JGJGMa5gW1PmqAWYXG",
+      "track_name": "Overtime",
+      "track_artist": "Cash Cash",
+      "tempo": 113.707,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.875
+    },
+    {
+      "track_id": "1rIKgCH4H52lrvDcz50hS8",
+      "track_name": "Lush Life",
+      "track_artist": "Zara Larsson",
+      "tempo": 98.022,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.712
+    },
+    {
+      "track_id": "5cF0dROlMOK5uNZtivgu50",
+      "track_name": "Attention",
+      "track_artist": "Charlie Puth",
+      "tempo": 100.066,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.613
+    },
+    {
+      "track_id": "3RiPr603aXAoi4GHyXx0uy",
+      "track_name": "Hymn for the Weekend",
+      "track_artist": "Coldplay",
+      "tempo": 89.974,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.743
+    },
+    {
+      "track_id": "39cmB3ZoTOLwOTq7tMNqKa",
+      "track_name": "Hear Me Now",
+      "track_artist": "Alok",
+      "tempo": 121.999,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.463
+    },
+    {
+      "track_id": "6h5PAsRni4IRlxWr6uDPTP",
+      "track_name": "More Than You Know",
+      "track_artist": "Axwell /\\ Ingrosso",
+      "tempo": 123.077,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.741
+    },
+    {
+      "track_id": "1zB4vmk8tFRmM9UULNzbLB",
+      "track_name": "Thunder",
+      "track_artist": "Imagine Dragons",
+      "tempo": 167.997,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.822
+    },
+    {
+      "track_id": "3aLWuWKHaTV4Ok7LKvXRYn",
+      "track_name": "Let Me Hold You (Turn Me On)",
+      "track_artist": "Cheat Codes",
+      "tempo": 102.924,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.774
+    },
+    {
+      "track_id": "3NuK5xMlSlB6K2Qp16zf3h",
+      "track_name": "Solo (feat. Demi Lovato)",
+      "track_artist": "Clean Bandit",
+      "tempo": 104.966,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.622
+    }
+  ]
+}

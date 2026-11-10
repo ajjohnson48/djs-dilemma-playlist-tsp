@@ -1,0 +1,63 @@
+{
+  "name": "n005_2",
+  "set": "main",
+  "n": 5,
+  "seed": 24000052,
+  "playlist_id": "2ji5tRQVfnhaX1w9FhmSzk",
+  "playlist_name": "Todo Éxitos",
+  "playlist_genre": "pop",
+  "playlist_songs": 60,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "2rc7BkzO8qepMFAxHtOrXc",
+      "track_name": "Blanco",
+      "track_artist": "J Balvin",
+      "tempo": 100.013,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.706
+    },
+    {
+      "track_id": "2b8fOow8UzyDFAE27YhOZM",
+      "track_name": "Memories",
+      "track_artist": "Maroon 5",
+      "tempo": 91.019,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.32
+    },
+    {
+      "track_id": "0fea68AdmYNygeTGI4RC18",
+      "track_name": "LA CANCIÓN",
+      "track_artist": "J Balvin",
+      "tempo": 176.089,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.646
+    },
+    {
+      "track_id": "5O3uMYHZpppwOrAglPoydO",
+      "track_name": "Mama No",
+      "track_artist": "Pablo López",
+      "tempo": 80.061,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.517
+    },
+    {
+      "track_id": "6Nqi1fWKYXrVXmF3RtQbSf",
+      "track_name": "Me Quedo",
+      "track_artist": "Aitana",
+      "tempo": 97.035,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.714
+    }
+  ]
+}

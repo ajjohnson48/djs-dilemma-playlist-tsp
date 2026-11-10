@@ -1,0 +1,193 @@
+{
+  "name": "n018_3",
+  "set": "main",
+  "n": 18,
+  "seed": 24000183,
+  "playlist_id": "37i9dQZF1DX0SM0LYsmbMT",
+  "playlist_name": "Jazz Vibes",
+  "playlist_genre": "rap",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5vCMqXWUY0gQffbbX1z2eK",
+      "track_name": "Visit By Cap Kendricks",
+      "track_artist": "Funky Notes",
+      "tempo": 81.634,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.729
+    },
+    {
+      "track_id": "2lR4W7VFKuLeeFwhIqzDk7",
+      "track_name": "Smoke One",
+      "track_artist": "Marcos Caixa",
+      "tempo": 86.134,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.427
+    },
+    {
+      "track_id": "6crAYI7gZzmGHtKINtuUn7",
+      "track_name": "For Sale",
+      "track_artist": "Mr. Collage",
+      "tempo": 77.547,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.658
+    },
+    {
+      "track_id": "5fwLp5qIOxEtM7BzP5Mj12",
+      "track_name": "Neighbors",
+      "track_artist": "Don Philippe",
+      "tempo": 144.95,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.0986
+    },
+    {
+      "track_id": "1YG7HsQ6msnV0z2FDTptnf",
+      "track_name": "City Stroll",
+      "track_artist": "Otis Ubaka",
+      "tempo": 86.06,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.453
+    },
+    {
+      "track_id": "4rFCytpPDYKLzDJ5f5hFsJ",
+      "track_name": "reconsider",
+      "track_artist": "Jost Esser",
+      "tempo": 76.989,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.197
+    },
+    {
+      "track_id": "7tzVMfgxbeMoxpBPz4EKoK",
+      "track_name": "A Moment to Bill It - Beat Edit",
+      "track_artist": "Summers Sons",
+      "tempo": 90.53,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.244
+    },
+    {
+      "track_id": "4qv0hnIWqV1k1AksEY52RP",
+      "track_name": "Sofa Stories",
+      "track_artist": "Moods",
+      "tempo": 84.001,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.418
+    },
+    {
+      "track_id": "5Use6EepmS9Z7wAUPy3Kp4",
+      "track_name": "On My Mind",
+      "track_artist": "Juan Rios",
+      "tempo": 168.295,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.277
+    },
+    {
+      "track_id": "37WThuwPuTsonUbRbeGZXz",
+      "track_name": "Night Train",
+      "track_artist": "Koralle",
+      "tempo": 90.02,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.435
+    },
+    {
+      "track_id": "6oW0uYJZAR5RjOWBr9onVj",
+      "track_name": "Devoted Passion",
+      "track_artist": "Figub Brazlevic",
+      "tempo": 83.016,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.754
+    },
+    {
+      "track_id": "6B6QA7QrMPio472SsQjQnh",
+      "track_name": "Vaca",
+      "track_artist": "Wun Two",
+      "tempo": 142.069,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.338
+    },
+    {
+      "track_id": "51mcuqQpPcsMRZ5KW0A0In",
+      "track_name": "cherry",
+      "track_artist": "Tom Doolie",
+      "tempo": 118.925,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.427
+    },
+    {
+      "track_id": "6ekeactpFOI9b9NzwWDDb9",
+      "track_name": "Forward Backward",
+      "track_artist": "Max Keeble",
+      "tempo": 79.982,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.472
+    },
+    {
+      "track_id": "4fypvLcaDU7pdHJ5xlRFPV",
+      "track_name": "grass",
+      "track_artist": "MF Eistee",
+      "tempo": 166.115,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.372
+    },
+    {
+      "track_id": "6LoeOsb4PfpP0ph9iMsvUf",
+      "track_name": "Atrebor",
+      "track_artist": "Flughand",
+      "tempo": 82.099,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.503
+    },
+    {
+      "track_id": "4ZTVECvBdO9XU4tNhQcgQ0",
+      "track_name": "Cheeky Steve",
+      "track_artist": "Mr Mantega",
+      "tempo": 160.05,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.653
+    },
+    {
+      "track_id": "0J9C432nUkMtgKiHQrVF1L",
+      "track_name": "Think for Yourself",
+      "track_artist": "Moonspatz",
+      "tempo": 85.007,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.807
+    }
+  ]
+}

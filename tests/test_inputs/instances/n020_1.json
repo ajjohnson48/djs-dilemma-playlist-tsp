@@ -1,0 +1,213 @@
+{
+  "name": "n020_1",
+  "set": "main",
+  "n": 20,
+  "seed": 24000201,
+  "playlist_id": "0DIwi1dMI59NItQtiNcevy",
+  "playlist_name": "Neo-Soul Essentials",
+  "playlist_genre": "r&b",
+  "playlist_songs": 68,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0g6NSuyHTmz4DLwoGt5Fil",
+      "track_name": "Sharpness",
+      "track_artist": "Jamie Woon",
+      "tempo": 98.002,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.583
+    },
+    {
+      "track_id": "3qE2w43yCbFDwkeXQsDAu6",
+      "track_name": "Never Change",
+      "track_artist": "Choklate",
+      "tempo": 91.964,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.688
+    },
+    {
+      "track_id": "22NLm3IIR9NLG0cUYtmHMW",
+      "track_name": "Pretty Wings - uncut",
+      "track_artist": "Maxwell",
+      "tempo": 115.561,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.402
+    },
+    {
+      "track_id": "4HujwzHGxXQ9BkrqW3lIfJ",
+      "track_name": "Retrograde",
+      "track_artist": "James Blake",
+      "tempo": 77.791,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.252
+    },
+    {
+      "track_id": "0qIRdfBMfAfLTMQuVNMCeI",
+      "track_name": "Teach Him - Acoustic Version",
+      "track_artist": "Melanie Fiona",
+      "tempo": 148.834,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.564
+    },
+    {
+      "track_id": "1cl98qoQjjIy7YxeIplAKZ",
+      "track_name": "Trade It All",
+      "track_artist": "PJ Morton",
+      "tempo": 71.993,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.466
+    },
+    {
+      "track_id": "5u8yoJzasvOhdNDhsBtoje",
+      "track_name": "More",
+      "track_artist": "Syleena Johnson",
+      "tempo": 95.012,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.715
+    },
+    {
+      "track_id": "19KlLuxA7AxvQpoQYx7zhG",
+      "track_name": "I Need A Dollar",
+      "track_artist": "Aloe Blacc",
+      "tempo": 95.508,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.367
+    },
+    {
+      "track_id": "4Msk8J3ymLJNpxTQ9y4nfR",
+      "track_name": "These Eyes",
+      "track_artist": "India.Arie",
+      "tempo": 99.961,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.512
+    },
+    {
+      "track_id": "6JaSEE70ylKNF9ogke82RJ",
+      "track_name": "Before Dark",
+      "track_artist": "Such",
+      "tempo": 75.383,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.375
+    },
+    {
+      "track_id": "44tDqFYrK86OVaxzLhUbVv",
+      "track_name": "Bad Blood",
+      "track_artist": "Nao",
+      "tempo": 115.65,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.421
+    },
+    {
+      "track_id": "6DLF8OUu5NOyEXKbM1NWDc",
+      "track_name": "Hallucinations",
+      "track_artist": "dvsn",
+      "tempo": 95.971,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.396
+    },
+    {
+      "track_id": "6viJumjXFeskzT8HBjhMe9",
+      "track_name": "You Know I'm No Good",
+      "track_artist": "Amy Winehouse",
+      "tempo": 103.411,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.802
+    },
+    {
+      "track_id": "01M4Wng6jF5uoNEHLl2OIn",
+      "track_name": "Mama Knew Love",
+      "track_artist": "Anthony Hamilton",
+      "tempo": 79.232,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.695
+    },
+    {
+      "track_id": "6RToez2WyNjAr8DJl4DIqV",
+      "track_name": "Lift Me Up (feat. Nick Hakim)",
+      "track_artist": "Gizmo",
+      "tempo": 80.768,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.14
+    },
+    {
+      "track_id": "7e2lRhdJQ6vH4EwOrIMb4g",
+      "track_name": "Foreign Fields",
+      "track_artist": "Kacy Hill",
+      "tempo": 113.466,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.38
+    },
+    {
+      "track_id": "2bmVKEPgeNj7qh7QsCQq7O",
+      "track_name": "Do You Feel The Way I Do",
+      "track_artist": "Rahsaan Patterson",
+      "tempo": 131.998,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.586
+    },
+    {
+      "track_id": "5IdPVawDl9lz84nPj832is",
+      "track_name": "Warwick Avenue",
+      "track_artist": "Duffy",
+      "tempo": 169.467,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.58
+    },
+    {
+      "track_id": "58Yv6iSIVoOsrP5QGhZEu1",
+      "track_name": "Gods - Izze the Producer Remix",
+      "track_artist": "Maxwell",
+      "tempo": 90.008,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.511
+    },
+    {
+      "track_id": "3dq91g5o0wcFKQPdpaUSlr",
+      "track_name": "Wish I Didn't Miss You",
+      "track_artist": "Angie Stone",
+      "tempo": 123.908,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.759
+    }
+  ]
+}

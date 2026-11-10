@@ -1,0 +1,1013 @@
+{
+  "name": "n100_2",
+  "set": "main",
+  "n": 100,
+  "seed": 24001002,
+  "playlist_id": "37i9dQZF1DX2VvACCrgjrt",
+  "playlist_name": "Nasty Bits",
+  "playlist_genre": "edm",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4rntZMI526VCgIA76HEoew",
+      "track_name": "Earthquake (feat. Bok Nero) - Luca Lush Remix",
+      "track_artist": "QUIX",
+      "tempo": 128.014,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.817
+    },
+    {
+      "track_id": "6xuJuA7F6ey3aULMRY4QWQ",
+      "track_name": "Giving Up (feat. Jaden Michaels) - Krischvn Remix",
+      "track_artist": "QUIX",
+      "tempo": 129.978,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.728
+    },
+    {
+      "track_id": "0VMipILpCmHIaKhzUIY8FW",
+      "track_name": "Bon Appétit (feat. YA-LE) - Noizu Remix",
+      "track_artist": "Shaun Frank",
+      "tempo": 125.004,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.647
+    },
+    {
+      "track_id": "0mxjKriHsdi8zKiBTWIOrT",
+      "track_name": "Save the Rave",
+      "track_artist": "Tommie Sunshine",
+      "tempo": 126.013,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.883
+    },
+    {
+      "track_id": "0g32rSrm5u6VqiPni686Pm",
+      "track_name": "Broken By You",
+      "track_artist": "ATRIP",
+      "tempo": 150.016,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.922
+    },
+    {
+      "track_id": "5JrXxEZniILplCdUaRSeTE",
+      "track_name": "Another Day (feat. Kaleena Zanders)",
+      "track_artist": "Matroda",
+      "tempo": 124.035,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.846
+    },
+    {
+      "track_id": "1ZjvIaEJRjamDwcypUGbpr",
+      "track_name": "MOSHI",
+      "track_artist": "Pegboard Nerds",
+      "tempo": 128.046,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.972
+    },
+    {
+      "track_id": "6jMt2iRuhyiKiudHbDwUNL",
+      "track_name": "Sax Appeal",
+      "track_artist": "Groove Delight",
+      "tempo": 126.027,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.77
+    },
+    {
+      "track_id": "694l2zv6a2jjUgjz5eyX6g",
+      "track_name": "Kung Fu",
+      "track_artist": "Dr. Fresch",
+      "tempo": 127.992,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.866
+    },
+    {
+      "track_id": "0h1JeQYLocnVXdexyRuxGH",
+      "track_name": "True G (feat. BRUX)",
+      "track_artist": "Matroda",
+      "tempo": 124.046,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.858
+    },
+    {
+      "track_id": "3Bo1APAEDcahmyiUPyPVuO",
+      "track_name": "So Fly",
+      "track_artist": "Moksi",
+      "tempo": 128.012,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.931
+    },
+    {
+      "track_id": "2quJfGTjAe7KtJ7o57U9UT",
+      "track_name": "Can't Lose",
+      "track_artist": "DISTO",
+      "tempo": 154.849,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.899
+    },
+    {
+      "track_id": "5bbE0DwaHoAZDapGXmWIcw",
+      "track_name": "GUD VIBRATIONS - Habstrakt Remix",
+      "track_artist": "NGHTMRE",
+      "tempo": 124.936,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.969
+    },
+    {
+      "track_id": "3qgtGhoCutbBX73cd6ArCW",
+      "track_name": "SouthSide (feat. Eptic)",
+      "track_artist": "DJ Snake",
+      "tempo": 149.959,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.94
+    },
+    {
+      "track_id": "64UWzgxsySsNSu4LUqpJA3",
+      "track_name": "REDLIGHT - Holy Goof Remix",
+      "track_artist": "NGHTMRE",
+      "tempo": 129.987,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.924
+    },
+    {
+      "track_id": "296Gigd8C1sX7RgfCK4YgV",
+      "track_name": "Mork",
+      "track_artist": "The Bloody Beetroots",
+      "tempo": 125.959,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.992
+    },
+    {
+      "track_id": "0qkC5nUg2M4EDHCGxP9rfH",
+      "track_name": "Sirius",
+      "track_artist": "Cityzen",
+      "tempo": 124.024,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.964
+    },
+    {
+      "track_id": "3ZrahU0946KWyRBII23QOO",
+      "track_name": "You Can",
+      "track_artist": "Matroda",
+      "tempo": 125.008,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.847
+    },
+    {
+      "track_id": "3Iy6cv2ptS8yAfEahSJsSH",
+      "track_name": "The One",
+      "track_artist": "Matroda",
+      "tempo": 126.016,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.862
+    },
+    {
+      "track_id": "0cGaJCy15wAA1rnExE03Ll",
+      "track_name": "Kulio - Bonus Track",
+      "track_artist": "Matroda",
+      "tempo": 124.002,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.913
+    },
+    {
+      "track_id": "6U6nzpSvKxju6WA0Kojcxn",
+      "track_name": "The One",
+      "track_artist": "Habstrakt",
+      "tempo": 127.983,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.932
+    },
+    {
+      "track_id": "0zfhHm2oiLfXlfJP8srfL0",
+      "track_name": "Altair",
+      "track_artist": "Kindrid",
+      "tempo": 80.122,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.798
+    },
+    {
+      "track_id": "0ICSJKAcCQ9dhKXrJ1kRnv",
+      "track_name": "Remember",
+      "track_artist": "Magnificence",
+      "tempo": 124.993,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.923
+    },
+    {
+      "track_id": "2yVdrLHCzjIm2IliQRCCU6",
+      "track_name": "Need A Beat",
+      "track_artist": "YounG (KO)",
+      "tempo": 125.012,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.774
+    },
+    {
+      "track_id": "0tVv9FxhUjHrhF1DLsDUNH",
+      "track_name": "Fuji Opener",
+      "track_artist": "Skrillex",
+      "tempo": 149.982,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.941
+    },
+    {
+      "track_id": "46YgxHQSY7n35YcF64rKrD",
+      "track_name": "Mixed Signals",
+      "track_artist": "Rezz",
+      "tempo": 99.937,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.723
+    },
+    {
+      "track_id": "6aEhYkBiLvZhMlRDpt2PTh",
+      "track_name": "Deep Inside",
+      "track_artist": "LOOPERS",
+      "tempo": 125.011,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.966
+    },
+    {
+      "track_id": "20kzc1LiAgnFbeFUA2VA0F",
+      "track_name": "Sun Chaser",
+      "track_artist": "No Mana",
+      "tempo": 127.982,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.915
+    },
+    {
+      "track_id": "0DlNw2L3yCsV69g8qa1J4t",
+      "track_name": "LUV",
+      "track_artist": "WHIPPED CREAM",
+      "tempo": 124.956,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.825
+    },
+    {
+      "track_id": "0ymgsfrjrE4jEjbbWxgmem",
+      "track_name": "Accelerator",
+      "track_artist": "Ephwurd",
+      "tempo": 126.055,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.943
+    },
+    {
+      "track_id": "69MTVxcNVLtS8GAdNucPXy",
+      "track_name": "Feel It",
+      "track_artist": "Brooke Evers",
+      "tempo": 123.956,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.866
+    },
+    {
+      "track_id": "1PLHnhmfEfvo77sxPuVwwv",
+      "track_name": "OMG",
+      "track_artist": "ricky retro",
+      "tempo": 126.005,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.752
+    },
+    {
+      "track_id": "2CRz2pMU6A46P1cK30HQIT",
+      "track_name": "I Dare You",
+      "track_artist": "Jauz",
+      "tempo": 130.016,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.953
+    },
+    {
+      "track_id": "5Ztlpo0tihmvazlFYTL3fQ",
+      "track_name": "Danger",
+      "track_artist": "Deathpact",
+      "tempo": 122.042,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.742
+    },
+    {
+      "track_id": "4AIkfXZEwpKaWDDyt5m0n7",
+      "track_name": "Run",
+      "track_artist": "ShockOne",
+      "tempo": 109.98,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.853
+    },
+    {
+      "track_id": "6b9SBw4AxSJUYEetOS5Sc8",
+      "track_name": "Wildchild",
+      "track_artist": "The Bloody Beetroots",
+      "tempo": 130.015,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.969
+    },
+    {
+      "track_id": "1SYNgyiVRZEBhV0P4YFBk8",
+      "track_name": "IM GONE",
+      "track_artist": "JOYRYDE",
+      "tempo": 125.679,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.953
+    },
+    {
+      "track_id": "28X0E21uKdA7S1HvgMJjP8",
+      "track_name": "28 Grams",
+      "track_artist": "Wolfgang Gartner",
+      "tempo": 127.03,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.927
+    },
+    {
+      "track_id": "3DKKhdNzpFbRlo0XaaZBLk",
+      "track_name": "Revolt",
+      "track_artist": "Malaa",
+      "tempo": 104.98,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.905
+    },
+    {
+      "track_id": "0VqaYqxwDoT9jZYCb4tGcI",
+      "track_name": "Exterminate",
+      "track_artist": "Pegboard Nerds",
+      "tempo": 150.04,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.916
+    },
+    {
+      "track_id": "0tnFKjEEsjD3AVShRgtIun",
+      "track_name": "Vibin",
+      "track_artist": "Habstrakt",
+      "tempo": 126.062,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.929
+    },
+    {
+      "track_id": "4dY3ZMq5PSGT2Q7zgrpTmm",
+      "track_name": "In The Cut",
+      "track_artist": "Good Times Ahead",
+      "tempo": 128.016,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.923
+    },
+    {
+      "track_id": "0zp6Jw3BSnV1kJMVcJY6As",
+      "track_name": "Fkn Face",
+      "track_artist": "The Bloody Beetroots",
+      "tempo": 128.011,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.904
+    },
+    {
+      "track_id": "3lvYern0XwXErOq5G6vLIT",
+      "track_name": "Tekno",
+      "track_artist": "Moksi",
+      "tempo": 130.014,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.982
+    },
+    {
+      "track_id": "2TJuOoxOboVx3aqedQ3MjV",
+      "track_name": "Warp 1.9 (feat. Steve Aoki) - QUIX Remix",
+      "track_artist": "The Bloody Beetroots",
+      "tempo": 126.097,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.951
+    },
+    {
+      "track_id": "6uBkcZ5xhb6mmakqu4afOV",
+      "track_name": "Get Dirty",
+      "track_artist": "Brooke Evers",
+      "tempo": 124.96,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.931
+    },
+    {
+      "track_id": "24DQClJOxaAMl1ETu2sqgT",
+      "track_name": "NEW WIP - Chris Lorenzo Remix",
+      "track_artist": "Boombox Cartel",
+      "tempo": 130.001,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.919
+    },
+    {
+      "track_id": "07AIGejOb0kM3S7mMHi7pm",
+      "track_name": "DatDatDat",
+      "track_artist": "BROHUG",
+      "tempo": 124.996,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.915
+    },
+    {
+      "track_id": "0t5eevrq8rZOIvXDkVwN2i",
+      "track_name": "Smoke",
+      "track_artist": "Toby Green",
+      "tempo": 121.616,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.742
+    },
+    {
+      "track_id": "4mZa930xFQaDTTcwwHx03o",
+      "track_name": "Jump Out",
+      "track_artist": "Axel Boy",
+      "tempo": 134.95,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.963
+    },
+    {
+      "track_id": "2RDrdDHsfstznPKBv0JmiS",
+      "track_name": "Give It to Me",
+      "track_artist": "Yellow Claw",
+      "tempo": 150.026,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.957
+    },
+    {
+      "track_id": "60RKznRv8gEAJCyUxfKuYF",
+      "track_name": "Old School Sound",
+      "track_artist": "Cesqeaux",
+      "tempo": 150.014,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.854
+    },
+    {
+      "track_id": "606LnHssjBNoQIrxa9KTYK",
+      "track_name": "Shake",
+      "track_artist": "Zeds Dead",
+      "tempo": 75.026,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.913
+    },
+    {
+      "track_id": "12avIub7BD2xuMOhyvIr08",
+      "track_name": "Ratata",
+      "track_artist": "TV Noise",
+      "tempo": 127.978,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.74
+    },
+    {
+      "track_id": "5C6lmgHIG9wTfVkKl41EI7",
+      "track_name": "Walking On Water",
+      "track_artist": "Albin Myers",
+      "tempo": 128.164,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.881
+    },
+    {
+      "track_id": "3YpjlpaIHYBDXll0XCwrif",
+      "track_name": "Steady Blazin’",
+      "track_artist": "Noizu",
+      "tempo": 124.004,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.948
+    },
+    {
+      "track_id": "6yNOH2DqwOazQURwP5NZbq",
+      "track_name": "They Call Me",
+      "track_artist": "Matroda",
+      "tempo": 125.963,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.784
+    },
+    {
+      "track_id": "0ASr58kMkkfRcZr8Ghu8qj",
+      "track_name": "Raindrops",
+      "track_artist": "Sikdope",
+      "tempo": 139.98,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.976
+    },
+    {
+      "track_id": "43xLZrLexkuHTUzc2ug3R6",
+      "track_name": "Ectoplasm",
+      "track_artist": "Wolfgang Gartner",
+      "tempo": 125.996,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.769
+    },
+    {
+      "track_id": "32XYHtzekod7JJtc5ITjiu",
+      "track_name": "That Beat",
+      "track_artist": "Matroda",
+      "tempo": 126.013,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.947
+    },
+    {
+      "track_id": "6MJaRAIaYhE1LFRhuF9a3O",
+      "track_name": "Novocaine",
+      "track_artist": "Valentino Khan",
+      "tempo": 169.92,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.977
+    },
+    {
+      "track_id": "7HqoRcDRp7zNjbXAlt3r8b",
+      "track_name": "Heavy",
+      "track_artist": "The Bloody Beetroots",
+      "tempo": 128.987,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.966
+    },
+    {
+      "track_id": "4M1VwqUf8Qh8lYy9EgRPrB",
+      "track_name": "Move It",
+      "track_artist": "Alenn",
+      "tempo": 123.96,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.83
+    },
+    {
+      "track_id": "0P94g0h1E8mKLygUyW1zFA",
+      "track_name": "Symphony - Taim Remix",
+      "track_artist": "Flux Pavilion",
+      "tempo": 127.957,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.934
+    },
+    {
+      "track_id": "1SFRc2v38EyJ4PN1hJo8bC",
+      "track_name": "Flip It",
+      "track_artist": "Curbi",
+      "tempo": 128.027,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.955
+    },
+    {
+      "track_id": "6DHMWFchF9eAEFEM6euZto",
+      "track_name": "Bounce Mechanism",
+      "track_artist": "Curbi",
+      "tempo": 128.064,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.99
+    },
+    {
+      "track_id": "3fbzKcWaLyY4ZNhnyhuBDP",
+      "track_name": "Barrel Roll",
+      "track_artist": "Feed Me",
+      "tempo": 126.173,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.727
+    },
+    {
+      "track_id": "0ye0596VIK35sp52bA3zpZ",
+      "track_name": "Oldskool",
+      "track_artist": "Tony Romera",
+      "tempo": 128.017,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.852
+    },
+    {
+      "track_id": "3MckdkpumOZiX2efM3B266",
+      "track_name": "EDM O' CLOCK",
+      "track_artist": "TV Noise",
+      "tempo": 126.042,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.895
+    },
+    {
+      "track_id": "6fIMWdcH6sZth7HAdAKXzg",
+      "track_name": "Fangs",
+      "track_artist": "Ghastly",
+      "tempo": 125.961,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.925
+    },
+    {
+      "track_id": "1fRadkuwHEqwMuiY5ns15C",
+      "track_name": "PLAY",
+      "track_artist": "Tokyo Machine",
+      "tempo": 128.096,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.934
+    },
+    {
+      "track_id": "0DJybp0uX5IIX03pCW7M5F",
+      "track_name": "If Only",
+      "track_artist": "Carta",
+      "tempo": 128.01,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.9
+    },
+    {
+      "track_id": "2SLEZrKKVNpOXQJN8UKSxC",
+      "track_name": "Pressure - Valentino Khan Remix",
+      "track_artist": "RL Grime",
+      "tempo": 126.012,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.907
+    },
+    {
+      "track_id": "3SSzqNGH8gRHBXohGx7BcV",
+      "track_name": "Frequency 75",
+      "track_artist": "DJ Snake",
+      "tempo": 108.023,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.774
+    },
+    {
+      "track_id": "3yTR8aMxpwaPLEsjHmowEw",
+      "track_name": "Beat Goes Down",
+      "track_artist": "Two Figures",
+      "tempo": 125.005,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.964
+    },
+    {
+      "track_id": "6tX2IID6sgoBSBHaIi7wwd",
+      "track_name": "ALT.COLOUR",
+      "track_artist": "Blanke",
+      "tempo": 99.162,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.768
+    },
+    {
+      "track_id": "1w3Q0fhdINUxWbmQX0mg1x",
+      "track_name": "Static Theory",
+      "track_artist": "Wax Motif",
+      "tempo": 128.052,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.83
+    },
+    {
+      "track_id": "15avYgGiZCIT8PYtcRH7VU",
+      "track_name": "Punk'd",
+      "track_artist": "Haus of Panda",
+      "tempo": 145.018,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.955
+    },
+    {
+      "track_id": "5prP1NvIHkdUD2GumKKJDF",
+      "track_name": "Good Idea",
+      "track_artist": "SLATIN",
+      "tempo": 122.015,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.83
+    },
+    {
+      "track_id": "1ZBiG4hLShMXqFv3FCv1y7",
+      "track_name": "Step Back (VIP Mix)",
+      "track_artist": "Chocolate Puma",
+      "tempo": 125.0,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.762
+    },
+    {
+      "track_id": "6LwlxrRkPPt0AgX9NPTK0U",
+      "track_name": "Bounce",
+      "track_artist": "Firebeatz",
+      "tempo": 126.031,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.779
+    },
+    {
+      "track_id": "1NreUwzSaz2WkFh5uZz0d3",
+      "track_name": "Old School",
+      "track_artist": "Victor Tellagio",
+      "tempo": 127.997,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.885
+    },
+    {
+      "track_id": "3T1DGtJP0kEshTKUkUt3V0",
+      "track_name": "Rush",
+      "track_artist": "BROHUG",
+      "tempo": 124.962,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.915
+    },
+    {
+      "track_id": "1mIywsWR43SWCQmYnyibek",
+      "track_name": "Definition of House Music",
+      "track_artist": "The Bloody Beetroots",
+      "tempo": 127.992,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.991
+    },
+    {
+      "track_id": "0TEDW3maHntHKBOkkdfPHx",
+      "track_name": "EDM Sucks",
+      "track_artist": "Showtek",
+      "tempo": 150.014,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.789
+    },
+    {
+      "track_id": "5iXnDpczRvMLg8FYDQtc1B",
+      "track_name": "Diggid",
+      "track_artist": "TYNAN",
+      "tempo": 125.053,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.889
+    },
+    {
+      "track_id": "5vMJwEHl4Q8gmQjEfuEh18",
+      "track_name": "Snowstorm",
+      "track_artist": "Borgore",
+      "tempo": 124.975,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.969
+    },
+    {
+      "track_id": "7klWiY16LcWQiJdrGD94Rs",
+      "track_name": "Shook Up",
+      "track_artist": "Axel Boy",
+      "tempo": 135.068,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.977
+    },
+    {
+      "track_id": "0EDyoVqPdg9AMt8PuDeu9c",
+      "track_name": "RAWSIDE",
+      "track_artist": "GRAVEDGR",
+      "tempo": 82.529,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.97
+    },
+    {
+      "track_id": "0lxXCZQFTrnreFFTWF01Gy",
+      "track_name": "Lasagne",
+      "track_artist": "Habstrakt",
+      "tempo": 124.978,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.956
+    },
+    {
+      "track_id": "09XSuuguGGVoUirsD67SWZ",
+      "track_name": "Stompin' to My Beat",
+      "track_artist": "Haus of Panda",
+      "tempo": 127.987,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.981
+    },
+    {
+      "track_id": "3nBaiVtvhNu1VZq9q4kT2o",
+      "track_name": "Gangsterdam - Lady Bee Remix",
+      "track_artist": "Oliver Twizt",
+      "tempo": 127.963,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.898
+    },
+    {
+      "track_id": "1wAIjMwxC3KjRqHpaMkFvC",
+      "track_name": "MADDEN",
+      "track_artist": "JOYRYDE",
+      "tempo": 127.978,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.943
+    },
+    {
+      "track_id": "1vTDaihmFxX2vIoraUYwkT",
+      "track_name": "Thunder",
+      "track_artist": "Jauz",
+      "tempo": 130.028,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.976
+    },
+    {
+      "track_id": "4hs8PWdQnM4d0Byz3YdfSg",
+      "track_name": "Make It Pop",
+      "track_artist": "Nonsens",
+      "tempo": 126.011,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.982
+    },
+    {
+      "track_id": "6PuYSZYjpmkn7ArLHhcGv9",
+      "track_name": "No Retreat",
+      "track_artist": "Destructo",
+      "tempo": 128.04,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.83
+    },
+    {
+      "track_id": "35V6qXUDCvwZdmbKe5PlPG",
+      "track_name": "AGEN WIDA",
+      "track_artist": "JOYRYDE",
+      "tempo": 126.054,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.913
+    },
+    {
+      "track_id": "5t85W1qxN3skaaomSUdUbN",
+      "track_name": "Squeaky",
+      "track_artist": "Born Dirty",
+      "tempo": 125.016,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.846
+    },
+    {
+      "track_id": "7Llqq3e3Hf4ICVJNBi2muE",
+      "track_name": "Infinite",
+      "track_artist": "Habstrakt",
+      "tempo": 126.02,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.809
+    },
+    {
+      "track_id": "60S0MHNzjWWE0pvfP31ffY",
+      "track_name": "Check Me Out",
+      "track_artist": "Brooke Evers",
+      "tempo": 125.04,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.94
+    }
+  ]
+}

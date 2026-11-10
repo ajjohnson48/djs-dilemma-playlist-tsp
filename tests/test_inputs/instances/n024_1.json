@@ -1,0 +1,253 @@
+{
+  "name": "n024_1",
+  "set": "main",
+  "n": 24,
+  "seed": 24000241,
+  "playlist_id": "3QEYvCsVXZj8KuzE0bDmcI",
+  "playlist_name": "Techno House 2020 👽 Best Collection 👻 Top DJ’s Electronic Music - Deep House - Trance - Tech House - Dance - Electro Pop",
+  "playlist_genre": "edm",
+  "playlist_songs": 97,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "7eRJlwG9XYXWX4aeBn871R",
+      "track_name": "Reach This High - Frère Jack Remix",
+      "track_artist": "Yose",
+      "tempo": 115.992,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.603
+    },
+    {
+      "track_id": "26tjsspbM2bZCVW78qzzdH",
+      "track_name": "Housy Things",
+      "track_artist": "DSN",
+      "tempo": 123.982,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.837
+    },
+    {
+      "track_id": "1xHTjdSnCexJodWcWZr0bk",
+      "track_name": "In Our Hands",
+      "track_artist": "Green Lake Project",
+      "tempo": 121.995,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.669
+    },
+    {
+      "track_id": "1XEWa6B8QT9hLEWviXnIGb",
+      "track_name": "Cloudless",
+      "track_artist": "Faucon",
+      "tempo": 124.021,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.819
+    },
+    {
+      "track_id": "6lcNs5v4yVyKIBEm4WnTLI",
+      "track_name": "Loud",
+      "track_artist": "Ravek",
+      "tempo": 126.005,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.725
+    },
+    {
+      "track_id": "1J7tWscDLyZmaKu4TYr069",
+      "track_name": "Never Giving Up - English Version",
+      "track_artist": "Avinash Kalra",
+      "tempo": 160.086,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.658
+    },
+    {
+      "track_id": "11cqTrula69VJITiZOi8fv",
+      "track_name": "Happiness - Wave Pilots Remix Edit",
+      "track_artist": "Hotway",
+      "tempo": 123.884,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.644
+    },
+    {
+      "track_id": "0F2DgukSZwmJ0R5PIl5KN9",
+      "track_name": "Koi",
+      "track_artist": "Furia",
+      "tempo": 126.013,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.944
+    },
+    {
+      "track_id": "6HD523FPLEolYCPUqUQeEs",
+      "track_name": "Rock To The Rhythm - Extended Edit",
+      "track_artist": "ROMBE4T",
+      "tempo": 123.0,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.949
+    },
+    {
+      "track_id": "7mvRBXq6hV0PpBZeyjjDPy",
+      "track_name": "Granular",
+      "track_artist": "Spieltape",
+      "tempo": 123.013,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.565
+    },
+    {
+      "track_id": "1rcVvrYY7hURnWl1ZVq6v8",
+      "track_name": "Don't Tell Me S***",
+      "track_artist": "LAST 60\"",
+      "tempo": 125.022,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.878
+    },
+    {
+      "track_id": "1VEGK2gd6XLCAelmxrCQYK",
+      "track_name": "Laine de verre",
+      "track_artist": "Moja xx",
+      "tempo": 124.005,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.788
+    },
+    {
+      "track_id": "4mZGiWz2bqaenimlUZ59T5",
+      "track_name": "Styx - Original Mix",
+      "track_artist": "Harry Doe",
+      "tempo": 129.995,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.882
+    },
+    {
+      "track_id": "07Y1gaU5oQfWm0WTyaQR4D",
+      "track_name": "Cigarette",
+      "track_artist": "Fatesky",
+      "tempo": 124.013,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.726
+    },
+    {
+      "track_id": "2J2xb5PQDrWpH6XmP08Qgz",
+      "track_name": "Spectral",
+      "track_artist": "Dave Knud",
+      "tempo": 123.012,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.692
+    },
+    {
+      "track_id": "3jE5fTV7ntTAVqxTU9G69T",
+      "track_name": "Epilogue - Elska Remix",
+      "track_artist": "Weltmusik",
+      "tempo": 121.008,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.584
+    },
+    {
+      "track_id": "6oRvENNqrApixVobU92sb2",
+      "track_name": "Nami",
+      "track_artist": "INVŌKER",
+      "tempo": 119.991,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.815
+    },
+    {
+      "track_id": "3HyMV2yCaI35Vy5Zddfe9H",
+      "track_name": "Calypso - Original Mix",
+      "track_artist": "Efrén Atienza",
+      "tempo": 107.997,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.719
+    },
+    {
+      "track_id": "0X2tXCkLUBUjkFrP9RfOpG",
+      "track_name": "Bulletproof - House Mix",
+      "track_artist": "Levyticus",
+      "tempo": 128.008,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.97
+    },
+    {
+      "track_id": "2y6B3sGYAiHzZYqs1AmQ1e",
+      "track_name": "Breathless",
+      "track_artist": "Dave Knud",
+      "tempo": 123.987,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.715
+    },
+    {
+      "track_id": "4d02u5rTUFCOdrbhIyxkcz",
+      "track_name": "I Like It - Original Mix",
+      "track_artist": "Fin & Stanley",
+      "tempo": 127.007,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.826
+    },
+    {
+      "track_id": "3sMvUBpqvGUsVbaTdPnR8b",
+      "track_name": "Hallucination",
+      "track_artist": "Vidojean X Oliver Loenn",
+      "tempo": 122.992,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.917
+    },
+    {
+      "track_id": "5izvA4JF3EStlWOPwljKHT",
+      "track_name": "Moyocoyotzin",
+      "track_artist": "GIGEE",
+      "tempo": 125.003,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.765
+    },
+    {
+      "track_id": "0H0fVT71MjSGlJB0jeL9l7",
+      "track_name": "The Walker",
+      "track_artist": "Roberto Capuano",
+      "tempo": 127.008,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.593
+    }
+  ]
+}

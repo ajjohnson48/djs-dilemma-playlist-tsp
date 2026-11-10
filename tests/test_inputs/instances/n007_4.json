@@ -1,0 +1,83 @@
+{
+  "name": "n007_4",
+  "set": "main",
+  "n": 7,
+  "seed": 24000074,
+  "playlist_id": "37DFLy7lqF3qiR99Ss2ZGR",
+  "playlist_name": "Trap 2020 🔥",
+  "playlist_genre": "rap",
+  "playlist_songs": 72,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "2wRkBumdItthjYP9XknImg",
+      "track_name": "Está Rico",
+      "track_artist": "Marc Anthony",
+      "tempo": 130.04,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.74
+    },
+    {
+      "track_id": "1R2mapMAUiYqre6jcFX57g",
+      "track_name": "Desde el Corazón",
+      "track_artist": "Bad Bunny",
+      "tempo": 180.025,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.663
+    },
+    {
+      "track_id": "6NPjHwhEG7eQUQBoPFBrnz",
+      "track_name": "Pasado y Presente",
+      "track_artist": "Ozuna",
+      "tempo": 127.988,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.695
+    },
+    {
+      "track_id": "21WvAGxPUNJARcZoSqswd7",
+      "track_name": "Satisfacción",
+      "track_artist": "Nicky Jam",
+      "tempo": 136.048,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.503
+    },
+    {
+      "track_id": "7hynhxDoDpgMIV12JuVtNa",
+      "track_name": "UN PESO",
+      "track_artist": "J Balvin",
+      "tempo": 79.31,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.675
+    },
+    {
+      "track_id": "4bTZeO72FwMa6wKOiqoynL",
+      "track_name": "Otro Trago - Remix",
+      "track_artist": "Sech",
+      "tempo": 175.988,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.79
+    },
+    {
+      "track_id": "6BCEo2rSKFYVubwhXl9KxK",
+      "track_name": "Modo de Avión",
+      "track_artist": "Anuel AA",
+      "tempo": 119.961,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.591
+    }
+  ]
+}

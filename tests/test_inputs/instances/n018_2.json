@@ -1,0 +1,193 @@
+{
+  "name": "n018_2",
+  "set": "main",
+  "n": 18,
+  "seed": 24000182,
+  "playlist_id": "37i9dQZF1DWXrVH01e3PIE",
+  "playlist_name": "Trapperz Argentina",
+  "playlist_genre": "rap",
+  "playlist_songs": 49,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6cmHSmje6WbmoOA05vqAY8",
+      "track_name": "Tamo Loco",
+      "track_artist": "Ysy A",
+      "tempo": 126.354,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.762
+    },
+    {
+      "track_id": "17XGbXoJok4ePlRZM5wWOm",
+      "track_name": "Jimmy Fallon",
+      "track_artist": "Lucho SSJ",
+      "tempo": 101.035,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.86
+    },
+    {
+      "track_id": "2p1AlnJxp15v7ohNuLwjbl",
+      "track_name": "Hijo De La Noche",
+      "track_artist": "Duki",
+      "tempo": 129.973,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.82
+    },
+    {
+      "track_id": "6OWwrGLVeyTgVqJK5j0rT9",
+      "track_name": "Te Traje Flores",
+      "track_artist": "Duki",
+      "tempo": 100.03,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.79
+    },
+    {
+      "track_id": "1JY48zKQs16W0necdEl0M8",
+      "track_name": "Dillom: Bzrp Music Sessions, Vol. 9",
+      "track_artist": "Bizarrap",
+      "tempo": 99.853,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.546
+    },
+    {
+      "track_id": "02fPJUlHDeH46EB1dHrgmZ",
+      "track_name": "Crema",
+      "track_artist": "Owin",
+      "tempo": 135.95,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.86
+    },
+    {
+      "track_id": "2Z4VK9otSeq3MxWcEgptUa",
+      "track_name": "Si Te Sentis Sola",
+      "track_artist": "Duki",
+      "tempo": 140.05,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.657
+    },
+    {
+      "track_id": "2fY4RMsZUohBLEIH308TDT",
+      "track_name": "Traje unos tangos",
+      "track_artist": "Ysy A",
+      "tempo": 130.013,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.723
+    },
+    {
+      "track_id": "66HnjBqHKWinYBFkOBJkTs",
+      "track_name": "$$$ - Remix",
+      "track_artist": "Saramalacara",
+      "tempo": 139.969,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.518
+    },
+    {
+      "track_id": "4PNKgqXRmLMPC14Xc0RxME",
+      "track_name": "Mi Chain de Roque",
+      "track_artist": "Duki",
+      "tempo": 129.989,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.656
+    },
+    {
+      "track_id": "5QfIdFbxudo54CxtXD0taZ",
+      "track_name": "Ponte Pa' Mi (feat. Eladio Carrion)",
+      "track_artist": "Neo Pistea",
+      "tempo": 140.018,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.567
+    },
+    {
+      "track_id": "5DQGkXXLiOhf5cKqIyWh5L",
+      "track_name": "Rockstar",
+      "track_artist": "Duki",
+      "tempo": 123.991,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.855
+    },
+    {
+      "track_id": "7HLHYxRkEAWr90BGYxk15F",
+      "track_name": "Quavo #Mododiablo",
+      "track_artist": "Duki",
+      "tempo": 140.036,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.765
+    },
+    {
+      "track_id": "6S3yaMAF7jB4GfjXdYLsD0",
+      "track_name": "She Don't Give a Fo",
+      "track_artist": "Duki",
+      "tempo": 119.938,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.556
+    },
+    {
+      "track_id": "4hiPAavWW94X0KkBBgjuZa",
+      "track_name": "Recién Me Desperte",
+      "track_artist": "Lucho SSJ",
+      "tempo": 92.04,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.398
+    },
+    {
+      "track_id": "6Sf5gfWy6LzGR9H78Gu4Ss",
+      "track_name": "Cómo Dímelo",
+      "track_artist": "Nicki Nicole",
+      "tempo": 138.055,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.563
+    },
+    {
+      "track_id": "29Nzo1DUgMGtxU6op3ZI9n",
+      "track_name": "Tussi",
+      "track_artist": "Marcianos Crew",
+      "tempo": 137.064,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.426
+    },
+    {
+      "track_id": "7IzzrvxEKHgdxn3DIAlrfe",
+      "track_name": "Nivel",
+      "track_artist": "Lucho SSJ",
+      "tempo": 150.078,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.564
+    }
+  ]
+}

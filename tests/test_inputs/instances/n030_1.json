@@ -1,0 +1,313 @@
+{
+  "name": "n030_1",
+  "set": "main",
+  "n": 30,
+  "seed": 24000301,
+  "playlist_id": "6vbHQdtfmexb0ptmBSpemm",
+  "playlist_name": "PAROOKAVILLE - Big Room",
+  "playlist_genre": "edm",
+  "playlist_songs": 49,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "00vtorKibdqs6d1yZ9jR4Z",
+      "track_name": "Came to Play - Original Version",
+      "track_artist": "Colin Cooper",
+      "tempo": 103.67,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.74
+    },
+    {
+      "track_id": "3tGXyqBOXkjyo3Khr5oX6d",
+      "track_name": "Omega (feat. Ibranovski)",
+      "track_artist": "Tchami",
+      "tempo": 124.996,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.681
+    },
+    {
+      "track_id": "4aXj0jtBCoVgzK0llKsgqy",
+      "track_name": "Dancing in the Rain",
+      "track_artist": "Da Hool",
+      "tempo": 125.831,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.917
+    },
+    {
+      "track_id": "01hobHgoxkvyVPr2oNPORv",
+      "track_name": "Ain't Nobody Else",
+      "track_artist": "Holl & Rush",
+      "tempo": 126.025,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.861
+    },
+    {
+      "track_id": "7MwoGAOLI3MnEC7mGFOYcW",
+      "track_name": "Say Something - RetroVision Remix",
+      "track_artist": "Lucas & Steve",
+      "tempo": 125.988,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.756
+    },
+    {
+      "track_id": "2fOE8Eesjf5Ld1LznCwv6S",
+      "track_name": "Enlighten Me",
+      "track_artist": "DubVision",
+      "tempo": 126.0,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.805
+    },
+    {
+      "track_id": "6awLXIvXP7QzU4iTmhIQMD",
+      "track_name": "Relieve",
+      "track_artist": "Blinders",
+      "tempo": 128.088,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.956
+    },
+    {
+      "track_id": "3T1DGtJP0kEshTKUkUt3V0",
+      "track_name": "Rush",
+      "track_artist": "BROHUG",
+      "tempo": 124.962,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.915
+    },
+    {
+      "track_id": "1pJ41kt60x9ddrOJJ7X450",
+      "track_name": "Fix Me - Official Parookaville 2016 Anthem / Radio Edit",
+      "track_artist": "twoloud",
+      "tempo": 126.071,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.676
+    },
+    {
+      "track_id": "3timLnS1O72NzeRj22KrFd",
+      "track_name": "Don't Give Up On Me - Club Mix",
+      "track_artist": "Armin van Buuren",
+      "tempo": 128.015,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.849
+    },
+    {
+      "track_id": "1GPRHgVXzRfzoc44HEZZQI",
+      "track_name": "Feel Good (feat. Daya) - Brooks Remix",
+      "track_artist": "Gryffin",
+      "tempo": 127.856,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.926
+    },
+    {
+      "track_id": "5bcHlqZXPLNZu62cMbaCnU",
+      "track_name": "Flip The Beat",
+      "track_artist": "Bassjackers",
+      "tempo": 127.943,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.902
+    },
+    {
+      "track_id": "2Edz4vZJqYFlHVm5hgX68N",
+      "track_name": "Bad Boy Flow",
+      "track_artist": "twoloud",
+      "tempo": 126.225,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.81
+    },
+    {
+      "track_id": "6P3QCCBOx9mMGCKr2RAZgc",
+      "track_name": "24/7ers",
+      "track_artist": "Colin Cooper",
+      "tempo": 127.811,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.613
+    },
+    {
+      "track_id": "1w1s6WpKGg4wyLRvyipczX",
+      "track_name": "Gucci Fendi Prada",
+      "track_artist": "Merk & Kremont",
+      "tempo": 124.936,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.762
+    },
+    {
+      "track_id": "18KjYhghq6K3ZmfcewWDp6",
+      "track_name": "Mistaken (feat. Alex Aris)",
+      "track_artist": "Martin Garrix",
+      "tempo": 128.034,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.694
+    },
+    {
+      "track_id": "1UTXQrmAL4oladIwc1PWSh",
+      "track_name": "Metaphor",
+      "track_artist": "Alok",
+      "tempo": 138.03,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.951
+    },
+    {
+      "track_id": "5v98VA4TXznJNrw0XRphIb",
+      "track_name": "I'm Not Alone - 2019 Edit",
+      "track_artist": "Calvin Harris",
+      "tempo": 127.994,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.982
+    },
+    {
+      "track_id": "1rpwvGaKBRjbHna3HKWGPv",
+      "track_name": "Exhale",
+      "track_artist": "Jay Hardway",
+      "tempo": 128.042,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.74
+    },
+    {
+      "track_id": "1dcaJ3vOelzh4xYAWiEFbQ",
+      "track_name": "Jackpot",
+      "track_artist": "Chico Rose",
+      "tempo": 128.036,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.959
+    },
+    {
+      "track_id": "46A3OWCRJbZJkRtRRjH60k",
+      "track_name": "TURN OFF THE LIGHTS",
+      "track_artist": "Dog Blood",
+      "tempo": 128.033,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.994
+    },
+    {
+      "track_id": "5ZjrQ1fDtFYE9ptSgMgF5d",
+      "track_name": "Rave Child",
+      "track_artist": "Mike Cervello",
+      "tempo": 130.009,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.923
+    },
+    {
+      "track_id": "3PDWPFwYvEGlgcAgDP1ZCs",
+      "track_name": "BARRACA",
+      "track_artist": "Garmiani",
+      "tempo": 127.922,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.979
+    },
+    {
+      "track_id": "2ZQoWJMqk09UpAQt2Z712U",
+      "track_name": "Cake",
+      "track_artist": "Salvatore Ganacci",
+      "tempo": 145.096,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.916
+    },
+    {
+      "track_id": "3MckdkpumOZiX2efM3B266",
+      "track_name": "EDM O' CLOCK",
+      "track_artist": "TV Noise",
+      "tempo": 126.042,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.895
+    },
+    {
+      "track_id": "3l3VfjJSzLBFdnN6lljP0R",
+      "track_name": "Backfire",
+      "track_artist": "Julian Jordan",
+      "tempo": 126.058,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.79
+    },
+    {
+      "track_id": "41RSRxdVqnSWlL9Glx95fG",
+      "track_name": "Candy On The Dancefloor",
+      "track_artist": "Tujamo",
+      "tempo": 126.027,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.814
+    },
+    {
+      "track_id": "17dzcc3DPZOoW4mtq1r1Dr",
+      "track_name": "Blackbird",
+      "track_artist": "Jonas Aden",
+      "tempo": 125.943,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.798
+    },
+    {
+      "track_id": "12avIub7BD2xuMOhyvIr08",
+      "track_name": "Ratata",
+      "track_artist": "TV Noise",
+      "tempo": 127.978,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.74
+    },
+    {
+      "track_id": "4Lmr9a3iJZcFpTDQxIORWw",
+      "track_name": "Redeem",
+      "track_artist": "Curbi",
+      "tempo": 128.017,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.965
+    }
+  ]
+}

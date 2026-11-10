@@ -1,0 +1,813 @@
+{
+  "name": "n080_4",
+  "set": "main",
+  "n": 80,
+  "seed": 24000804,
+  "playlist_id": "3nTS97zUqxJBQeiXNRs963",
+  "playlist_name": "Southern Soul BBQ Mix",
+  "playlist_genre": "rap",
+  "playlist_songs": 99,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6oEAnFhmoFH9TWWjX1QLBO",
+      "track_name": "Party Like Back in the Day",
+      "track_artist": "T.K. Soul",
+      "tempo": 115.992,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.467
+    },
+    {
+      "track_id": "1uB7lRALzVhz4uxaPo0IOe",
+      "track_name": "Hell at the house",
+      "track_artist": "Omar Cunningham",
+      "tempo": 80.008,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.616
+    },
+    {
+      "track_id": "5ib3EGG06XUnUf7hzDnheL",
+      "track_name": "Got My Whiskey",
+      "track_artist": "Mel Waiters",
+      "tempo": 99.84,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.794
+    },
+    {
+      "track_id": "7ukl9x1A5He253WcoNUQI9",
+      "track_name": "They Call Me Pokey (Remix) [feat. Tucka & Tyree Neal]",
+      "track_artist": "Pokey",
+      "tempo": 84.015,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.536
+    },
+    {
+      "track_id": "18UDolpvPEqVzIE69xobUQ",
+      "track_name": "Cornbread & Greens (feat. Big Pokey)",
+      "track_artist": "Cupid",
+      "tempo": 203.648,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.688
+    },
+    {
+      "track_id": "7DpuczUR3nNFkMfMyRqoNx",
+      "track_name": "Fire",
+      "track_artist": "Lebrado",
+      "tempo": 105.985,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.516
+    },
+    {
+      "track_id": "1130yH9cDY39Onu6HDYFYP",
+      "track_name": "Slow Rock",
+      "track_artist": "Tucka",
+      "tempo": 97.005,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.74
+    },
+    {
+      "track_id": "1Vf0BkOzwIWS6Vkfn7giL5",
+      "track_name": "I'm Trapped, Pt. 1",
+      "track_artist": "Carl Sims",
+      "tempo": 163.926,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.473
+    },
+    {
+      "track_id": "3aPBluMU8cLdEfa7lhyvjm",
+      "track_name": "Swing Out Song",
+      "track_artist": "Mel Waiters",
+      "tempo": 206.051,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.851
+    },
+    {
+      "track_id": "5EJZKffdlqfITcIce4oTM1",
+      "track_name": "Somebody Is Gonna Lose A Good Woman",
+      "track_artist": "Jeff Floyd",
+      "tempo": 149.948,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.425
+    },
+    {
+      "track_id": "3X3P8wgRL2wsLoPtVFO41d",
+      "track_name": "Let's Straighten It Out",
+      "track_artist": "Latimore",
+      "tempo": 79.715,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.45
+    },
+    {
+      "track_id": "5LLk7WNnQSH0hz1anI3avh",
+      "track_name": "I'm Mr. Jody",
+      "track_artist": "Marvin Sease",
+      "tempo": 119.217,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.707
+    },
+    {
+      "track_id": "0RuHgMDV6xyyqa2G8m9bXz",
+      "track_name": "Don't Make Me Beg",
+      "track_artist": "Tucka",
+      "tempo": 100.979,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.69
+    },
+    {
+      "track_id": "5lG0xtobUSiOT2mfJHqtxv",
+      "track_name": "Hole In the Wall",
+      "track_artist": "Mel Waiters",
+      "tempo": 108.019,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.909
+    },
+    {
+      "track_id": "4WE4eBwnlMvt9LvylnfcSu",
+      "track_name": "The Beauty Shop",
+      "track_artist": "Omar Cunningham",
+      "tempo": 155.091,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.494
+    },
+    {
+      "track_id": "3FsqYqnmp3nfLl9vEx3ZRn",
+      "track_name": "It Aint Cheating Til You Get Caught",
+      "track_artist": "T.K. Soul",
+      "tempo": 170.125,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.441
+    },
+    {
+      "track_id": "687BYiiLqFXMwQdLrOxq9r",
+      "track_name": "Book of Love",
+      "track_artist": "Tucka: King Of Swing",
+      "tempo": 101.984,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.562
+    },
+    {
+      "track_id": "5V3kFgyxiKcOjLS79RtjdV",
+      "track_name": "Smaller the Club",
+      "track_artist": "A Nite Out",
+      "tempo": 100.004,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.76
+    },
+    {
+      "track_id": "3GO8K60dkaWLWMloGtvHTg",
+      "track_name": "Older Woman (feat. Dellanor & Akilah)",
+      "track_artist": "Pokey",
+      "tempo": 78.55,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.463
+    },
+    {
+      "track_id": "3LbtSM3RFD0mLCoQlO43Xy",
+      "track_name": "I'm Missin' You Babe",
+      "track_artist": "Lebrado",
+      "tempo": 97.998,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.592
+    },
+    {
+      "track_id": "3eA3GaCrWwdz6x4QHI9Kj1",
+      "track_name": "Impala",
+      "track_artist": "LaMorris Williams",
+      "tempo": 134.047,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.603
+    },
+    {
+      "track_id": "1gRSO11Oebsr4SIYFu842l",
+      "track_name": "Mr Sexy Man",
+      "track_artist": "Nellie Tiger Travis",
+      "tempo": 111.589,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.796
+    },
+    {
+      "track_id": "2a4vn9kHPnBUBGWPnhHRav",
+      "track_name": "They Call Me Pokey",
+      "track_artist": "Pokey",
+      "tempo": 82.696,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.534
+    },
+    {
+      "track_id": "7tor1N7ix61iCkeR5Ebeqq",
+      "track_name": "Stand up in It",
+      "track_artist": "Theodis Ealey",
+      "tempo": 112.998,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.555
+    },
+    {
+      "track_id": "4vrOAcjaNkGkV2ZswUZHC1",
+      "track_name": "Woman To Woman",
+      "track_artist": "Shirley Brown",
+      "tempo": 124.918,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.309
+    },
+    {
+      "track_id": "2RxyL8IRtmXWTUwAUnLhXm",
+      "track_name": "Family Reunion Song (feat. Shirley Murdock)",
+      "track_artist": "Bigg Robb",
+      "tempo": 96.995,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.573
+    },
+    {
+      "track_id": "5Cz3z2cS7vOafvQHgxbOjn",
+      "track_name": "Before I Let Go - Edit/Remastered",
+      "track_artist": "Maze",
+      "tempo": 103.028,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.57
+    },
+    {
+      "track_id": "3290YP5edpGBoLgoZIGB73",
+      "track_name": "I Got This Record",
+      "track_artist": "Jwonn",
+      "tempo": 77.989,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.559
+    },
+    {
+      "track_id": "5Ofrnv2h5jrKQuc0WDAY5H",
+      "track_name": "Cheating In The Next Room",
+      "track_artist": "Z.Z. Hill",
+      "tempo": 82.115,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.347
+    },
+    {
+      "track_id": "4wvKPOCiOlZh6xwwympC8c",
+      "track_name": "Members Only",
+      "track_artist": "Bobby \"Blue\" Bland",
+      "tempo": 136.565,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.479
+    },
+    {
+      "track_id": "1bxqWrJMi1qn5JvMjNtPpn",
+      "track_name": "Sweet Shop",
+      "track_artist": "Tucka: King Of Swing",
+      "tempo": 105.992,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.56
+    },
+    {
+      "track_id": "3yrSvpt2l1xhsV9Em88Pul",
+      "track_name": "Brown Eyed Girl",
+      "track_artist": "Van Morrison",
+      "tempo": 150.572,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.583
+    },
+    {
+      "track_id": "5Qld1ZZVE1UaweNLvAVTYp",
+      "track_name": "Chick On the Side Remix",
+      "track_artist": "The Louisiana Blues Brothas",
+      "tempo": 80.027,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.533
+    },
+    {
+      "track_id": "5ze2tIC1kKvaFFf0nP9iNR",
+      "track_name": "No Pain, (No Gain)",
+      "track_artist": "Betty Wright",
+      "tempo": 145.968,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.448
+    },
+    {
+      "track_id": "7coyz3MhQbSL7tZyWFD5DL",
+      "track_name": "Just Can't Let Go",
+      "track_artist": "Sir Charles Jones",
+      "tempo": 82.477,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.398
+    },
+    {
+      "track_id": "0TgsWy0Fh6sL90mcG06pVg",
+      "track_name": "My Sidepiece (feat. Pokey & Major Clark Jr.)",
+      "track_artist": "The Louisiana Blues Brothas",
+      "tempo": 96.017,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.733
+    },
+    {
+      "track_id": "0NVTpy5COXhzMqgp1Z6P1i",
+      "track_name": "Soul Heaven",
+      "track_artist": "Johnnie Taylor",
+      "tempo": 171.451,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.52
+    },
+    {
+      "track_id": "49ACHKQUiyzYAXtEfdEXoJ",
+      "track_name": "Candy Land",
+      "track_artist": "Tucka",
+      "tempo": 110.979,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.663
+    },
+    {
+      "track_id": "2xF7M285cPAZyBYRWSZYDd",
+      "track_name": "The Repair Man",
+      "track_artist": "Tucka",
+      "tempo": 96.006,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.39
+    },
+    {
+      "track_id": "4u6JFQa45iIYPy5l8DK2xc",
+      "track_name": "Lock My Door",
+      "track_artist": "Jeff Floyd",
+      "tempo": 97.036,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.819
+    },
+    {
+      "track_id": "2Y8i6ntDzXIhCO4UJPl5Qv",
+      "track_name": "Superstition - Single Version",
+      "track_artist": "Stevie Wonder",
+      "tempo": 100.392,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.628
+    },
+    {
+      "track_id": "0CvGHSIGYW9hqC3Vihv0ts",
+      "track_name": "Candy Land Remix",
+      "track_artist": "Tucka",
+      "tempo": 110.975,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.666
+    },
+    {
+      "track_id": "4ZKLmo5TSZebyenBpln7l8",
+      "track_name": "Lacee's Groove",
+      "track_artist": "Lacee",
+      "tempo": 103.011,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.64
+    },
+    {
+      "track_id": "3lhAN67vp4RLgJbUUctHHO",
+      "track_name": "Party Like We Use to Do",
+      "track_artist": "Willie Clayton",
+      "tempo": 200.301,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.754
+    },
+    {
+      "track_id": "7yqzwyCbAsGYNdVWQTLZoL",
+      "track_name": "Got No Curfew",
+      "track_artist": "Mel Waiters",
+      "tempo": 99.012,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.895
+    },
+    {
+      "track_id": "07Tx168RSsUS1HqkDIOZbH",
+      "track_name": "Cupid Shuffle",
+      "track_artist": "Cupid",
+      "tempo": 71.774,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.582
+    },
+    {
+      "track_id": "3HDtzEjGD78tNyD1XSk1oQ",
+      "track_name": "Chech to Check",
+      "track_artist": "Omar Cunningham",
+      "tempo": 93.998,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.691
+    },
+    {
+      "track_id": "7IBhpjoLxBO2oiNjny9ie4",
+      "track_name": "Try Me",
+      "track_artist": "T.K. Soul",
+      "tempo": 83.975,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.607
+    },
+    {
+      "track_id": "3w1T8UpNXxpiJAmx1D8rdN",
+      "track_name": "Taxi",
+      "track_artist": "J. Blackfoot",
+      "tempo": 67.713,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.468
+    },
+    {
+      "track_id": "5ahbge6cAozopYL2EeJg82",
+      "track_name": "Everything's Out In the Open",
+      "track_artist": "Johnnie Taylor",
+      "tempo": 75.795,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.361
+    },
+    {
+      "track_id": "5omSKZvHQUH8WRUTOTC1cU",
+      "track_name": "Is There Anybody Lonely",
+      "track_artist": "Sir Charles Jones",
+      "tempo": 110.105,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.44
+    },
+    {
+      "track_id": "4OqlMMluU6knK0AcWNla8i",
+      "track_name": "For Better or Worse",
+      "track_artist": "Sir Charles Jones",
+      "tempo": 116.009,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.493
+    },
+    {
+      "track_id": "1JP9UmexB1NZeISCpuMASi",
+      "track_name": "Sending You A Kiss",
+      "track_artist": "Johnnie Taylor",
+      "tempo": 138.491,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.815
+    },
+    {
+      "track_id": "2CfQgPGkG6F92SJNk3DtdU",
+      "track_name": "Scat Cat, Here Kitty, Kitty",
+      "track_artist": "Billy Soul Bonds",
+      "tempo": 135.983,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.548
+    },
+    {
+      "track_id": "4agux2ri6ezt9QwwEToj9I",
+      "track_name": "If I Back It Up",
+      "track_artist": "Nellie Tiger Travis",
+      "tempo": 203.364,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.459
+    },
+    {
+      "track_id": "6jC4P4UddgJKz4MOdpYlOo",
+      "track_name": "After The Pain",
+      "track_artist": "Betty Wright",
+      "tempo": 171.288,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.478
+    },
+    {
+      "track_id": "4VtURpoyUD9vzc0yG9tztF",
+      "track_name": "Work It Out",
+      "track_artist": "Tucka",
+      "tempo": 107.011,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.73
+    },
+    {
+      "track_id": "1y58wFuYYnVsCnY8DsOELY",
+      "track_name": "Last Two Dollars",
+      "track_artist": "Johnnie Taylor",
+      "tempo": 83.111,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.587
+    },
+    {
+      "track_id": "6O0OCTxHffoXmJSnhrRSmD",
+      "track_name": "Good Loving Will Make You Cry (Remastered)",
+      "track_artist": "Carl Marshall",
+      "tempo": 80.515,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.71
+    },
+    {
+      "track_id": "3C4dZMhXntU41kgTVls7vS",
+      "track_name": "Cheating and Lying",
+      "track_artist": "T.K. Soul",
+      "tempo": 93.383,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.541
+    },
+    {
+      "track_id": "7h2TrjQI1z3sI7ZzQTf1eO",
+      "track_name": "If You Dont Want Me",
+      "track_artist": "T.K. Soul",
+      "tempo": 157.439,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.526
+    },
+    {
+      "track_id": "5mZ3SenUADr24QRqwA0Bt2",
+      "track_name": "From the Back",
+      "track_artist": "LJ Echols",
+      "tempo": 111.008,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.803
+    },
+    {
+      "track_id": "7r3Hwig1mvtlVq0ZbJ09Wb",
+      "track_name": "Slip Away",
+      "track_artist": "Clarence Carter",
+      "tempo": 113.491,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.433
+    },
+    {
+      "track_id": "2dYV8IuEYrz9DALtl3To8E",
+      "track_name": "Slow Roll It",
+      "track_artist": "The Love Doctor",
+      "tempo": 78.979,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.417
+    },
+    {
+      "track_id": "5zLvo9lek82KN9QKRpJojD",
+      "track_name": "Friday",
+      "track_artist": "Sir Charles Jones",
+      "tempo": 91.998,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.414
+    },
+    {
+      "track_id": "0pvA063uNyGQFp7DNtmk0P",
+      "track_name": "Sweet Soul Music",
+      "track_artist": "Arthur Conley",
+      "tempo": 80.201,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.659
+    },
+    {
+      "track_id": "5o61LLrnFaGbcEbecemBIo",
+      "track_name": "Why Me?",
+      "track_artist": "Reggie P",
+      "tempo": 113.036,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.665
+    },
+    {
+      "track_id": "57XsqI2gTdJ3T5W3c9sWD8",
+      "track_name": "Down in da Club",
+      "track_artist": "Jackie Neal",
+      "tempo": 102.933,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.532
+    },
+    {
+      "track_id": "0k7kfdefyPCDVHtHzgaq6t",
+      "track_name": "I Found Love (On A Lonely Highway)",
+      "track_artist": "Jeff Floyd",
+      "tempo": 102.088,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.688
+    },
+    {
+      "track_id": "5ol5vmBHvjrdEXfky3gsQk",
+      "track_name": "I Believe In You (You Believe In Me)",
+      "track_artist": "Johnnie Taylor",
+      "tempo": 96.449,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.453
+    },
+    {
+      "track_id": "22bnRpREhpBzy62K4QvdLX",
+      "track_name": "Still My Love",
+      "track_artist": "Wilson Meadows",
+      "tempo": 100.241,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.401
+    },
+    {
+      "track_id": "27KUSXaBq6gpAGq2edLemr",
+      "track_name": "Touch Your Spot",
+      "track_artist": "Tucka",
+      "tempo": 105.997,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.67
+    },
+    {
+      "track_id": "0yEYKmKPG8ktvYJ753J3jg",
+      "track_name": "I'm Looking for a Lady",
+      "track_artist": "T.K. Soul",
+      "tempo": 142.969,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.616
+    },
+    {
+      "track_id": "5HPnbJnVMocil76YSKmrkA",
+      "track_name": "Teddy Bear",
+      "track_artist": "Keith Frank",
+      "tempo": 107.94,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.455
+    },
+    {
+      "track_id": "2hhnxjKsonevteyEb4qJVc",
+      "track_name": "Man Enough",
+      "track_artist": "Karen Wolfe",
+      "tempo": 99.861,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.476
+    },
+    {
+      "track_id": "110pEfj2ij3wmN7Cs9RG7D",
+      "track_name": "Drinking Again",
+      "track_artist": "Avail Hollywood",
+      "tempo": 104.963,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.555
+    },
+    {
+      "track_id": "0dVQeXMrjnNUqQOTQscgKe",
+      "track_name": "Bill",
+      "track_artist": "Peggy Scott-Adams",
+      "tempo": 165.055,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.435
+    },
+    {
+      "track_id": "2cvfU0e5s4fLlSjiCuQwFv",
+      "track_name": "Just One Lifetime",
+      "track_artist": "J. Blackfoot",
+      "tempo": 82.21,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.473
+    },
+    {
+      "track_id": "3iqd7tTlACorSbFFwAGc7Q",
+      "track_name": "My Sidepiece Reply",
+      "track_artist": "Various Artists",
+      "tempo": 95.984,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.67
+    },
+    {
+      "track_id": "5YoKhHQoQS6Nwn7rKc0qii",
+      "track_name": "Tonight Is the Night (Pts. 1&2)",
+      "track_artist": "Betty Wright",
+      "tempo": 101.591,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.768
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "name": "n016_4",
+  "set": "main",
+  "n": 16,
+  "seed": 24000164,
+  "playlist_id": "3krpccUV68nBGAQbvHEZDC",
+  "playlist_name": "Swingbeat (old skool), New Jack Swing, R&B, Hip Hop, Urban",
+  "playlist_genre": "r&b",
+  "playlist_songs": 66,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6SqTyTqxNHJDWO5aFMjWV1",
+      "track_name": "How Deep Is Your Love - Single Version",
+      "track_artist": "Dru Hill",
+      "tempo": 93.766,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.629
+    },
+    {
+      "track_id": "0lUapdlNXIpIziheXthrTa",
+      "track_name": "Humpin' Around - Video Edit",
+      "track_artist": "Bobby Brown",
+      "tempo": 110.24,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.89
+    },
+    {
+      "track_id": "5iJUGd5boRXsCmW00B3Mtq",
+      "track_name": "No Scrubs",
+      "track_artist": "TLC",
+      "tempo": 92.903,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.624
+    },
+    {
+      "track_id": "51c5Ej5UvkekPbgrC2kZJr",
+      "track_name": "Mr. Loverman (feat. Chevelle Franklin) - Radio Mix",
+      "track_artist": "Shabba Ranks",
+      "tempo": 172.635,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.716
+    },
+    {
+      "track_id": "4EmdSvY5pvzu9COEtPOiR0",
+      "track_name": "Why You Get Funky On Me - From \"House Party\" Soundtrack",
+      "track_artist": "Today",
+      "tempo": 109.952,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.62
+    },
+    {
+      "track_id": "0HjiQYZdHqrKyfeQL3JYw3",
+      "track_name": "Rub You The Right Way",
+      "track_artist": "Johnny Gill",
+      "tempo": 111.584,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.97
+    },
+    {
+      "track_id": "3G6hxSp260RzGw4sOiDOQ3",
+      "track_name": "Case Of The Ex (Whatcha Gonna Do)",
+      "track_artist": "Mýa",
+      "tempo": 98.0,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.686
+    },
+    {
+      "track_id": "6dp3XPQJuC7qP7TaEFVgL5",
+      "track_name": "Try Again",
+      "track_artist": "Aaliyah",
+      "tempo": 93.02,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.622
+    },
+    {
+      "track_id": "3PPWLupdDmyZnTu0eRd90P",
+      "track_name": "Take Me There - Remix",
+      "track_artist": "Blackstreet",
+      "tempo": 96.489,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.714
+    },
+    {
+      "track_id": "7x7kYJwduClF3I0ozJpNsZ",
+      "track_name": "Loungin (Who Do Ya Luv) - Remix",
+      "track_artist": "LL Cool J",
+      "tempo": 99.932,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.584
+    },
+    {
+      "track_id": "1YC6QGUV2IppNyNJHjr29n",
+      "track_name": "Papa Was A Rolling Stone",
+      "track_artist": "Was (Not Was)",
+      "tempo": 115.214,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.79
+    },
+    {
+      "track_id": "0EwaWLbMW0Tq84YVFNxNsd",
+      "track_name": "Freek'n You",
+      "track_artist": "Jodeci",
+      "tempo": 134.175,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.52
+    },
+    {
+      "track_id": "07e2UjDMuFZyOiu8Xo3CwX",
+      "track_name": "Got To Get It",
+      "track_artist": "Sisqo",
+      "tempo": 101.886,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.782
+    },
+    {
+      "track_id": "1iIsl8Z9WG4V5DarICRCja",
+      "track_name": "Same Ol' G",
+      "track_artist": "Ginuwine",
+      "tempo": 81.822,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.338
+    },
+    {
+      "track_id": "60e1nB8fP9h4Yw44sIfeQx",
+      "track_name": "Thong Song",
+      "track_artist": "Sisqo",
+      "tempo": 121.549,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.888
+    },
+    {
+      "track_id": "5HQwoi47vjLNqaOc329VNM",
+      "track_name": "I Wanna Be Down (feat. Queen Latifah, Yoyo & McLyte) - Remix",
+      "track_artist": "Brandy",
+      "tempo": 86.01,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.433
+    }
+  ]
+}

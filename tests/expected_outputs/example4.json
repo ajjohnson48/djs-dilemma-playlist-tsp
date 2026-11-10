@@ -1,0 +1,37 @@
+{
+  "instance": "tests/test_inputs/example4.json",
+  "source": "Proposal, Section 1 'Small example'; exact values computed by hand from the CSV rows",
+  "labels": ["A", "B", "C", "D"],
+  "songs": [
+    "Caribbean Rave - Instrumental Mix — W&W (127.99 BPM, 9A, energy 0.95)",
+    "Tremor - Sensation 2014 Anthem — Dimitri Vegas & Like Mike (127.992 BPM, 11A, energy 0.939)",
+    "Spack Jarrow - Original Mix — W&W (191.903 BPM, 9B, energy 0.975)",
+    "Louder - Radio Edit — Dimitri Vegas & Like Mike (128.023 BPM, 3B, energy 0.992)"
+  ],
+  "rounded_cost_matrix": [
+    [0, 6, 41, 36],
+    [6, 0, 53, 25],
+    [41, 53, 0, 70],
+    [36, 25, 70, 0]
+  ],
+  "exact_cost_matrix_4dp": [
+    [0.0, 6.1122, 40.625, 36.1144],
+    [6.1122, 0.0, 52.5667, 24.7189],
+    [40.625, 52.5667, 0.0, 69.5917],
+    [36.1144, 24.7189, 69.5917, 0.0]
+  ],
+  "distinct_orders": 12,
+  "best": {
+    "order": [2, 0, 1, 3],
+    "labels": "C -> A -> B -> D",
+    "rounded_cost": 72,
+    "exact_cost_4dp": 71.4561
+  },
+  "worst": {
+    "order": [0, 3, 2, 1],
+    "labels": "A -> D -> C -> B",
+    "rounded_cost": 159,
+    "exact_cost_4dp": 158.2728
+  },
+  "note": "The proposal's 72 and 159 add the rounded transition costs (41 + 6 + 25, 36 + 70 + 53). The solvers work with the exact matrix, so they report 71.4561 and 158.2728 for the same orders. The order reversed (D -> B -> A -> C) has the same cost and is equally optimal."
+}

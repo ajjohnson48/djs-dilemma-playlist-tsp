@@ -1,0 +1,103 @@
+{
+  "name": "n009_4",
+  "set": "main",
+  "n": 9,
+  "seed": 24000094,
+  "playlist_id": "37i9dQZF1DWWJOmJ7nRx0C",
+  "playlist_name": "Rock Hard",
+  "playlist_genre": "rock",
+  "playlist_songs": 99,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4aeS8uzdE2lHU6sGpwWTjH",
+      "track_name": "Hate Conquers All",
+      "track_artist": "Anti-Flag",
+      "tempo": 123.041,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.945
+    },
+    {
+      "track_id": "3rPlqhhhBvDWO5GwiDljsl",
+      "track_name": "Brother",
+      "track_artist": "Saul",
+      "tempo": 105.005,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.979
+    },
+    {
+      "track_id": "2nrfQsRZEIkUUPGNZQgS3c",
+      "track_name": "Tear It Down",
+      "track_artist": "Mammoth Mammoth",
+      "tempo": 144.596,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.693
+    },
+    {
+      "track_id": "5EKUb1FKsyYVaSXb41YBIj",
+      "track_name": "ONE",
+      "track_artist": "Rev Theory",
+      "tempo": 90.016,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.966
+    },
+    {
+      "track_id": "5YVtM6pBdjRhPCr9iH2tMC",
+      "track_name": "Renegade",
+      "track_artist": "The Anix",
+      "tempo": 152.051,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.82
+    },
+    {
+      "track_id": "3Ksb0Eq6OmtmYuraqpsijU",
+      "track_name": "Yuve Yuve Yu (feat. From Ashes to New)",
+      "track_artist": "The HU",
+      "tempo": 132.009,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.971
+    },
+    {
+      "track_id": "4bPrKGqQKiBmf49XB4F4H5",
+      "track_name": "Let 'em Burn",
+      "track_artist": "Nothing More",
+      "tempo": 94.986,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.966
+    },
+    {
+      "track_id": "0Aergaee1PD3zbWcjxcUJl",
+      "track_name": "Shakin' Off The Rust",
+      "track_artist": "The Blue Stones",
+      "tempo": 110.971,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.8
+    },
+    {
+      "track_id": "2KJwci3DPtYbfg7pxczvWf",
+      "track_name": "You Never Know",
+      "track_artist": "Beartooth",
+      "tempo": 155.033,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.944
+    }
+  ]
+}

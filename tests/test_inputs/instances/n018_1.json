@@ -1,0 +1,193 @@
+{
+  "name": "n018_1",
+  "set": "main",
+  "n": 18,
+  "seed": 24000181,
+  "playlist_id": "37i9dQZF1DWTLxOkM7PwUb",
+  "playlist_name": "Trap Luv",
+  "playlist_genre": "rap",
+  "playlist_songs": 50,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0OCWVpJpynKvCCm5fka033",
+      "track_name": "Sigues Preguntando - Remix",
+      "track_artist": "Alex Rose",
+      "tempo": 90.843,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.493
+    },
+    {
+      "track_id": "4Q41paYcm3GNVETL6w6pPo",
+      "track_name": "Mi Llamada",
+      "track_artist": "Rauw Alejandro",
+      "tempo": 136.951,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.708
+    },
+    {
+      "track_id": "4Wa1K30gzHFlntJ7gijLMB",
+      "track_name": "CHAT",
+      "track_artist": "Young Cister",
+      "tempo": 140.079,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.366
+    },
+    {
+      "track_id": "5hKjEpYrJIJs6uPl7zw6Y6",
+      "track_name": "No Te Hagas",
+      "track_artist": "Jory Boy",
+      "tempo": 131.972,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.69
+    },
+    {
+      "track_id": "49VSioK272TASR4r9vRTuP",
+      "track_name": "Dime Si Te Acuerdas",
+      "track_artist": "Bad Bunny",
+      "tempo": 131.96,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.595
+    },
+    {
+      "track_id": "3CbG6pxtFrh0ZMX0AYOwT2",
+      "track_name": "Slow",
+      "track_artist": "Tobi",
+      "tempo": 114.018,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.527
+    },
+    {
+      "track_id": "59X5b4uyBI594WAs7bGZBm",
+      "track_name": "Klk Cupido",
+      "track_artist": "Mickey Then",
+      "tempo": 124.988,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.561
+    },
+    {
+      "track_id": "3AKwyujeGxTQSZNbx9Ka3c",
+      "track_name": "A fuego - Bizarrap Remix",
+      "track_artist": "DrefQuila",
+      "tempo": 116.008,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.366
+    },
+    {
+      "track_id": "1mf4LgYP4u7AEdEawelr6s",
+      "track_name": "Vuelva a Ver",
+      "track_artist": "Dalex",
+      "tempo": 159.911,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.55
+    },
+    {
+      "track_id": "5olxoiU59KJZTbqyzki5TW",
+      "track_name": "Puedo Ser",
+      "track_artist": "Cazzu",
+      "tempo": 124.975,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.63
+    },
+    {
+      "track_id": "1FzWGnSxl5NxY6rZM8IQRi",
+      "track_name": "Ojala",
+      "track_artist": "Bryant Myers",
+      "tempo": 128.126,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.529
+    },
+    {
+      "track_id": "2xcaABUXHZ5WNc6TtmghbX",
+      "track_name": "Condiciones",
+      "track_artist": "Maikel Delacalle",
+      "tempo": 140.01,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.532
+    },
+    {
+      "track_id": "4qkun7AaUFno3rE8xp0zYi",
+      "track_name": "Pa Mi",
+      "track_artist": "Lyanno",
+      "tempo": 128.021,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.782
+    },
+    {
+      "track_id": "2MpZc61FVbWl3Psnqm7qhV",
+      "track_name": "Te Perdí",
+      "track_artist": "Lautaro Lopez",
+      "tempo": 109.986,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.405
+    },
+    {
+      "track_id": "3ITvHA9zhZZdBJsOsAUegF",
+      "track_name": "Amorfoda",
+      "track_artist": "Bad Bunny",
+      "tempo": 148.005,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.432
+    },
+    {
+      "track_id": "6q8Lb50EtqNeeJXXe8mMAH",
+      "track_name": "Culpables",
+      "track_artist": "KAROL G",
+      "tempo": 130.059,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.801
+    },
+    {
+      "track_id": "205YMaOKeRMN66gQvqw2Cx",
+      "track_name": "Nada más que hablar",
+      "track_artist": "Chita",
+      "tempo": 75.821,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.553
+    },
+    {
+      "track_id": "4t8YQE2FIpTIq9SxeuOuuP",
+      "track_name": "Dime Cuantas Veces",
+      "track_artist": "Micro Tdh",
+      "tempo": 200.007,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.572
+    }
+  ]
+}

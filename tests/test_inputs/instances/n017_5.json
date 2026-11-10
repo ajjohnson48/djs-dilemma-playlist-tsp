@@ -1,0 +1,183 @@
+{
+  "name": "n017_5",
+  "set": "main",
+  "n": 17,
+  "seed": 24000175,
+  "playlist_id": "37i9dQZF1DWZQaaqNMbbXa",
+  "playlist_name": "Dance Pop",
+  "playlist_genre": "pop",
+  "playlist_songs": 97,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5tAa8Uaqr4VvA3693mbIhU",
+      "track_name": "Ruin My Life",
+      "track_artist": "Zara Larsson",
+      "tempo": 124.896,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.699
+    },
+    {
+      "track_id": "3Kuu5vASpXK8oRsxOvau6P",
+      "track_name": "Think About You",
+      "track_artist": "Kygo",
+      "tempo": 123.969,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.596
+    },
+    {
+      "track_id": "1nufXiTCTTAeJfO9hLHvO8",
+      "track_name": "Save Me Tonight",
+      "track_artist": "ARTY",
+      "tempo": 125.85,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.899
+    },
+    {
+      "track_id": "3y3brCCecHC3Db18aIOnny",
+      "track_name": "Carry On (from the Original Motion Picture \"POKÉMON Detective Pikachu\")",
+      "track_artist": "Kygo",
+      "tempo": 121.799,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.705
+    },
+    {
+      "track_id": "7BKLCZ1jbUBVqRi2FVlTVw",
+      "track_name": "Closer (feat. Halsey)",
+      "track_artist": "The Chainsmokers",
+      "tempo": 95.01,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.524
+    },
+    {
+      "track_id": "0lYBSQXN6rCTvUZvg9S0lU",
+      "track_name": "Let Me Love You",
+      "track_artist": "DJ Snake",
+      "tempo": 99.988,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.716
+    },
+    {
+      "track_id": "0gIZLyF3MWQVcspzrLWYod",
+      "track_name": "Simple (STVW Remix)",
+      "track_artist": "FANNYPACK",
+      "tempo": 121.967,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.917
+    },
+    {
+      "track_id": "5l8AUgBTWuOECwVgYtaUyE",
+      "track_name": "Endless Summer",
+      "track_artist": "Cashae",
+      "tempo": 101.091,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.719
+    },
+    {
+      "track_id": "48GmVZwvkoVC5StfMLfNJE",
+      "track_name": "Need U",
+      "track_artist": "DVBBS",
+      "tempo": 114.994,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.705
+    },
+    {
+      "track_id": "5icOoE6VgqFKohjWWNp0Ac",
+      "track_name": "Here With Me",
+      "track_artist": "Marshmello",
+      "tempo": 99.961,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.565
+    },
+    {
+      "track_id": "3zU9rdflI65tK4dkkNSp77",
+      "track_name": "Heroes (we could be)",
+      "track_artist": "Alesso",
+      "tempo": 125.896,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.748
+    },
+    {
+      "track_id": "7FCZhkhzEUVNUAlGauNKIe",
+      "track_name": "Lovers + Strangers",
+      "track_artist": "Starley",
+      "tempo": 110.214,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.69
+    },
+    {
+      "track_id": "5cE201rNvIkryS8N1dJ5nR",
+      "track_name": "Now That I Found You",
+      "track_artist": "Carly Rae Jepsen",
+      "tempo": 124.169,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.737
+    },
+    {
+      "track_id": "7iNIg7XDEaYECfWD5dJ9Va",
+      "track_name": "Friends (with BloodPop®)",
+      "track_artist": "Justin Bieber",
+      "tempo": 104.977,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.733
+    },
+    {
+      "track_id": "5YkmS18BehACOhIIeUqe6l",
+      "track_name": "I Miss Myself (with HRVY)",
+      "track_artist": "NOTD",
+      "tempo": 96.048,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.864
+    },
+    {
+      "track_id": "3D37T7euWvVJ45evRmriIh",
+      "track_name": "Better With You",
+      "track_artist": "3LAU",
+      "tempo": 102.043,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.752
+    },
+    {
+      "track_id": "6RUKPb4LETWmmr3iAEQktW",
+      "track_name": "Something Just Like This",
+      "track_artist": "The Chainsmokers",
+      "tempo": 103.019,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.635
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "n009_1",
+  "set": "main",
+  "n": 9,
+  "seed": 24000091,
+  "playlist_id": "1kEczIkZH8IgaWT2BiApxZ",
+  "playlist_name": "10er Playlist",
+  "playlist_genre": "pop",
+  "playlist_songs": 61,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "70Vdd1gx5tn84jkAU31ASv",
+      "track_name": "Sexy And I Know It",
+      "track_artist": "LMFAO",
+      "tempo": 130.021,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.861
+    },
+    {
+      "track_id": "4aebBr4JAihzJQR0CiIZJv",
+      "track_name": "Hello",
+      "track_artist": "Adele",
+      "tempo": 157.98,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.431
+    },
+    {
+      "track_id": "0Nlvx4FIjNscz5b25ccCuk",
+      "track_name": "Hello",
+      "track_artist": "Martin Solveig",
+      "tempo": 127.978,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.93
+    },
+    {
+      "track_id": "09CtPGIpYB4BrO8qb1RGsF",
+      "track_name": "Sorry",
+      "track_artist": "Justin Bieber",
+      "tempo": 99.945,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.76
+    },
+    {
+      "track_id": "3aYBjxTMvrEOP0A0UXg9ER",
+      "track_name": "Final Masquerade",
+      "track_artist": "Linkin Park",
+      "tempo": 164.032,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.852
+    },
+    {
+      "track_id": "6M6Tk58pQvABy6ru66dY3d",
+      "track_name": "No Money",
+      "track_artist": "Galantis",
+      "tempo": 126.038,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.915
+    },
+    {
+      "track_id": "3FSPaBp49Clqq2p4zc9dbA",
+      "track_name": "Photograph",
+      "track_artist": "Ed Sheeran",
+      "tempo": 107.989,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.379
+    },
+    {
+      "track_id": "2iJuuzV8P9Yz0VSurttIV5",
+      "track_name": "Scream & Shout",
+      "track_artist": "will.i.am",
+      "tempo": 130.033,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.685
+    },
+    {
+      "track_id": "6nmz4imkDcmtwMjocAzFSx",
+      "track_name": "Hotline Bling",
+      "track_artist": "Drake",
+      "tempo": 134.962,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.623
+    }
+  ]
+}

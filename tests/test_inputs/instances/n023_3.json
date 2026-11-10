@@ -1,0 +1,243 @@
+{
+  "name": "n023_3",
+  "set": "main",
+  "n": 23,
+  "seed": 24000233,
+  "playlist_id": "2rg9LCyvaMQvnCE2hVndpR",
+  "playlist_name": "Latin/Hip Hop/Dancehall/Soca",
+  "playlist_genre": "latin",
+  "playlist_songs": 99,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0Rj2yNpEvXOl8yn9UOuIRs",
+      "track_name": "Gyal You A Party Animal - Remix",
+      "track_artist": "Charly Black",
+      "tempo": 101.053,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.894
+    },
+    {
+      "track_id": "5YJ4BVvTFmVCxUyhKejHfR",
+      "track_name": "Pa' Que Retozen",
+      "track_artist": "Tego Calderon",
+      "tempo": 91.995,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.856
+    },
+    {
+      "track_id": "1Tt4sE4pXi57mTD1GCzsqm",
+      "track_name": "Needed Me",
+      "track_artist": "Rihanna",
+      "tempo": 110.898,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.314
+    },
+    {
+      "track_id": "1aJARygfATnC8ByjyJBLjJ",
+      "track_name": "Campaign",
+      "track_artist": "Ty Dolla $ign",
+      "tempo": 153.568,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.712
+    },
+    {
+      "track_id": "1yM7GIEJ2QniupkEHOyp0a",
+      "track_name": "Bailando - English Version",
+      "track_artist": "Enrique Iglesias",
+      "tempo": 90.951,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.844
+    },
+    {
+      "track_id": "0Vh3WTuakZ6SSwmZqyLqGO",
+      "track_name": "Trumpets (feat. Sean Paul)",
+      "track_artist": "Sak Noel",
+      "tempo": 199.767,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.746
+    },
+    {
+      "track_id": "6sfBQReZH9v9tYSs82Xt1O",
+      "track_name": "Guasa, Guasa",
+      "track_artist": "Tego Calderon",
+      "tempo": 96.059,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.898
+    },
+    {
+      "track_id": "0k1hbeZodoEw34FAdbh8xM",
+      "track_name": "Brujeria",
+      "track_artist": "El Gran Combo De Puerto Rico",
+      "tempo": 93.03,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.623
+    },
+    {
+      "track_id": "0A7uLa2SqVK5s5Y2V3kCyW",
+      "track_name": "Good Looking",
+      "track_artist": "Don Omar",
+      "tempo": 93.013,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.88
+    },
+    {
+      "track_id": "21ugcKQyclYBZvzmCXsZ9x",
+      "track_name": "Got 2 Luv U",
+      "track_artist": "Sean Paul",
+      "tempo": 184.032,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.793
+    },
+    {
+      "track_id": "49zD0wr2S3d0lZPib0K4e1",
+      "track_name": "F*ck Up Some Commas",
+      "track_artist": "Future",
+      "tempo": 139.995,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.568
+    },
+    {
+      "track_id": "3Yf8sVkFXThHDtkqtSNbpZ",
+      "track_name": "Kukere",
+      "track_artist": "Iyanya",
+      "tempo": 130.058,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.853
+    },
+    {
+      "track_id": "1qLeX26IEu3kPWxPfyBMGd",
+      "track_name": "RX",
+      "track_artist": "Don Omar",
+      "tempo": 88.241,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.867
+    },
+    {
+      "track_id": "63MgFVcIldlw51imFtcgK1",
+      "track_name": "El Perdón",
+      "track_artist": "Nicky Jam",
+      "tempo": 179.998,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.701
+    },
+    {
+      "track_id": "16Ah4QqH4mgYVXqfC4mdSd",
+      "track_name": "LUV",
+      "track_artist": "Tory Lanez",
+      "tempo": 190.169,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.528
+    },
+    {
+      "track_id": "5icsFs29pVsNjZdv2ckUGP",
+      "track_name": "Virtual Diva",
+      "track_artist": "Don Omar",
+      "tempo": 114.018,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.941
+    },
+    {
+      "track_id": "4s7DK08ZqqU5EnjvQ6Vlle",
+      "track_name": "Hasta Abajo",
+      "track_artist": "Don Omar",
+      "tempo": 179.988,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.919
+    },
+    {
+      "track_id": "501PoxE6Qti2ekECimQeXK",
+      "track_name": "El Taxi",
+      "track_artist": "Pitbull",
+      "tempo": 95.019,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.691
+    },
+    {
+      "track_id": "3hxrdVUhsIlkZhYVhluLVc",
+      "track_name": "Si No Le Contesto - Merengue Version",
+      "track_artist": "Plan B",
+      "tempo": 109.982,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.73
+    },
+    {
+      "track_id": "5knuzwU65gJK7IF5yJsuaW",
+      "track_name": "Rockabye (feat. Sean Paul & Anne-Marie)",
+      "track_artist": "Clean Bandit",
+      "tempo": 101.965,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.763
+    },
+    {
+      "track_id": "2XMTqoHHSH0lvuXrvIEdco",
+      "track_name": "Capsize",
+      "track_artist": "FRENSHIP",
+      "tempo": 92.991,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.708
+    },
+    {
+      "track_id": "7nDIflSHQXzaa8zupxwv3U",
+      "track_name": "Yo No Sé Mañana",
+      "track_artist": "Luis Enrique",
+      "tempo": 95.223,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.827
+    },
+    {
+      "track_id": "56pOVpGoStk1PQpLGIyKmP",
+      "track_name": "Boom (feat. MOTi, Ty Dolla $ign, Wizkid, & Kranium)",
+      "track_artist": "Major Lazer",
+      "tempo": 100.083,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.784
+    }
+  ]
+}

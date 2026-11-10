@@ -1,0 +1,153 @@
+{
+  "name": "n014_1",
+  "set": "main",
+  "n": 14,
+  "seed": 24000141,
+  "playlist_id": "0WicovBbxeB0nvQC6IfuaT",
+  "playlist_name": "1987-1997 OLD SKOOL JAMZ",
+  "playlist_genre": "r&b",
+  "playlist_songs": 41,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4uZvlqXHdzNQ5Jm14cLktQ",
+      "track_name": "Good Times",
+      "track_artist": "CDB",
+      "tempo": 110.143,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.698
+    },
+    {
+      "track_id": "3pV1ySVuEVPqhrQfkZ8jcm",
+      "track_name": "It Never Rains (In Southern California)",
+      "track_artist": "Tony! Toni! Toné!",
+      "tempo": 79.86,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.469
+    },
+    {
+      "track_id": "6MdRQ8tyrkYHvcEPZZrGe9",
+      "track_name": "Sensitivity",
+      "track_artist": "Ralph Tresvant",
+      "tempo": 96.935,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.721
+    },
+    {
+      "track_id": "4WmCoqweV6nXrSogoAo12a",
+      "track_name": "Romantic",
+      "track_artist": "Karyn White",
+      "tempo": 110.389,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.945
+    },
+    {
+      "track_id": "3jDdpx9PMlfMBS5tOBHFm9",
+      "track_name": "Return of the Mack",
+      "track_artist": "Mark Morrison",
+      "tempo": 95.487,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.833
+    },
+    {
+      "track_id": "12co6NHVYEfsx3BgYxEsnV",
+      "track_name": "The Pleasure Principle - Edit",
+      "track_artist": "Janet Jackson",
+      "tempo": 116.895,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.884
+    },
+    {
+      "track_id": "5jnf5Lv2TJX9uYHsFKfrEh",
+      "track_name": "Baby I'm Yours",
+      "track_artist": "Shai",
+      "tempo": 143.766,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.562
+    },
+    {
+      "track_id": "6gXHfD2fiEWFmCpeu2R6CO",
+      "track_name": "Tell Me",
+      "track_artist": "Groove Theory",
+      "tempo": 93.052,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.423
+    },
+    {
+      "track_id": "5Z6SweXP6EyUe3Q4zaEnwZ",
+      "track_name": "Stone Cold Gentleman",
+      "track_artist": "Ralph Tresvant",
+      "tempo": 105.549,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.792
+    },
+    {
+      "track_id": "0Xw5EEK6BaSnb6GjIzDdXy",
+      "track_name": "Weak - Radio Edit",
+      "track_artist": "SWV",
+      "tempo": 126.69,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.562
+    },
+    {
+      "track_id": "70iDnqYvxCPl3mPd3ddxgD",
+      "track_name": "Another Sad Love Song",
+      "track_artist": "Toni Braxton",
+      "tempo": 96.067,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.71
+    },
+    {
+      "track_id": "2QzLYgjE7zTj1lb6Wi1aPx",
+      "track_name": "Jerk Out #3",
+      "track_artist": "The Time",
+      "tempo": 120.639,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.897
+    },
+    {
+      "track_id": "45u98kplW1TAIG3gIhPOoT",
+      "track_name": "One Last Cry",
+      "track_artist": "Brian McKnight",
+      "tempo": 109.769,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.126
+    },
+    {
+      "track_id": "1xFliXOpcu7E89AsDAZ7JV",
+      "track_name": "Breathe Again",
+      "track_artist": "Toni Braxton",
+      "tempo": 153.919,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.677
+    }
+  ]
+}

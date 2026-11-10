@@ -1,0 +1,63 @@
+{
+  "name": "n005_1",
+  "set": "main",
+  "n": 5,
+  "seed": 24000051,
+  "playlist_id": "0275i1VNfBnsNbPl0QIBpG",
+  "playlist_name": "Hip-Hop 'n RnB",
+  "playlist_genre": "rap",
+  "playlist_songs": 97,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5Zi5RHFI0tWKkzoiob2OtU",
+      "track_name": "Crack A Bottle",
+      "track_artist": "Eminem",
+      "tempo": 81.563,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.812
+    },
+    {
+      "track_id": "6mcu7D7QuABVwUGDwovOEh",
+      "track_name": "If I Can't",
+      "track_artist": "50 Cent",
+      "tempo": 93.989,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.626
+    },
+    {
+      "track_id": "2g9E9UyZ3pdJ1eqUQW0tfQ",
+      "track_name": "Xxplosive",
+      "track_artist": "Dr. Dre",
+      "tempo": 169.049,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.881
+    },
+    {
+      "track_id": "4go2hxLM6ijk0K76ZY0Nhd",
+      "track_name": "Goldie",
+      "track_artist": "A$AP Rocky",
+      "tempo": 81.958,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.843
+    },
+    {
+      "track_id": "1dNyRyz1QBN9kO1etUs1PI",
+      "track_name": "All Girls Are The Same",
+      "track_artist": "Juice WRLD",
+      "tempo": 161.925,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.449
+    }
+  ]
+}

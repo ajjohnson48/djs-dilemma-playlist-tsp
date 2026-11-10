@@ -1,0 +1,123 @@
+{
+  "name": "n011_4",
+  "set": "main",
+  "n": 11,
+  "seed": 24000114,
+  "playlist_id": "2bOjjgN1S3Gqd8vSMyafvJ",
+  "playlist_name": "②⓪①⑨ mixed",
+  "playlist_genre": "rock",
+  "playlist_songs": 85,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0ZK8TGOsngrstVPsnrHbK1",
+      "track_name": "Peach Pit",
+      "track_artist": "Peach Pit",
+      "tempo": 123.969,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.804
+    },
+    {
+      "track_id": "17XvbAd3K1GOjWy5uQvK2U",
+      "track_name": "Baby",
+      "track_artist": "Devendra Banhart",
+      "tempo": 102.02,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.325
+    },
+    {
+      "track_id": "1b2ReMGta2fe6lEMpvU6eB",
+      "track_name": "My Jinji",
+      "track_artist": "落日飛車 Sunset Rollercoaster",
+      "tempo": 143.943,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.597
+    },
+    {
+      "track_id": "1p4rYrxjVkj6v2eMzRhLfA",
+      "track_name": "Arrullo De Estrellas",
+      "track_artist": "Zoé",
+      "tempo": 81.503,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.764
+    },
+    {
+      "track_id": "3GSMdtJphymHEsR8K9jT5Q",
+      "track_name": "Locos",
+      "track_artist": "León Larregui",
+      "tempo": 112.019,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.646
+    },
+    {
+      "track_id": "7noel9mKBqjn6D0OWA3qmK",
+      "track_name": "Cuz You're My Girl",
+      "track_artist": "Yung Heazy",
+      "tempo": 82.448,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.304
+    },
+    {
+      "track_id": "2G1tXoGBaEMJ7FKGnkf6ud",
+      "track_name": "Wake Up in the Sky",
+      "track_artist": "Gucci Mane",
+      "tempo": 143.01,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.578
+    },
+    {
+      "track_id": "1Dfzjb9aFxgSFM0vnNTDPr",
+      "track_name": "What A Heavenly Way To Die",
+      "track_artist": "Troye Sivan",
+      "tempo": 122.036,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.632
+    },
+    {
+      "track_id": "1wz7B02oOtrTW6SNLG0cSk",
+      "track_name": "Edition",
+      "track_artist": "Rex Orange County",
+      "tempo": 140.949,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.332
+    },
+    {
+      "track_id": "7zxLkZbUxITHabPzGN8Xgc",
+      "track_name": "Sick Feeling",
+      "track_artist": "boy pablo",
+      "tempo": 165.818,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.504
+    },
+    {
+      "track_id": "2fuCquhmrzHpu5xcA1ci9x",
+      "track_name": "Under Pressure - Remastered",
+      "track_artist": "Queen",
+      "tempo": 113.805,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.712
+    }
+  ]
+}

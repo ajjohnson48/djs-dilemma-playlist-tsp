@@ -1,0 +1,153 @@
+{
+  "name": "n014_4",
+  "set": "main",
+  "n": 14,
+  "seed": 24000144,
+  "playlist_id": "37i9dQZF1DXc8kgYqQLMfH",
+  "playlist_name": "Lush Lofi",
+  "playlist_genre": "rap",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4pv80UbBmpaIj178oGuhYs",
+      "track_name": "Wasted Years",
+      "track_artist": "Arvo to me",
+      "tempo": 84.0,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.287
+    },
+    {
+      "track_id": "05Li9s63oMwigFbQJDr2cz",
+      "track_name": "Reminisce",
+      "track_artist": "Howiewonder",
+      "tempo": 75.523,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.266
+    },
+    {
+      "track_id": "5DyLzEMSAwWWuAVfKhHGLh",
+      "track_name": "Fragile Stevie",
+      "track_artist": "Jobii",
+      "tempo": 120.018,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.28
+    },
+    {
+      "track_id": "4cRtsgJHnz4UaUnHGfDrxB",
+      "track_name": "savacu",
+      "track_artist": "Wun Two",
+      "tempo": 80.96,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.148
+    },
+    {
+      "track_id": "2yvQ3Dz7nXZLXxhQhDvhog",
+      "track_name": "Snitchfoot",
+      "track_artist": "Karavelo",
+      "tempo": 89.31,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.318
+    },
+    {
+      "track_id": "0z7QCHOnnIPiilUkEQ0Y1s",
+      "track_name": "Analog",
+      "track_artist": "leaf beach",
+      "tempo": 174.256,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.371
+    },
+    {
+      "track_id": "63zCFKF73wPvX7x4c6s3ko",
+      "track_name": "aural sex",
+      "track_artist": "less.people",
+      "tempo": 98.793,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.149
+    },
+    {
+      "track_id": "6A30LeQiZ781ATWscFIJo3",
+      "track_name": "The Road",
+      "track_artist": "Flynn",
+      "tempo": 77.695,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.345
+    },
+    {
+      "track_id": "27Zp4clfhVk3Qx9TwCwZ97",
+      "track_name": "Out West",
+      "track_artist": "Sumwun",
+      "tempo": 88.989,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.103
+    },
+    {
+      "track_id": "4OfB6dy0mjs56CYTlLI7Oe",
+      "track_name": "Syrup",
+      "track_artist": "Dweeb",
+      "tempo": 86.998,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.172
+    },
+    {
+      "track_id": "2BaWEDerOWY1ShD3rpqgWv",
+      "track_name": "Pero Asi",
+      "track_artist": "Made in M",
+      "tempo": 83.985,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.225
+    },
+    {
+      "track_id": "6GpnpvtCFQ21HRk0mqVRw0",
+      "track_name": "Faintly",
+      "track_artist": "Shrimpnose",
+      "tempo": 75.156,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.291
+    },
+    {
+      "track_id": "6EzuZuIO6lR0XvFkBVcvpW",
+      "track_name": "Red Tide",
+      "track_artist": "xJK.",
+      "tempo": 91.045,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.338
+    },
+    {
+      "track_id": "5QzUEV4NtpM1HNabxklAOl",
+      "track_name": "Crises",
+      "track_artist": "organic_kid",
+      "tempo": 82.123,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.194
+    }
+  ]
+}

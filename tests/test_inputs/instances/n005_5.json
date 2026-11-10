@@ -1,0 +1,63 @@
+{
+  "name": "n005_5",
+  "set": "main",
+  "n": 5,
+  "seed": 24000055,
+  "playlist_id": "3jPkaExIWXQWklcmmF5180",
+  "playlist_name": "🔥💵 Hip Hop, Rap, Heavy 808's - New School",
+  "playlist_genre": "rap",
+  "playlist_songs": 99,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "1EaKU4dMbesXXd3BrLCtYG",
+      "track_name": "ELEMENT.",
+      "track_artist": "Kendrick Lamar",
+      "tempo": 189.891,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.705
+    },
+    {
+      "track_id": "0EgMu6K5XxJ8ca8QLZSkU7",
+      "track_name": "U-RITE",
+      "track_artist": "THEY.",
+      "tempo": 129.928,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.84
+    },
+    {
+      "track_id": "27qSobohScQ8WnEzp02Tm4",
+      "track_name": "Right Now (feat. Future, Fabolous & Jadakiss) - Remix",
+      "track_artist": "Uncle Murda",
+      "tempo": 140.114,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.328
+    },
+    {
+      "track_id": "6I6NX6tjGsxFAsIfGzY9lJ",
+      "track_name": "Deja Vu",
+      "track_artist": "J. Cole",
+      "tempo": 174.063,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.421
+    },
+    {
+      "track_id": "4vc6tfBvOAG00EpueunpIz",
+      "track_name": "SippinTeaInYoHood",
+      "track_artist": "XXXTENTACION",
+      "tempo": 146.004,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.872
+    }
+  ]
+}

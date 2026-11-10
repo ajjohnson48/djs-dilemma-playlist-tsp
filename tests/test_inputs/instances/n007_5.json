@@ -1,0 +1,83 @@
+{
+  "name": "n007_5",
+  "set": "main",
+  "n": 7,
+  "seed": 24000075,
+  "playlist_id": "206vi9Q0p3juAU73flxPsz",
+  "playlist_name": "Southern California Hip Hop Primer",
+  "playlist_genre": "rap",
+  "playlist_songs": 88,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "537LP4XDgTkF3mfjs7j3Fy",
+      "track_name": "1994",
+      "track_artist": "Quasimoto",
+      "tempo": 105.232,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.675
+    },
+    {
+      "track_id": "45Wl6lefzP5Z85L9g4xF4D",
+      "track_name": "Pacific Coast Remix",
+      "track_artist": "DJ Quik",
+      "tempo": 100.055,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.629
+    },
+    {
+      "track_id": "65iyI1iybyv5ecsfBHSdUf",
+      "track_name": "Gangsta Nation",
+      "track_artist": "Westside Connection",
+      "tempo": 95.05,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.7
+    },
+    {
+      "track_id": "1kIGLUhec6JenXZbtjvr2a",
+      "track_name": "I Don't Wanna Hurt No More",
+      "track_artist": "Danny \"Butch\" Means",
+      "tempo": 86.114,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.746
+    },
+    {
+      "track_id": "0peda9K8uIAt9QaCPIoknU",
+      "track_name": "Beat Streaming",
+      "track_artist": "Abstract Rude",
+      "tempo": 142.55,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.537
+    },
+    {
+      "track_id": "6MPUVY3qsAK2xAzZOrBQU9",
+      "track_name": "Work It Out",
+      "track_artist": "Jurassic 5",
+      "tempo": 95.525,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.722
+    },
+    {
+      "track_id": "0mwrax1xOyazuksN2GtaPM",
+      "track_name": "Initiated (feat. 2Pac a.k.a. Makaveli, Outlawz & Kurupt Tha Kingpin)",
+      "track_artist": "Daz Dillinger",
+      "tempo": 94.307,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.576
+    }
+  ]
+}

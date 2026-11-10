@@ -1,0 +1,1013 @@
+{
+  "name": "n100_3",
+  "set": "main",
+  "n": 100,
+  "seed": 24001003,
+  "playlist_id": "0NCspsyf0OS4BsPgGhkQXM",
+  "playlist_name": "Trap Nation",
+  "playlist_genre": "rap",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0OsylRd3BPdrqKcy06am1w",
+      "track_name": "A Little Less Conversation (feat. The Great Escape)",
+      "track_artist": "Nebbra",
+      "tempo": 93.147,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.71
+    },
+    {
+      "track_id": "4eex3lCsrRlUgwue8C3R0O",
+      "track_name": "Hollywood's Bleeding",
+      "track_artist": "Egzod",
+      "tempo": 160.048,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.813
+    },
+    {
+      "track_id": "5IUUqAHVeuy5z1gjcVifJo",
+      "track_name": "Bring You Down",
+      "track_artist": "KDrew",
+      "tempo": 127.976,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.801
+    },
+    {
+      "track_id": "55OVm2ZfT6oj0WdN64tSws",
+      "track_name": "What You're Made Of",
+      "track_artist": "Arrested Youth",
+      "tempo": 93.973,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.682
+    },
+    {
+      "track_id": "07bCARhk2dH7hpMHd1DUJe",
+      "track_name": "Damage",
+      "track_artist": "Outr3ach",
+      "tempo": 74.986,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.557
+    },
+    {
+      "track_id": "19UgUdi5wEziJJg239wPYU",
+      "track_name": "Drifting - Tim Schaufert Remix",
+      "track_artist": "TWO LANES",
+      "tempo": 80.006,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.393
+    },
+    {
+      "track_id": "3dHJZqFEepODAStr62WGPD",
+      "track_name": "Back to Black",
+      "track_artist": "Besomorph",
+      "tempo": 150.142,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.778
+    },
+    {
+      "track_id": "44AIhFBXRCwSrQD7RQSBoz",
+      "track_name": "Breathe",
+      "track_artist": "T-Mass",
+      "tempo": 160.061,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.849
+    },
+    {
+      "track_id": "7t7HQLZMu0E9ljRCmnqkU6",
+      "track_name": "Sacrifice",
+      "track_artist": "Hex Cougar",
+      "tempo": 139.987,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.616
+    },
+    {
+      "track_id": "0WEgOlUCB9nHPsoD8Ae4Zz",
+      "track_name": "The Voices",
+      "track_artist": "dreamEater",
+      "tempo": 179.963,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.848
+    },
+    {
+      "track_id": "29a1MGb3WfxfPUUQl40gYA",
+      "track_name": "Ruins",
+      "track_artist": "William Black",
+      "tempo": 170.008,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.723
+    },
+    {
+      "track_id": "380kqOLJFYOciv38ELm3jr",
+      "track_name": "Lost in the Space",
+      "track_artist": "Coopex",
+      "tempo": 75.026,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.587
+    },
+    {
+      "track_id": "0mke2MXjPsEipNCtDUu7m6",
+      "track_name": "so sad",
+      "track_artist": "Mike Vallas",
+      "tempo": 147.314,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.308
+    },
+    {
+      "track_id": "4rCkOvQzY9ho7lZvRViM0O",
+      "track_name": "Lovely",
+      "track_artist": "Midsplit",
+      "tempo": 115.132,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.494
+    },
+    {
+      "track_id": "3DTGSsmqbK9wIkdse6aWfY",
+      "track_name": "Distance",
+      "track_artist": "Squired",
+      "tempo": 160.039,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.924
+    },
+    {
+      "track_id": "1GRylyYKY3M9IRreLN8d0Z",
+      "track_name": "Olympia",
+      "track_artist": "Falling North",
+      "tempo": 149.962,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.809
+    },
+    {
+      "track_id": "4fxeVw0mf5eHVvunUtcVZG",
+      "track_name": "What You Promised",
+      "track_artist": "Fairlane",
+      "tempo": 149.955,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.645
+    },
+    {
+      "track_id": "5GHYC1l4PPPfL30CoOuCvE",
+      "track_name": "Hurts Like Hell",
+      "track_artist": "Evernone",
+      "tempo": 145.029,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.826
+    },
+    {
+      "track_id": "0RTS8C9bflJF1f2aZh5muX",
+      "track_name": "Back Down - Price Park Remix",
+      "track_artist": "TWO LANES",
+      "tempo": 94.999,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.639
+    },
+    {
+      "track_id": "7sAJ1vUvwOb6qGx73SOrJC",
+      "track_name": "Mercury",
+      "track_artist": "Fytch",
+      "tempo": 139.939,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.814
+    },
+    {
+      "track_id": "5jO0lrPKHfhqRl2NcCTiGC",
+      "track_name": "Say It Now",
+      "track_artist": "Coopex",
+      "tempo": 150.041,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.757
+    },
+    {
+      "track_id": "1epsUiCmy5UvIIeN5QpKwP",
+      "track_name": "No Escape",
+      "track_artist": "2nd Life",
+      "tempo": 146.055,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.773
+    },
+    {
+      "track_id": "7Iace73p6DR3nzZPmwnjpX",
+      "track_name": "Lava Lamp",
+      "track_artist": "Luude",
+      "tempo": 125.995,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.889
+    },
+    {
+      "track_id": "0wpTXkivIBjIw9YfmiDLi2",
+      "track_name": "Find You",
+      "track_artist": "Badrapper",
+      "tempo": 89.944,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.757
+    },
+    {
+      "track_id": "7rfAUubPk9BrBNFApLJZcy",
+      "track_name": "Lion",
+      "track_artist": "Alban Chela",
+      "tempo": 103.996,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.702
+    },
+    {
+      "track_id": "5VXe4JgzaRi49RgFhVFfuQ",
+      "track_name": "911 - Tom Wilson Remix",
+      "track_artist": "Ellise",
+      "tempo": 141.996,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.87
+    },
+    {
+      "track_id": "5G126blI4eRnbpb8PbPSH2",
+      "track_name": "Infected Brain",
+      "track_artist": "Levianth",
+      "tempo": 149.737,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.824
+    },
+    {
+      "track_id": "6IzDxUO89KXpmw5Oqt1vcz",
+      "track_name": "Insidious",
+      "track_artist": "TRVNSPORTER",
+      "tempo": 140.028,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.882
+    },
+    {
+      "track_id": "6m0ea8JV7U0pkCV7UAPOL9",
+      "track_name": "Satellite",
+      "track_artist": "Cozmoe",
+      "tempo": 81.738,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.58
+    },
+    {
+      "track_id": "6HVDEt5JIvH2VAvz0AtB6r",
+      "track_name": "Where We Goin'",
+      "track_artist": "Jinco",
+      "tempo": 184.059,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.859
+    },
+    {
+      "track_id": "57GORlpaqvtmt7KsEup7UU",
+      "track_name": "You Dont Know",
+      "track_artist": "Sweeper",
+      "tempo": 99.99,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.819
+    },
+    {
+      "track_id": "1EDp2rxkQSznqL2u5H5Z5U",
+      "track_name": "ERROR",
+      "track_artist": "KLOUD",
+      "tempo": 116.042,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.825
+    },
+    {
+      "track_id": "5cZxMH8hF5NtPu5VINBmVr",
+      "track_name": "Vans - King Kavalier Remix",
+      "track_artist": "Arrested Youth",
+      "tempo": 89.522,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.783
+    },
+    {
+      "track_id": "39f1irYFzZL2QKcHFe2zFY",
+      "track_name": "Planet Earth",
+      "track_artist": "Jinco",
+      "tempo": 150.123,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.669
+    },
+    {
+      "track_id": "13UKSWQZOcHltJ7QBiR1Xt",
+      "track_name": "When You Need Me",
+      "track_artist": "Silent Child",
+      "tempo": 80.036,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.634
+    },
+    {
+      "track_id": "4K9xid96G3YmIvQZXN9SXg",
+      "track_name": "Overthinker",
+      "track_artist": "INZO",
+      "tempo": 128.375,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.605
+    },
+    {
+      "track_id": "2f9DXoTIgCp7XroN5jY3qc",
+      "track_name": "Out of Sight",
+      "track_artist": "N3WPORT",
+      "tempo": 170.178,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.762
+    },
+    {
+      "track_id": "3bW9ziSoYVMIAB7izmxKSF",
+      "track_name": "Blood Moon",
+      "track_artist": "Tarro",
+      "tempo": 150.093,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.67
+    },
+    {
+      "track_id": "7GIX1WStJ3Ca9wmlTajYFz",
+      "track_name": "Alive",
+      "track_artist": "Snavs",
+      "tempo": 149.889,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.546
+    },
+    {
+      "track_id": "4xoHBWqRYCxRFvAoDV4YDt",
+      "track_name": "Come Back - Revoke Remix",
+      "track_artist": "Sarcastic Sounds",
+      "tempo": 159.98,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.882
+    },
+    {
+      "track_id": "48lOCW4IXLIS1h4nzA0tV0",
+      "track_name": "On My Own",
+      "track_artist": "BRAN",
+      "tempo": 159.778,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.695
+    },
+    {
+      "track_id": "6U491CbWdIA9xjsMS6LhKp",
+      "track_name": "Eternal",
+      "track_artist": "Ericovich",
+      "tempo": 160.052,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.826
+    },
+    {
+      "track_id": "1GTltgLJcpidR2q2Hlz3B2",
+      "track_name": "Castles",
+      "track_artist": "LEVR",
+      "tempo": 149.902,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.679
+    },
+    {
+      "track_id": "2ua4WUIpQEciGWVUTPiCo4",
+      "track_name": "I Don't Want That",
+      "track_artist": "Attom",
+      "tempo": 105.08,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.554
+    },
+    {
+      "track_id": "03RgUMMhlJNQdKKMpWogIt",
+      "track_name": "Animate",
+      "track_artist": "Sweeper",
+      "tempo": 149.994,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.94
+    },
+    {
+      "track_id": "5jaCENu4mOuHJoAyAbVLba",
+      "track_name": "Destined",
+      "track_artist": "Matstubs",
+      "tempo": 163.94,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.609
+    },
+    {
+      "track_id": "1LCG7BBh96DUUV6MuQhFad",
+      "track_name": "Dance Monkey",
+      "track_artist": "Coopex",
+      "tempo": 98.111,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.767
+    },
+    {
+      "track_id": "3Jz9ElQlyRUxuS1K2kMb6B",
+      "track_name": "Labyrinth",
+      "track_artist": "Convex",
+      "tempo": 150.17,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.615
+    },
+    {
+      "track_id": "3QgbEaUUK0sQsDzpqsS1No",
+      "track_name": "Stay Up",
+      "track_artist": "Gill Chang",
+      "tempo": 119.969,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.823
+    },
+    {
+      "track_id": "7yle4EK9gfIin6lQsAjCL9",
+      "track_name": "Oops!... I Did It Again",
+      "track_artist": "why mona",
+      "tempo": 110.025,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.664
+    },
+    {
+      "track_id": "5ZV4DlvKZQ6QHbvKWKtnhj",
+      "track_name": "Fallout",
+      "track_artist": "The FifthGuys",
+      "tempo": 180.165,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.622
+    },
+    {
+      "track_id": "0Czg21zFuXypqp9S76d4TC",
+      "track_name": "different",
+      "track_artist": "Jaydon Lewis",
+      "tempo": 114.968,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.592
+    },
+    {
+      "track_id": "75AFr8ZiYTy5hxON1bHlwB",
+      "track_name": "Pull Me In",
+      "track_artist": "Inukshuk",
+      "tempo": 171.777,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.76
+    },
+    {
+      "track_id": "2YaSzINHB1xDU4zigrtR5f",
+      "track_name": "We Don't Care",
+      "track_artist": "Matt Rysen",
+      "tempo": 113.809,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.889
+    },
+    {
+      "track_id": "6CnxdpRiwZHxWFzeEkPRHv",
+      "track_name": "Chasing Light - Pt. 2",
+      "track_artist": "MEMBA",
+      "tempo": 121.057,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.809
+    },
+    {
+      "track_id": "5OLFWs2w0Rbujg02HIDmip",
+      "track_name": "All in My Head",
+      "track_artist": "xChenda",
+      "tempo": 140.095,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.77
+    },
+    {
+      "track_id": "4ghPCY4RiRSFdkMhZDAwjd",
+      "track_name": "W.Y.L.I.G.",
+      "track_artist": "The FifthGuys",
+      "tempo": 129.968,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.729
+    },
+    {
+      "track_id": "3RTpju2fAuGPRLRW19zRDC",
+      "track_name": "Control",
+      "track_artist": "Levianth",
+      "tempo": 130.035,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.792
+    },
+    {
+      "track_id": "7MD5qMLhP1Xll1yACGFR2h",
+      "track_name": "Back Together",
+      "track_artist": "William Black",
+      "tempo": 144.009,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.697
+    },
+    {
+      "track_id": "3SmytDq4CeZ3nKE9777qEx",
+      "track_name": "Save My Grave",
+      "track_artist": "Zeds Dead",
+      "tempo": 108.021,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.742
+    },
+    {
+      "track_id": "78IafDC0fc0WB2NmUTZ7xe",
+      "track_name": "Back to You",
+      "track_artist": "TWO LANES",
+      "tempo": 135.912,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.495
+    },
+    {
+      "track_id": "3syzTZ5e8XhloHPecsOoDq",
+      "track_name": "Poison",
+      "track_artist": "Coopex",
+      "tempo": 155.017,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.53
+    },
+    {
+      "track_id": "5by13EceSIj3JLbSQDvDR0",
+      "track_name": "lift me from the ground - Jaron Remix",
+      "track_artist": "San Holo",
+      "tempo": 147.143,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.51
+    },
+    {
+      "track_id": "4poqovyJtmlKMDnSz6QwsE",
+      "track_name": "The Kid I Used to Know",
+      "track_artist": "Arrested Youth",
+      "tempo": 160.1,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.776
+    },
+    {
+      "track_id": "35a8WpjqbsqmjHO3BL3W9N",
+      "track_name": "Lies",
+      "track_artist": "BEATSMASH",
+      "tempo": 77.452,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.784
+    },
+    {
+      "track_id": "3Zk7RiAdIeNoRS4aSDuBA0",
+      "track_name": "Inside",
+      "track_artist": "Jagsy",
+      "tempo": 145.043,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.912
+    },
+    {
+      "track_id": "6lvaLDCPjbxhC8EmNVHfIO",
+      "track_name": "Dig",
+      "track_artist": "Arrested Youth",
+      "tempo": 145.068,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.928
+    },
+    {
+      "track_id": "2b9l0MfkLgkBIi4Ee8iinZ",
+      "track_name": "Keep Working",
+      "track_artist": "Vaski",
+      "tempo": 100.029,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.682
+    },
+    {
+      "track_id": "1HtqhI19YOBclfQvyOO9HQ",
+      "track_name": "By My Side",
+      "track_artist": "T-Mass",
+      "tempo": 145.07,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.808
+    },
+    {
+      "track_id": "3NivHilTTTs8SQwp51yG0X",
+      "track_name": "Angst",
+      "track_artist": "INZO",
+      "tempo": 150.306,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.782
+    },
+    {
+      "track_id": "5ATPmYmebwGW0BhUMI1taA",
+      "track_name": "Virtuoso",
+      "track_artist": "Sace",
+      "tempo": 150.004,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.897
+    },
+    {
+      "track_id": "12g7rZrJPk2wvi7UFzgeGR",
+      "track_name": "Eyes Closed",
+      "track_artist": "Teri Miko",
+      "tempo": 149.263,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.862
+    },
+    {
+      "track_id": "0OVuPydvNK0mYkv9F1379v",
+      "track_name": "Calamity",
+      "track_artist": "Psylla",
+      "tempo": 102.882,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.857
+    },
+    {
+      "track_id": "4MHQS0NA1D6vUsepLzi1ox",
+      "track_name": "Heartbeats",
+      "track_artist": "Fairlane",
+      "tempo": 92.986,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.683
+    },
+    {
+      "track_id": "0rG2BChMZVu4thkwM7i7Y1",
+      "track_name": "Astronomia",
+      "track_artist": "32Stitches",
+      "tempo": 140.006,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.884
+    },
+    {
+      "track_id": "3daKw0CwgbuSvRkseIMiTK",
+      "track_name": "ANXIETY",
+      "track_artist": "KLOUD",
+      "tempo": 114.971,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.763
+    },
+    {
+      "track_id": "3GWomAWy6PxtyzlfqKhTIl",
+      "track_name": "Drifting",
+      "track_artist": "TWO LANES",
+      "tempo": 159.876,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.719
+    },
+    {
+      "track_id": "5a2dsl9XD05WBQtSCAkTdF",
+      "track_name": "Disconnected",
+      "track_artist": "Lucchii",
+      "tempo": 128.224,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.877
+    },
+    {
+      "track_id": "6ACRvx5KyZARgR9jwbPhlh",
+      "track_name": "Believe I'm Leaving",
+      "track_artist": "Egzod",
+      "tempo": 77.962,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.796
+    },
+    {
+      "track_id": "44nqAv5AJsgNuMoBkgtl1a",
+      "track_name": "Better Times",
+      "track_artist": "Psylla",
+      "tempo": 105.028,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.683
+    },
+    {
+      "track_id": "5D9ZeU2cczxUtzRDTpqLQZ",
+      "track_name": "On My Own",
+      "track_artist": "Despotem",
+      "tempo": 80.093,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.562
+    },
+    {
+      "track_id": "7qqoKikbfX9KvlVUCY9qKO",
+      "track_name": "Patience",
+      "track_artist": "Egzod",
+      "tempo": 161.767,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.903
+    },
+    {
+      "track_id": "08fDeQNLTu0bZnT6tRcXUP",
+      "track_name": "Osiris",
+      "track_artist": "Matstubs",
+      "tempo": 82.265,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.626
+    },
+    {
+      "track_id": "2lFRdmPzu6MaNf588z5od7",
+      "track_name": "Alone",
+      "track_artist": "Kløn",
+      "tempo": 149.935,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.712
+    },
+    {
+      "track_id": "4wQSqT7IwKU60WqXs0qLdO",
+      "track_name": "Lies - ATLAST Remix",
+      "track_artist": "KLOUD",
+      "tempo": 92.027,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.777
+    },
+    {
+      "track_id": "0PjIiWo8wKw6frO33VXdOC",
+      "track_name": "Signals",
+      "track_artist": "TRY Deny",
+      "tempo": 70.515,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.72
+    },
+    {
+      "track_id": "4ZkoVCql1LeggKfufm6PG7",
+      "track_name": "Eclypse",
+      "track_artist": "BEATSMASH",
+      "tempo": 149.937,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.742
+    },
+    {
+      "track_id": "1s2xUbLU0bcNRWKK04X9NO",
+      "track_name": "The Bottom (feat. Kellin Quinn)",
+      "track_artist": "YULTRON",
+      "tempo": 150.049,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.892
+    },
+    {
+      "track_id": "0OMQmKShxeq6osRrukRwId",
+      "track_name": "Earned It",
+      "track_artist": "Despotem",
+      "tempo": 82.017,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.522
+    },
+    {
+      "track_id": "7lmWLVGB3A8w62J6opghk0",
+      "track_name": "Awake",
+      "track_artist": "TWO LANES",
+      "tempo": 160.179,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.586
+    },
+    {
+      "track_id": "41knNw2OhgF9gouyy1squL",
+      "track_name": "Hard",
+      "track_artist": "Noah Neiman",
+      "tempo": 150.071,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.797
+    },
+    {
+      "track_id": "53OLyqsuHE2Kzhex8FdBQu",
+      "track_name": "I’m Fine",
+      "track_artist": "William Black",
+      "tempo": 137.985,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.653
+    },
+    {
+      "track_id": "5qBcafzXycpvGKiKCfTQjd",
+      "track_name": "Arena",
+      "track_artist": "Fabian Mazur",
+      "tempo": 100.039,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.83
+    },
+    {
+      "track_id": "6GMpuTTdPQSfgLaES3istZ",
+      "track_name": "Go",
+      "track_artist": "Uplink",
+      "tempo": 155.031,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.926
+    },
+    {
+      "track_id": "4IFD94sks6j8Bhc4XXIXnz",
+      "track_name": "Hourglass",
+      "track_artist": "Hex Cougar",
+      "tempo": 164.93,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.862
+    },
+    {
+      "track_id": "7gEsNX68VQqSReCmpx4nkL",
+      "track_name": "Dive",
+      "track_artist": "Cozmoe",
+      "tempo": 131.986,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.747
+    },
+    {
+      "track_id": "1cp8YZVfVimXJc2LcaFjK4",
+      "track_name": "Fall Hard",
+      "track_artist": "Bruer",
+      "tempo": 92.072,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.665
+    },
+    {
+      "track_id": "2UXd7o203nuQXQiZRbYCQp",
+      "track_name": "Hole in the Earth",
+      "track_artist": "AWAY",
+      "tempo": 149.94,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.697
+    },
+    {
+      "track_id": "1pOMEMYb6xf6m3A9xGeFAq",
+      "track_name": "Heartless",
+      "track_artist": "Miles Away",
+      "tempo": 148.01,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.644
+    },
+    {
+      "track_id": "6cSFenpNCXimCdnZf16XRU",
+      "track_name": "Fake Love",
+      "track_artist": "The FifthGuys",
+      "tempo": 179.766,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.631
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "name": "n015_1",
+  "set": "pilot",
+  "n": 15,
+  "seed": 24010151,
+  "playlist_id": "68y3WoFJMMKDHUIpqCnoM3",
+  "playlist_name": "Contemporary Hip Hop",
+  "playlist_genre": "rap",
+  "playlist_songs": 98,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0U7Hho5psdKZwyC8HMHxfq",
+      "track_name": "Ruckus in B Minor",
+      "track_artist": "Wu-Tang Clan",
+      "tempo": 92.715,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.913
+    },
+    {
+      "track_id": "4JZPpdcRWfAKK5n8o1dArz",
+      "track_name": "המוסד",
+      "track_artist": "La Coka Nostra",
+      "tempo": 89.977,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.934
+    },
+    {
+      "track_id": "1j6kDJttn6wbVyMaM42Nxm",
+      "track_name": "Lord Pretty Flacko Jodye 2 (LPFJ2)",
+      "track_artist": "A$AP Rocky",
+      "tempo": 207.986,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.718
+    },
+    {
+      "track_id": "2Vc9sEG0AbbaBychRrv7oz",
+      "track_name": "Hood Billionaire",
+      "track_artist": "Rick Ross",
+      "tempo": 95.266,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.746
+    },
+    {
+      "track_id": "0kymzJsB4BWaqq1DhOrM8a",
+      "track_name": "Ashamed",
+      "track_artist": "Rick Ross",
+      "tempo": 154.379,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.867
+    },
+    {
+      "track_id": "5PrHp3PRK78k18zrwgyxS9",
+      "track_name": "Red Nation",
+      "track_artist": "The Game",
+      "tempo": 82.918,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.889
+    },
+    {
+      "track_id": "1YmF9PvLhIISIANoMLIYGq",
+      "track_name": "A$AP Forever",
+      "track_artist": "A$AP Rocky",
+      "tempo": 125.999,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.78
+    },
+    {
+      "track_id": "6hlQPubiZgtogGjN54M6Qe",
+      "track_name": "The Lion Roars - Mayfield Version",
+      "track_artist": "Stephen Marley",
+      "tempo": 83.029,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.807
+    },
+    {
+      "track_id": "61GSr6DLZ1z1aBtPxyAwLB",
+      "track_name": "Battering Bars",
+      "track_artist": "Sean Price",
+      "tempo": 79.776,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.849
+    },
+    {
+      "track_id": "5uQdp0GLfj6K1wTdKuSkwR",
+      "track_name": "Hold Me Back",
+      "track_artist": "Rick Ross",
+      "tempo": 125.789,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.712
+    },
+    {
+      "track_id": "2qqwaTbY2FwR6SBWMbHcU0",
+      "track_name": "Everyday Hell",
+      "track_artist": "Fredro Starr",
+      "tempo": 91.048,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.551
+    },
+    {
+      "track_id": "6Xj6oGbozYdpPFLBdbweTY",
+      "track_name": "Brown Guys",
+      "track_artist": "Talib Kweli",
+      "tempo": 86.977,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.213
+    },
+    {
+      "track_id": "6WQi91716ppIvo9QqaPTxK",
+      "track_name": "Rollercoaster - Bonus Track (Explicit)",
+      "track_artist": "Ludacris",
+      "tempo": 79.084,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.678
+    },
+    {
+      "track_id": "0e6Je5EfLQ7uS9eVqvKTHW",
+      "track_name": "Touch'N You",
+      "track_artist": "Rick Ross",
+      "tempo": 82.558,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.776
+    },
+    {
+      "track_id": "3OKdgFt9VxoUYpUXPGqowk",
+      "track_name": "Presidential",
+      "track_artist": "Rick Ross",
+      "tempo": 163.964,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.777
+    }
+  ]
+}

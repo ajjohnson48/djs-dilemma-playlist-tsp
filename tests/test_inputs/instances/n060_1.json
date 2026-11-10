@@ -1,0 +1,613 @@
+{
+  "name": "n060_1",
+  "set": "main",
+  "n": 60,
+  "seed": 24000601,
+  "playlist_id": "48AzM7l4M02DBYd2N3IFLP",
+  "playlist_name": "Neo-Jazz Soul RnB & Afro",
+  "playlist_genre": "r&b",
+  "playlist_songs": 88,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4qRjfovbhI4EwP7VQNfxVW",
+      "track_name": "St. Tropez",
+      "track_artist": "J. Cole",
+      "tempo": 84.241,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.541
+    },
+    {
+      "track_id": "042wd4CrF4WTAwiKs0F7Ve",
+      "track_name": "First World Problemz / Nobody Carez",
+      "track_artist": "Brent Faiyaz",
+      "tempo": 85.629,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.502
+    },
+    {
+      "track_id": "4UOSM66BYQRD4YbOIkcTO8",
+      "track_name": "Breathing Underwater",
+      "track_artist": "Hiatus Kaiyote",
+      "tempo": 112.196,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.391
+    },
+    {
+      "track_id": "6wGXez0O9oWzHJA5RKvhnn",
+      "track_name": "Forbidden Fruit",
+      "track_artist": "Nicole Chambers",
+      "tempo": 83.988,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.455
+    },
+    {
+      "track_id": "6LRRTTt97J9LnK1D3YcNGB",
+      "track_name": "I Know You Know",
+      "track_artist": "Esperanza Spalding",
+      "tempo": 89.083,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.438
+    },
+    {
+      "track_id": "74RFiTUWHQwWbqhVrBfKuW",
+      "track_name": "Soldier",
+      "track_artist": "Erykah Badu",
+      "tempo": 92.109,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.617
+    },
+    {
+      "track_id": "6UQDIIEPzeduwXlZE86SOF",
+      "track_name": "Don't Judge Me",
+      "track_artist": "Janelle Monáe",
+      "tempo": 87.034,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.344
+    },
+    {
+      "track_id": "1wmQEa5wqsnhBaNNYVwet5",
+      "track_name": "Fine Lines",
+      "track_artist": "Jorja Smith",
+      "tempo": 78.509,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.687
+    },
+    {
+      "track_id": "513Tla7AksgNgCDZwOT2LU",
+      "track_name": "Nuestro Planeta (feat. Reykon)",
+      "track_artist": "Kali Uchis",
+      "tempo": 96.027,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.543
+    },
+    {
+      "track_id": "0tBePnYDUyacbXvTIvTGAi",
+      "track_name": "Childsplay",
+      "track_artist": "IAMDDB",
+      "tempo": 93.606,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.529
+    },
+    {
+      "track_id": "7j8k8M9korrPWTERMyD7mM",
+      "track_name": "Stand Tall",
+      "track_artist": "Childish Gambino",
+      "tempo": 88.071,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.247
+    },
+    {
+      "track_id": "7EMlE67VdDAYUcSYXO1BEY",
+      "track_name": "Backwood",
+      "track_artist": "Ari Lennox",
+      "tempo": 74.434,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.379
+    },
+    {
+      "track_id": "0avSZqODpo898TKYgxxFvZ",
+      "track_name": "Shame",
+      "track_artist": "Freddie Gibbs",
+      "tempo": 162.466,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.631
+    },
+    {
+      "track_id": "5RWOMIPSzfdf9IO6KnFefu",
+      "track_name": "West",
+      "track_artist": "River Tiber",
+      "tempo": 83.582,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.394
+    },
+    {
+      "track_id": "0JwfrZk5keNp3SYhZn6Wi1",
+      "track_name": "No One Knows",
+      "track_artist": "Brent Faiyaz",
+      "tempo": 103.908,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.619
+    },
+    {
+      "track_id": "6kgLcuTv6qe1I3xAKaII8S",
+      "track_name": "Doubt",
+      "track_artist": "Charlotte Day Wilson",
+      "tempo": 124.876,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.332
+    },
+    {
+      "track_id": "7DpWrUnIr2vWAXztBGcoWM",
+      "track_name": "Without You",
+      "track_artist": "Anderson .Paak",
+      "tempo": 83.322,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.916
+    },
+    {
+      "track_id": "32vbyo69yJq5WXyvHCF0Yp",
+      "track_name": "Ghost",
+      "track_artist": "Lianne La Havas",
+      "tempo": 92.13,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.108
+    },
+    {
+      "track_id": "1h2LHhmyAXi8tPNLi806JA",
+      "track_name": "Shadow Man (feat. Phoelix, Smino & Saba)",
+      "track_artist": "Noname",
+      "tempo": 93.004,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.454
+    },
+    {
+      "track_id": "5egiiQYWp19Mda1TA4J4FR",
+      "track_name": "Hot Butter",
+      "track_artist": "Nathy Peluso",
+      "tempo": 72.458,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.202
+    },
+    {
+      "track_id": "7lkA5h8ejsPjZcLHdGiHdr",
+      "track_name": "GOAT",
+      "track_artist": "Ari Lennox",
+      "tempo": 70.489,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.587
+    },
+    {
+      "track_id": "1OLeA7zpNAHkHOzBwjYfy7",
+      "track_name": "Rocket Science",
+      "track_artist": "Joyce Wrice",
+      "tempo": 80.632,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.51
+    },
+    {
+      "track_id": "5dR7h8Rxj1ko6f9dmKQc77",
+      "track_name": "Teenage Fantasy",
+      "track_artist": "Jorja Smith",
+      "tempo": 175.871,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.795
+    },
+    {
+      "track_id": "2XCTU3DJ9W6glWSkM2uQTS",
+      "track_name": "Ex-Factor",
+      "track_artist": "Ms. Lauryn Hill",
+      "tempo": 80.02,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.619
+    },
+    {
+      "track_id": "0UPy6jay9WQ2HSOiYq7nJy",
+      "track_name": "This Love",
+      "track_artist": "Kadhja Bonet",
+      "tempo": 79.926,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.418
+    },
+    {
+      "track_id": "5sZ49nuYd2lMeiYCI7UfN0",
+      "track_name": "Move On",
+      "track_artist": "Faye Meana",
+      "tempo": 183.979,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.307
+    },
+    {
+      "track_id": "0Y0JVqSlj8J512B5kjKekP",
+      "track_name": "Back to Me",
+      "track_artist": "Moonchild",
+      "tempo": 94.112,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.22
+    },
+    {
+      "track_id": "2NjYeefGWvg8ErbDg1zSnz",
+      "track_name": "A Mother Lost",
+      "track_artist": "Yazmin Lacey",
+      "tempo": 83.909,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.516
+    },
+    {
+      "track_id": "62uuztuThFtrMuigPgbGuR",
+      "track_name": "Higher",
+      "track_artist": "Rihanna",
+      "tempo": 153.199,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.567
+    },
+    {
+      "track_id": "4Sqkfwcm0HsUMlmmmZYTim",
+      "track_name": "Nobody Other",
+      "track_artist": "Kadhja Bonet",
+      "tempo": 85.477,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.179
+    },
+    {
+      "track_id": "66p59VAALXRlp777aP1Wom",
+      "track_name": "Coming Home - Interlude",
+      "track_artist": "Kali Uchis",
+      "tempo": 87.931,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.544
+    },
+    {
+      "track_id": "3jP3coGrROR7kjiDlpoRph",
+      "track_name": "Tears Dry On Their Own",
+      "track_artist": "Amy Winehouse",
+      "tempo": 121.569,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.871
+    },
+    {
+      "track_id": "1x0OUPKa4Rcj1jCoLI66bZ",
+      "track_name": "Penthouse Cloud",
+      "track_artist": "The Internet",
+      "tempo": 88.9,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.416
+    },
+    {
+      "track_id": "3jo3NCp02lsym2Pm4l8hld",
+      "track_name": "Still",
+      "track_artist": "Yazmin Lacey",
+      "tempo": 122.905,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.671
+    },
+    {
+      "track_id": "1xV2fxgmXaVJ0mJDgFuG3J",
+      "track_name": "Ur Highness",
+      "track_artist": "IAMDDB",
+      "tempo": 94.84,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.768
+    },
+    {
+      "track_id": "4lfNMly5kJ10aXlq0DhnOp",
+      "track_name": "*Low End Theory",
+      "track_artist": "Saturn, Alexander",
+      "tempo": 134.547,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.526
+    },
+    {
+      "track_id": "7zBkFHiWejDPxIimU8XpVw",
+      "track_name": "All over You",
+      "track_artist": "LEISURE",
+      "tempo": 70.007,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.355
+    },
+    {
+      "track_id": "7JJuFG4gELSwccbMXsvTVS",
+      "track_name": "Table For Two",
+      "track_artist": "Elli Ingram",
+      "tempo": 114.044,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.556
+    },
+    {
+      "track_id": "0GOVA2bOtFTAONKhbknj2W",
+      "track_name": "Don't Pretend",
+      "track_artist": "Faye Meana",
+      "tempo": 159.986,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.346
+    },
+    {
+      "track_id": "6fbjdXZNtoAJbJZUeT87Ii",
+      "track_name": "Sweet Life",
+      "track_artist": "Frank Ocean",
+      "tempo": 83.465,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.558
+    },
+    {
+      "track_id": "4NHanbCsMTqUxOpPDrAPuM",
+      "track_name": "Something In The Way",
+      "track_artist": "Jorja Smith",
+      "tempo": 60.603,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.459
+    },
+    {
+      "track_id": "4xyoLXrUb0cpROQwZe1ggb",
+      "track_name": "Know",
+      "track_artist": "Syd",
+      "tempo": 134.9,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.65
+    },
+    {
+      "track_id": "0LbK1bodGLc9xmV1cS9jvL",
+      "track_name": "Will You Still Love Me Tomorrow? - 2011",
+      "track_artist": "Amy Winehouse",
+      "tempo": 93.428,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.624
+    },
+    {
+      "track_id": "2YXYKrW2HtvLIVCMD3eXXj",
+      "track_name": "James Joint",
+      "track_artist": "Rihanna",
+      "tempo": 134.202,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.203
+    },
+    {
+      "track_id": "5GUYJTQap5F3RDQiCOJhrS",
+      "track_name": "Self Control",
+      "track_artist": "Frank Ocean",
+      "tempo": 80.069,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.209
+    },
+    {
+      "track_id": "0PEXp5yk0sx9dJ8JzwvjJb",
+      "track_name": "Multi-Love",
+      "track_artist": "Unknown Mortal Orchestra",
+      "tempo": 120.141,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.506
+    },
+    {
+      "track_id": "5NbdN6rPwkntsk9rdHO4vl",
+      "track_name": "The List",
+      "track_artist": "Moonchild",
+      "tempo": 82.825,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.345
+    },
+    {
+      "track_id": "6SEolIp22t0DzeBfCBo3hr",
+      "track_name": "Vibin' Out with ((( O )))",
+      "track_artist": "FKJ",
+      "tempo": 89.494,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.169
+    },
+    {
+      "track_id": "4L7jMAP8UcIe309yQmkdcO",
+      "track_name": "Lost",
+      "track_artist": "Frank Ocean",
+      "tempo": 123.061,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.603
+    },
+    {
+      "track_id": "7gxJ4A7XuV9ZHw6ZrTpfp7",
+      "track_name": "Icarus",
+      "track_artist": "Kojey Radical",
+      "tempo": 90.233,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.43
+    },
+    {
+      "track_id": "27snqdLCPt0CshtieduKID",
+      "track_name": "All Bad",
+      "track_artist": "JID",
+      "tempo": 76.63,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.233
+    },
+    {
+      "track_id": "7wnC64YPj2YH2oHYBmCzHt",
+      "track_name": "Melt My Heart to Stone",
+      "track_artist": "Adele",
+      "tempo": 80.67,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.388
+    },
+    {
+      "track_id": "1JA1CkP5hFEarsErazLeIe",
+      "track_name": "In Your Eyes (feat. Charlotte Day Wilson) [Nosaj Thing Remix]",
+      "track_artist": "BADBADNOTGOOD",
+      "tempo": 79.54,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.353
+    },
+    {
+      "track_id": "2HytB9M0U9L8fmrDFvDgXD",
+      "track_name": "Honest",
+      "track_artist": "Koji.",
+      "tempo": 88.918,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.366
+    },
+    {
+      "track_id": "2VsKJODsXzU1NtoFYIh9FM",
+      "track_name": "Crossfire / So Into You",
+      "track_artist": "Nai Palm",
+      "tempo": 81.038,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.367
+    },
+    {
+      "track_id": "5IFBJX7Wf4EzhECoiCjCch",
+      "track_name": "Words Don’t Come Easy",
+      "track_artist": "Mamamoo",
+      "tempo": 119.979,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.545
+    },
+    {
+      "track_id": "7sofbCzttnuYzcYKVJkbjg",
+      "track_name": "Burn",
+      "track_artist": "OSHUN",
+      "tempo": 129.049,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.623
+    },
+    {
+      "track_id": "31c86U35gJEV813lIaQzZe",
+      "track_name": "Lonely (feat. Lorine Chia)",
+      "track_artist": "Jamila Woods",
+      "tempo": 76.985,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.385
+    },
+    {
+      "track_id": "1OepcuP3TLFht8sgCYS5l3",
+      "track_name": "Never Call Me",
+      "track_artist": "Jhené Aiko",
+      "tempo": 121.305,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.307
+    },
+    {
+      "track_id": "2kGTsnVVoDsQuFD3WrbH6b",
+      "track_name": "Take Me There",
+      "track_artist": "A l l i e",
+      "tempo": 79.97,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.515
+    }
+  ]
+}

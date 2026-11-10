@@ -1,0 +1,163 @@
+{
+  "name": "n015_2",
+  "set": "pilot",
+  "n": 15,
+  "seed": 24010152,
+  "playlist_id": "4Pbs84EQbuAblxlp6Chz0d",
+  "playlist_name": "Urban Contemporary",
+  "playlist_genre": "r&b",
+  "playlist_songs": 81,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0ZBtXonwjdAbRo2UrD0Efq",
+      "track_name": "P.D.A. (We Just Don't Care)",
+      "track_artist": "John Legend",
+      "tempo": 111.496,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.729
+    },
+    {
+      "track_id": "4PhsKqMdgMEUSstTDAmMpg",
+      "track_name": "Often",
+      "track_artist": "The Weeknd",
+      "tempo": 134.035,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.629
+    },
+    {
+      "track_id": "3VeuvRWfJLSOzeVPrgi5MR",
+      "track_name": "Night Drive",
+      "track_artist": "Ari Lennox",
+      "tempo": 129.852,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.433
+    },
+    {
+      "track_id": "08MbvwVOZdMNESjkoVdXxE",
+      "track_name": "Where Do We Go",
+      "track_artist": "Solange",
+      "tempo": 138.045,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.351
+    },
+    {
+      "track_id": "4mU5iXHeLgbR94siF7p1sY",
+      "track_name": "Six Feet Under",
+      "track_artist": "The Weeknd",
+      "tempo": 140.035,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.504
+    },
+    {
+      "track_id": "3ppVO2tyWRRznNmONvt7Se",
+      "track_name": "Summers Over Interlude",
+      "track_artist": "Drake",
+      "tempo": 132.036,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.255
+    },
+    {
+      "track_id": "1mnqraQ8oV8MX92rdOFLWW",
+      "track_name": "1 Thing",
+      "track_artist": "Amerie",
+      "tempo": 129.873,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.961
+    },
+    {
+      "track_id": "3E895HtTn6lB40SA0l9EkL",
+      "track_name": "Take Me Away (feat. Syd)",
+      "track_artist": "Daniel Caesar",
+      "tempo": 74.088,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.409
+    },
+    {
+      "track_id": "1RMJOxR6GRPsBHL8qeC2ux",
+      "track_name": "Best Part (feat. H.E.R.)",
+      "track_artist": "Daniel Caesar",
+      "tempo": 75.24,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.364
+    },
+    {
+      "track_id": "1FJrsh1NbV9eRw5JQt3M4e",
+      "track_name": "Twenty Eight",
+      "track_artist": "The Weeknd",
+      "tempo": 129.996,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.633
+    },
+    {
+      "track_id": "0AoLBS2mpSzLBWu3ihILQa",
+      "track_name": "Drunk in Love",
+      "track_artist": "XO",
+      "tempo": 140.189,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.446
+    },
+    {
+      "track_id": "1oGdVdYjeQvojGKDddxLQQ",
+      "track_name": "True Colors",
+      "track_artist": "The Weeknd",
+      "tempo": 76.669,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.424
+    },
+    {
+      "track_id": "7y6c07pgjZvtHI9kuMVqk1",
+      "track_name": "Get It Together",
+      "track_artist": "Drake",
+      "tempo": 123.011,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.721
+    },
+    {
+      "track_id": "6sMUytnb1ZwIZxO4tDqx5B",
+      "track_name": "Again",
+      "track_artist": "John Legend",
+      "tempo": 172.616,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.313
+    },
+    {
+      "track_id": "4rv1ww0dUwFZcDVPqhcOcX",
+      "track_name": "Try Me",
+      "track_artist": "The Weeknd",
+      "tempo": 91.673,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.672
+    }
+  ]
+}

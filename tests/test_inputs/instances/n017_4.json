@@ -1,0 +1,183 @@
+{
+  "name": "n017_4",
+  "set": "main",
+  "n": 17,
+  "seed": 24000174,
+  "playlist_id": "5CTzufLc0f6MufjKYrIaoO",
+  "playlist_name": "EDM House & Dance",
+  "playlist_genre": "edm",
+  "playlist_songs": 60,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5xv5YlwHeveuhd31bT21cN",
+      "track_name": "Make It To Heaven (with Raye) - Rework",
+      "track_artist": "David Guetta",
+      "tempo": 120.12,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.62
+    },
+    {
+      "track_id": "499kFE5yNFDRMrhKz96Vct",
+      "track_name": "Maldad",
+      "track_artist": "Steve Aoki",
+      "tempo": 104.863,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.808
+    },
+    {
+      "track_id": "6lvR6okoM2C4XvWciLt8fr",
+      "track_name": "Not The One",
+      "track_artist": "Cuebrick",
+      "tempo": 127.862,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.874
+    },
+    {
+      "track_id": "5re7vx6PQkhtI75uJpzsqn",
+      "track_name": "Love On Me",
+      "track_artist": "Noize Generation",
+      "tempo": 120.006,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.687
+    },
+    {
+      "track_id": "1hUmqRBZpseNjByPAEW6AJ",
+      "track_name": "The G.O.A.T.",
+      "track_artist": "Oliver Heldens",
+      "tempo": 125.975,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.918
+    },
+    {
+      "track_id": "6NydsCI8SeWONQQURZ4NRW",
+      "track_name": "For Your Love",
+      "track_artist": "Khapter Two",
+      "tempo": 109.891,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.601
+    },
+    {
+      "track_id": "0EdgK7ASb4kfRkW8pVMN02",
+      "track_name": "2 Hearts (feat. Gia Koka)",
+      "track_artist": "Sam Feldt",
+      "tempo": 116.524,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.754
+    },
+    {
+      "track_id": "4AkCyd9Nlbt8JprQq9V6o2",
+      "track_name": "All Comes Back To You",
+      "track_artist": "R3HAB",
+      "tempo": 128.02,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.763
+    },
+    {
+      "track_id": "1FG7QNYVJz1x50D8AzOVQt",
+      "track_name": "Congratulations",
+      "track_artist": "Don Diablo",
+      "tempo": 120.083,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.8
+    },
+    {
+      "track_id": "40vCMTDaDwwpf7DyBlmgEj",
+      "track_name": "Menage A Trois",
+      "track_artist": "LIZOT",
+      "tempo": 123.941,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.896
+    },
+    {
+      "track_id": "4QLmoDYp0RQ3lTHbAVAuyZ",
+      "track_name": "Mine [Le Boeuf Remix]",
+      "track_artist": "Mark Mendy",
+      "tempo": 115.962,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.787
+    },
+    {
+      "track_id": "7pWK1kMgHy5lNNiIfuRbkP",
+      "track_name": "Used To Love (with Dean Lewis)",
+      "track_artist": "Martin Garrix",
+      "tempo": 118.97,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.693
+    },
+    {
+      "track_id": "3hbqfLW3FRFV5CQqdwNtoH",
+      "track_name": "Think Before You Talk",
+      "track_artist": "Chad Cooper",
+      "tempo": 105.041,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.614
+    },
+    {
+      "track_id": "1ICPREUY4yMNeFEgbNh7D5",
+      "track_name": "Make You Mine (feat. Moa Lisa)",
+      "track_artist": "Mike Williams",
+      "tempo": 126.004,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.781
+    },
+    {
+      "track_id": "4BYwlYwqLtThvKdKmveJ6U",
+      "track_name": "As Long As You Love Me (feat. Emelie Cyréus)",
+      "track_artist": "Chad Cooper",
+      "tempo": 109.958,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.747
+    },
+    {
+      "track_id": "4fwo6czG5nvOQMzhOto1ya",
+      "track_name": "Lonely (with Jonas Brothers)",
+      "track_artist": "Diplo",
+      "tempo": 98.047,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.717
+    },
+    {
+      "track_id": "5scxjvcdozadBoRRN0UMaM",
+      "track_name": "White Mercedes - EDX's Miami Sunset Remix",
+      "track_artist": "Charli XCX",
+      "tempo": 124.008,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.773
+    }
+  ]
+}

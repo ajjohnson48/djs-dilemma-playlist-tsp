@@ -1,0 +1,613 @@
+{
+  "name": "n060_4",
+  "set": "main",
+  "n": 60,
+  "seed": 24000604,
+  "playlist_id": "0cvVad4XizGbOS0vlwZYS5",
+  "playlist_name": "EDM - pop remixes",
+  "playlist_genre": "edm",
+  "playlist_songs": 98,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4GMMwFXKjtBeTo8VwhkmEw",
+      "track_name": "Kiss It Better - R3hab Remix",
+      "track_artist": "Rihanna",
+      "tempo": 102.0,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.738
+    },
+    {
+      "track_id": "6c2nLvohQqC63ntHzvWtqL",
+      "track_name": "Into You - 3LAU Remix",
+      "track_artist": "Ariana Grande",
+      "tempo": 126.249,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.803
+    },
+    {
+      "track_id": "1mzGywacjpeik00PVLBPpF",
+      "track_name": "All of Me (Tiësto's Birthday Treatment Remix) - Radio Edit",
+      "track_artist": "John Legend",
+      "tempo": 127.986,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.72
+    },
+    {
+      "track_id": "62luj74AgGkT6sKGqTckdU",
+      "track_name": "Catch & Release (Alex Adair Remix)",
+      "track_artist": "Matt Simons",
+      "tempo": 115.991,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.703
+    },
+    {
+      "track_id": "5vDl10sh5HSvwVFenagOV1",
+      "track_name": "The Illest - Kronic Remix",
+      "track_artist": "Far East Movement",
+      "tempo": 130.037,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.876
+    },
+    {
+      "track_id": "4bFmYoDdKT3HqSroMmRbGV",
+      "track_name": "Photograph - Felix Jaehn Remix",
+      "track_artist": "Ed Sheeran",
+      "tempo": 120.004,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.697
+    },
+    {
+      "track_id": "720IIHD0NvNfDURgWSB3rP",
+      "track_name": "Say You Won't Let Go - Luca Schreiner Remix",
+      "track_artist": "James Arthur",
+      "tempo": 105.002,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.809
+    },
+    {
+      "track_id": "5pOCxpmhVPYmJqny2LWsDT",
+      "track_name": "Scared To Be Lonely - DubVision Remix",
+      "track_artist": "Martin Garrix",
+      "tempo": 127.067,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.844
+    },
+    {
+      "track_id": "6nBISCOZVQXAWdFIek2QXS",
+      "track_name": "Stranger - Blanke Remix",
+      "track_artist": "Peking Duk",
+      "tempo": 105.007,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.863
+    },
+    {
+      "track_id": "4mEPquRcjE0gTFoylj2b5v",
+      "track_name": "Stitches - Seeb Remix",
+      "track_artist": "Shawn Mendes",
+      "tempo": 102.147,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.722
+    },
+    {
+      "track_id": "1KtU0WCq472KzqCXgMOxkS",
+      "track_name": "That's What I Like - Alan Walker Remix",
+      "track_artist": "Bruno Mars",
+      "tempo": 134.056,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.896
+    },
+    {
+      "track_id": "6CSoHvIEGzlS4hl8hzB9L7",
+      "track_name": "It's Gotta Be You - Toby Green Remix",
+      "track_artist": "Isaiah",
+      "tempo": 102.017,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.827
+    },
+    {
+      "track_id": "7mc4No8g5eoAk7uuloLEgs",
+      "track_name": "La La La - Kaos Remix",
+      "track_artist": "Naughty Boy",
+      "tempo": 145.054,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.814
+    },
+    {
+      "track_id": "1qoHlIpgGxtmYsYdyiySiL",
+      "track_name": "Often - Kygo Remix",
+      "track_artist": "The Weeknd",
+      "tempo": 80.028,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.498
+    },
+    {
+      "track_id": "38Iwduov8CqeckUz1oKmyC",
+      "track_name": "Fast Car - Club Mix",
+      "track_artist": "Jonas Blue",
+      "tempo": 124.059,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.788
+    },
+    {
+      "track_id": "5YncMl3WSmzvwkiIU2K8cl",
+      "track_name": "Symphony (feat. Zara Larsson) - R3hab Remix",
+      "track_artist": "Clean Bandit",
+      "tempo": 141.925,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.826
+    },
+    {
+      "track_id": "0jTFKCb21Yd4UMV5Xk9EUz",
+      "track_name": "Something Just Like This - R3hab Remix",
+      "track_artist": "The Chainsmokers",
+      "tempo": 102.019,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.585
+    },
+    {
+      "track_id": "6cd2WUJwbFgRz9gV8c93fu",
+      "track_name": "Maps - Rumba Whoa Remix",
+      "track_artist": "Maroon 5",
+      "tempo": 128.046,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.8
+    },
+    {
+      "track_id": "4jmfX9D0GoHnkSGDwPN7HB",
+      "track_name": "The Hills - RL Grime Remix",
+      "track_artist": "The Weeknd",
+      "tempo": 139.976,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.904
+    },
+    {
+      "track_id": "1HR4WnFOfmKR0Xk5bT3vGM",
+      "track_name": "Should’ve Been Us - Lost Kings Remix",
+      "track_artist": "Tori Kelly",
+      "tempo": 110.031,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.902
+    },
+    {
+      "track_id": "5WOLZP8KrXiupBjG1SSN5U",
+      "track_name": "Love Me Now - Dave Audé Remix Radio Edit",
+      "track_artist": "John Legend",
+      "tempo": 124.973,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.841
+    },
+    {
+      "track_id": "7Drho95MhTBx5JRbk7ykVs",
+      "track_name": "California King Bed - Bassjackers Radio",
+      "track_artist": "Rihanna",
+      "tempo": 127.986,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.821
+    },
+    {
+      "track_id": "0pdeEwJuUMcBfmoeAMktcf",
+      "track_name": "My Way - Tiësto Remix",
+      "track_artist": "Calvin Harris",
+      "tempo": 125.976,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.867
+    },
+    {
+      "track_id": "6nlXWOyoCPLXXWaklOyQcb",
+      "track_name": "Issues - Alan Walker Remix",
+      "track_artist": "Julia Michaels",
+      "tempo": 112.468,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.765
+    },
+    {
+      "track_id": "04o1cc3SZKXhAGFugDUHMx",
+      "track_name": "Ocean Drive - Michael Calfan Remix",
+      "track_artist": "Duke Dumont",
+      "tempo": 122.984,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.698
+    },
+    {
+      "track_id": "7vfWgVGiLgnGbInU5lvSQg",
+      "track_name": "I Took A Pill In Ibiza - Seeb Remix",
+      "track_artist": "Mike Posner",
+      "tempo": 102.013,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.79
+    },
+    {
+      "track_id": "3UfDcJGcGthaVIyBMvydQx",
+      "track_name": "Use Somebody (Classic Bonus Track) - Armin van Buuren Rework",
+      "track_artist": "Laura Jansen",
+      "tempo": 135.99,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.838
+    },
+    {
+      "track_id": "7wq03S8As2bkB6dSnXd63j",
+      "track_name": "Needed Me - R3hab Remix",
+      "track_artist": "Rihanna",
+      "tempo": 99.987,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.683
+    },
+    {
+      "track_id": "28Wu2b54s7TPn0o8xSteeQ",
+      "track_name": "Kill Em With Kindness - Felix Cartal Remix",
+      "track_artist": "Selena Gomez",
+      "tempo": 121.97,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.774
+    },
+    {
+      "track_id": "4z28iMiVbMlWYZhngR88vW",
+      "track_name": "I Will Never Let You Down - R3hab Remix",
+      "track_artist": "Rita Ora",
+      "tempo": 127.994,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.746
+    },
+    {
+      "track_id": "2TA9nZUGyYjR3Fd0CrPFot",
+      "track_name": "We Don't Talk Anymore - Junge Junge Remix",
+      "track_artist": "Charlie Puth",
+      "tempo": 118.005,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.523
+    },
+    {
+      "track_id": "0GGVNLSXv3uaN0GrXvDsOC",
+      "track_name": "Shed a Light - Acoustic Version",
+      "track_artist": "Robin Schulz",
+      "tempo": 121.763,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.601
+    },
+    {
+      "track_id": "1X4l0BRQfy7K3VkUATgwro",
+      "track_name": "Summer - R3hab & Ummet Ozcan Remix",
+      "track_artist": "Calvin Harris",
+      "tempo": 128.008,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.918
+    },
+    {
+      "track_id": "5Xl8hwINbHKEYBHIU0WL1i",
+      "track_name": "Unforgettable (feat. Swae Lee) - Major Lazer Remix",
+      "track_artist": "French Montana",
+      "tempo": 99.972,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.676
+    },
+    {
+      "track_id": "7aLWpKQuCPpoI6Or8WJnzd",
+      "track_name": "Get Closer",
+      "track_artist": "Clairmont",
+      "tempo": 123.532,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.553
+    },
+    {
+      "track_id": "0Ew1kz7hJjOTpH5IAwLcSU",
+      "track_name": "Until You Were Gone - Reez Remix",
+      "track_artist": "The Chainsmokers",
+      "tempo": 128.021,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.733
+    },
+    {
+      "track_id": "62V2Wdw9YsFRXYy3SR4Gtp",
+      "track_name": "Scars To Your Beautiful - NOTD Remix",
+      "track_artist": "Alessia Cara",
+      "tempo": 101.992,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.826
+    },
+    {
+      "track_id": "1YXsDvZqz5dGdC1cngX0Nf",
+      "track_name": "Let Me Love You - Zedd Remix",
+      "track_artist": "DJ Snake",
+      "tempo": 117.044,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.857
+    },
+    {
+      "track_id": "4Sdp10fc5XgHxL1VaiMVYN",
+      "track_name": "Inside Out - DubVision Remix",
+      "track_artist": "The Chainsmokers",
+      "tempo": 125.993,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.799
+    },
+    {
+      "track_id": "5oiCAaTXWuvRRKJwOfHev1",
+      "track_name": "Working For It - Nomero Remix",
+      "track_artist": "ZHU",
+      "tempo": 99.987,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.581
+    },
+    {
+      "track_id": "7azHpw0rPAouWya981SjGY",
+      "track_name": "I Bet - R3hab Remix",
+      "track_artist": "Ciara",
+      "tempo": 127.904,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.655
+    },
+    {
+      "track_id": "22SXyL6pUjwIvGWvgGjLov",
+      "track_name": "Can't Feel My Face - Martin Garrix Remix",
+      "track_artist": "The Weeknd",
+      "tempo": 128.009,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.722
+    },
+    {
+      "track_id": "73TU1voolT9RHWGLOHyM0J",
+      "track_name": "Titanium (feat. Sia) - Alesso Remix",
+      "track_artist": "David Guetta",
+      "tempo": 125.981,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.652
+    },
+    {
+      "track_id": "2mQ7KmAI8gFLH3baaDXc6o",
+      "track_name": "How Deep Is Your Love - DJ Snake Remix",
+      "track_artist": "Calvin Harris",
+      "tempo": 149.93,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.903
+    },
+    {
+      "track_id": "0ZdJ0MBlyrwvuLNtv3cbKM",
+      "track_name": "Blame (feat. John Newman) - R3HAB Club Remix",
+      "track_artist": "Calvin Harris",
+      "tempo": 127.995,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.858
+    },
+    {
+      "track_id": "54CO2VulHs86lUBCnuuGZc",
+      "track_name": "False Alarm - Justice Skolnik Remix",
+      "track_artist": "Matoma",
+      "tempo": 103.067,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.56
+    },
+    {
+      "track_id": "3Ibuw6J8n0axsBfX8zMqSr",
+      "track_name": "Are You with Me - Dash Berlin Radio Edit",
+      "track_artist": "Lost Frequencies",
+      "tempo": 128.053,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.757
+    },
+    {
+      "track_id": "0WchT001t5zRk7u9YYNzhQ",
+      "track_name": "Love Yourself - Will Prime Remix",
+      "track_artist": "Will Prime",
+      "tempo": 128.037,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.64
+    },
+    {
+      "track_id": "0PwPkm93L2dbWWmboTVwpq",
+      "track_name": "Treat You Better - Ashworth Remix",
+      "track_artist": "Shawn Mendes",
+      "tempo": 92.919,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.627
+    },
+    {
+      "track_id": "09yLdUZdymzX8iocIUxem5",
+      "track_name": "Side To Side - Slushii Remix",
+      "track_artist": "Ariana Grande",
+      "tempo": 150.066,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.867
+    },
+    {
+      "track_id": "4129VnB82LrGkZBDsrijKd",
+      "track_name": "Alive - Hardwell Remix",
+      "track_artist": "Krewella",
+      "tempo": 127.986,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.864
+    },
+    {
+      "track_id": "4ReKC7WcYUHpPtXLqC7u0F",
+      "track_name": "I Really Like You - Blasterjaxx Remix",
+      "track_artist": "Carly Rae Jepsen",
+      "tempo": 128.007,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.773
+    },
+    {
+      "track_id": "0gahmokctHhYjyR3ZUGr7L",
+      "track_name": "Final Song - Diplo & Jauz Remix",
+      "track_artist": "MØ",
+      "tempo": 126.012,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.843
+    },
+    {
+      "track_id": "5rUJMReNdG8ppsTdBusoBO",
+      "track_name": "Lay It All on Me - Robin Schulz Extended Remix",
+      "track_artist": "Rudimental",
+      "tempo": 121.994,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.654
+    },
+    {
+      "track_id": "06o6dZ9ekqfEvQNRePKoZg",
+      "track_name": "i hate u, i love u (feat. olivia o'brien) - Deepend Remix",
+      "track_artist": "gnash",
+      "tempo": 99.996,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.471
+    },
+    {
+      "track_id": "2fzly0v7ndY7NydVFBE2E0",
+      "track_name": "All Hands On Deck - Giraffage Remix",
+      "track_artist": "Tinashe",
+      "tempo": 113.997,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.592
+    },
+    {
+      "track_id": "1Fg46JadAkJ9ugw7mSBUSN",
+      "track_name": "Swalla (feat. Nicki Minaj and Ty Dolla $ign) - After Dark Remix",
+      "track_artist": "Jason Derulo",
+      "tempo": 78.78,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.668
+    },
+    {
+      "track_id": "6gXTlkZQjtNo5j3Kp86H4G",
+      "track_name": "I Would Like - R3hab Remix",
+      "track_artist": "Zara Larsson",
+      "tempo": 139.94,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.763
+    },
+    {
+      "track_id": "560bmVbJ73hE75bunZ8SNa",
+      "track_name": "Stay The Night - Tiesto's Club Life Remix",
+      "track_artist": "Zedd",
+      "tempo": 128.0,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.835
+    },
+    {
+      "track_id": "3cg2Hduob1KxRe4N56rhuc",
+      "track_name": "Young And Beautiful [Lana Del Rey vs. Cedric Gervais] - Cedric Gervais Remix Radio Edit",
+      "track_artist": "Lana Del Rey",
+      "tempo": 125.985,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.874
+    }
+  ]
+}

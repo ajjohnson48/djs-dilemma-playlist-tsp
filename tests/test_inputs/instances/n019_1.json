@@ -1,0 +1,203 @@
+{
+  "name": "n019_1",
+  "set": "main",
+  "n": 19,
+  "seed": 24000191,
+  "playlist_id": "7bdhfXlbfml9CuNn5c7372",
+  "playlist_name": "Kenny B's Ultimate New Jack Swing Mix",
+  "playlist_genre": "r&b",
+  "playlist_songs": 58,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5pvpnY3itSyRA3oZER5fJz",
+      "track_name": "Body Reader",
+      "track_artist": "Whistle",
+      "tempo": 107.11,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.566
+    },
+    {
+      "track_id": "7K6th4aUMwWWqu3WfqgCrT",
+      "track_name": "Geesed",
+      "track_artist": "Whistle",
+      "tempo": 107.145,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.497
+    },
+    {
+      "track_id": "1fYDO47fgeLO85sXY8GZsO",
+      "track_name": "Talent (You Got It All)",
+      "track_artist": "Whistle",
+      "tempo": 208.057,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.649
+    },
+    {
+      "track_id": "4cperyKfUBl5qwObuPvDdL",
+      "track_name": "My Girly - Radio Edit Version",
+      "track_artist": "Ready For The World",
+      "tempo": 105.251,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.539
+    },
+    {
+      "track_id": "6wYuWHJjTK6IWa1sRkhVNO",
+      "track_name": "Poet With Soul - Extended",
+      "track_artist": "Def Jef",
+      "tempo": 117.893,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.898
+    },
+    {
+      "track_id": "5XsYwCgd9jteFDpWx57xSP",
+      "track_name": "All I Want",
+      "track_artist": "Father MC",
+      "tempo": 99.041,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.678
+    },
+    {
+      "track_id": "79qWg1ZfVYvMm85ukY2yYp",
+      "track_name": "Hittin Skinz",
+      "track_artist": "Big Bub",
+      "tempo": 109.399,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.501
+    },
+    {
+      "track_id": "0KUJ1RLzab3hAB1ttlnSga",
+      "track_name": "Gotta Love",
+      "track_artist": "Jodeci",
+      "tempo": 116.858,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.737
+    },
+    {
+      "track_id": "7qAKV6euO2SCtHsECxuUMM",
+      "track_name": "Are You Ready to Be Loved?",
+      "track_artist": "The Deele",
+      "tempo": 107.886,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.894
+    },
+    {
+      "track_id": "0DpVOA3h2uSixj1TrXXfSh",
+      "track_name": "Give It Here",
+      "track_artist": "Def Jef",
+      "tempo": 105.935,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.729
+    },
+    {
+      "track_id": "1pCOmSyhfCTFm6vdoeD4JD",
+      "track_name": "Darlin', Darlin'",
+      "track_artist": "Ready For The World",
+      "tempo": 124.323,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.523
+    },
+    {
+      "track_id": "3D6xxbFiyPRduSUowHbjSP",
+      "track_name": "Something In Common",
+      "track_artist": "Whitney Houston",
+      "tempo": 105.061,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.746
+    },
+    {
+      "track_id": "0SFuVATbW5GFfjeXCNXNIz",
+      "track_name": "On The Real Tip",
+      "track_artist": "Def Jef",
+      "tempo": 102.885,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.904
+    },
+    {
+      "track_id": "21W4fTAvuY2FiceLdkUGqM",
+      "track_name": "Don't Remind Me",
+      "track_artist": "Damian Dame",
+      "tempo": 114.114,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.913
+    },
+    {
+      "track_id": "4bbqwN4wm3bOHsCyXPR2XD",
+      "track_name": "My Phone",
+      "track_artist": "Jodeci",
+      "tempo": 111.977,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.797
+    },
+    {
+      "track_id": "74D3tZI3Cd9PCx3BGZG1vo",
+      "track_name": "Teddy's Jam",
+      "track_artist": "Guy",
+      "tempo": 104.584,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.762
+    },
+    {
+      "track_id": "2CK1sr6n7aH5tWQck0aN06",
+      "track_name": "What Makes You Feel That Way About Me",
+      "track_artist": "Z'looke",
+      "tempo": 106.933,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.79
+    },
+    {
+      "track_id": "6sN4h48sAl1MKdrXAnRG1j",
+      "track_name": "Do Me Right",
+      "track_artist": "Guy",
+      "tempo": 105.963,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.738
+    },
+    {
+      "track_id": "4FpBrK6IIjQGP0VAjy4ZdM",
+      "track_name": "Whack It On Me",
+      "track_artist": "Damian Dame",
+      "tempo": 100.097,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.77
+    }
+  ]
+}

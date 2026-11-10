@@ -1,0 +1,243 @@
+{
+  "name": "n023_4",
+  "set": "main",
+  "n": 23,
+  "seed": 24000234,
+  "playlist_id": "4zNayWuATXCAA9gaXvnFnq",
+  "playlist_name": "Japanese Funk/Soul/NEO/Jazz/Acid",
+  "playlist_genre": "r&b",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0kiVSrhKLaeij026mcoqXE",
+      "track_name": "ESCAPE",
+      "track_artist": "So Arakawa",
+      "tempo": 119.999,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.739
+    },
+    {
+      "track_id": "63hpwQ6bWNxQ0YWTUaGtha",
+      "track_name": "Shimasyou! (Do It!)",
+      "track_artist": "Night Tempo",
+      "tempo": 129.971,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.814
+    },
+    {
+      "track_id": "2EWg5vyWthxFUFRtcwpnpo",
+      "track_name": "Magic",
+      "track_artist": "Yung Bae",
+      "tempo": 118.198,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.912
+    },
+    {
+      "track_id": "2nMjfJtl5Tj5F9vzuHhqOl",
+      "track_name": "Crystal Night",
+      "track_artist": "1986 Omega Tribe",
+      "tempo": 122.981,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.607
+    },
+    {
+      "track_id": "6AzSMF56Bce1YCaizQpzWH",
+      "track_name": "ラビリンス - Album Mix",
+      "track_artist": "Mondo Grosso",
+      "tempo": 121.967,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.807
+    },
+    {
+      "track_id": "5ZJSYBtS2P2NmFpYqJnDNU",
+      "track_name": "Reversible Love",
+      "track_artist": "Night Tempo",
+      "tempo": 124.071,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.973
+    },
+    {
+      "track_id": "5PNbUaIYAbm7clBZeU7oeQ",
+      "track_name": "Misty Night Cruising",
+      "track_artist": "オメガトライブ",
+      "tempo": 146.523,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.971
+    },
+    {
+      "track_id": "5RSpR665UGsu1FFEq1pG8R",
+      "track_name": "I'm in Love",
+      "track_artist": "Tomoko Aran",
+      "tempo": 102.334,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.34
+    },
+    {
+      "track_id": "7EWiAH42N0RMovbIzah6hs",
+      "track_name": "Weekend",
+      "track_artist": "Yukihiro Takahashi",
+      "tempo": 115.095,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.714
+    },
+    {
+      "track_id": "2zh9VJU5HyzDBJIfdTpeOC",
+      "track_name": "Love Me Like You Do",
+      "track_artist": "Night Tempo",
+      "tempo": 120.125,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.914
+    },
+    {
+      "track_id": "1hQZiYDGr6bbLc3ZxsT1CM",
+      "track_name": "TIME",
+      "track_artist": "Mondo Grosso",
+      "tempo": 189.372,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.857
+    },
+    {
+      "track_id": "1a6dXyCu3izFQuW5VUzoYc",
+      "track_name": "シンプル・ラブ",
+      "track_artist": "Junko Ohashi",
+      "tempo": 127.027,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.836
+    },
+    {
+      "track_id": "50RKxAH1u49WI5BI8AlRaw",
+      "track_name": "Samishii Nettaigyo (Bonus Track) - Remastered 2013",
+      "track_artist": "Wink",
+      "tempo": 121.914,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.954
+    },
+    {
+      "track_id": "5BZlA4HSV36XZqnfOQOzyz",
+      "track_name": "Sailor Team",
+      "track_artist": "Macross 82-99",
+      "tempo": 122.006,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.758
+    },
+    {
+      "track_id": "4zFDDTSInTkLg0d0KzxqJj",
+      "track_name": "Selfish High Heels (feat. Macross 82-99 & Harrison)",
+      "track_artist": "Yung Bae",
+      "tempo": 119.996,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.818
+    },
+    {
+      "track_id": "4668NzBeVEmBV175TwDRiL",
+      "track_name": "Starlight Girl",
+      "track_artist": "Night Tempo",
+      "tempo": 110.054,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.754
+    },
+    {
+      "track_id": "0YHTIIZalPKM9WkQUDQ9Oj",
+      "track_name": "I Want Cha Back",
+      "track_artist": "Yung Bae",
+      "tempo": 117.062,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.882
+    },
+    {
+      "track_id": "4RzhIVXS4ID3UkARntYICJ",
+      "track_name": "Fly with Me",
+      "track_artist": "Yung Bae",
+      "tempo": 129.991,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.875
+    },
+    {
+      "track_id": "2jsbLRAHKu0FCZcbySednM",
+      "track_name": "Futari No Natsu Monogatari Never Ending Summer",
+      "track_artist": "オメガトライブ",
+      "tempo": 156.796,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.851
+    },
+    {
+      "track_id": "5itV76hYlBdBeUIMZlkRwE",
+      "track_name": "Perfect Blue",
+      "track_artist": "Macross 82-99",
+      "tempo": 119.043,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.839
+    },
+    {
+      "track_id": "1mfcYIaZ2xiXv9q75sxdnP",
+      "track_name": "I Miss You (feat. Roman)",
+      "track_artist": "Macross 82-99",
+      "tempo": 119.986,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.793
+    },
+    {
+      "track_id": "0zMBgwM8IX7tC0oVSM8hT9",
+      "track_name": "Catch!",
+      "track_artist": "Night Tempo",
+      "tempo": 124.019,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.98
+    },
+    {
+      "track_id": "7ISDHzm0wwyyYTA6oBahNC",
+      "track_name": "Phoenix",
+      "track_artist": "1986 Omega Tribe",
+      "tempo": 114.057,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.621
+    }
+  ]
+}

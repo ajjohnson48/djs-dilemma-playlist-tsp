@@ -1,0 +1,813 @@
+{
+  "name": "n080_1",
+  "set": "main",
+  "n": 80,
+  "seed": 24000801,
+  "playlist_id": "3ykXidKLz1eYPvuGoFlD1e",
+  "playlist_name": "New Jack Swing",
+  "playlist_genre": "r&b",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "3fCqWsYPCPdLteUpeIOeyQ",
+      "track_name": "Let's Wait Awhile",
+      "track_artist": "Janet Jackson",
+      "tempo": 172.683,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.188
+    },
+    {
+      "track_id": "2SPFC3GXog3hBb24Ww9sFV",
+      "track_name": "Stay",
+      "track_artist": "Eternal",
+      "tempo": 98.528,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.727
+    },
+    {
+      "track_id": "63PIgPkDf3rswlU4ZWCYAM",
+      "track_name": "What About Your Friends",
+      "track_artist": "TLC",
+      "tempo": 105.882,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.851
+    },
+    {
+      "track_id": "3k7bjprx1V7geejm7NTUiD",
+      "track_name": "Love Makes Things Happen",
+      "track_artist": "Babyface",
+      "tempo": 150.269,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.57
+    },
+    {
+      "track_id": "0dDifktDnbzmGwliFzI0Ld",
+      "track_name": "Poison",
+      "track_artist": "Bell Biv DeVoe",
+      "tempo": 111.879,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.613
+    },
+    {
+      "track_id": "6yz8tJF1yWkRtDAvjh2SWU",
+      "track_name": "Sensitivity",
+      "track_artist": "Ralph Tresvant",
+      "tempo": 96.955,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.789
+    },
+    {
+      "track_id": "1o2IoGqzWhjyJEmWFCSUTF",
+      "track_name": "When I Think Of You",
+      "track_artist": "Janet Jackson",
+      "tempo": 116.232,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.603
+    },
+    {
+      "track_id": "1acz4dYqwZTZw6TgRBmmf2",
+      "track_name": "Nite and Day",
+      "track_artist": "Al B. Sure!",
+      "tempo": 92.097,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.477
+    },
+    {
+      "track_id": "2W2vmNmTLERMWT9XBxm35E",
+      "track_name": "Diggin' On You",
+      "track_artist": "TLC",
+      "tempo": 80.126,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.631
+    },
+    {
+      "track_id": "2YKnKXUeGERi9yCLTO2C3t",
+      "track_name": "I Need Love",
+      "track_artist": "LL Cool J",
+      "tempo": 88.226,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.279
+    },
+    {
+      "track_id": "6jrp8qBMJO6vhAeYVAsdk9",
+      "track_name": "Cold Hearted",
+      "track_artist": "Paula Abdul",
+      "tempo": 122.38,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.679
+    },
+    {
+      "track_id": "1kPBHRXyXdrtYfUfeRwBko",
+      "track_name": "I Wanna Sex You Up - Single Mix",
+      "track_artist": "Color Me Badd",
+      "tempo": 201.799,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.591
+    },
+    {
+      "track_id": "3sQbsGJ3XJoFw1coscicAa",
+      "track_name": "I Like the Way (The Kissing Game)",
+      "track_artist": "Hi-Five",
+      "tempo": 104.074,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.609
+    },
+    {
+      "track_id": "5qSi2enCOy9spCBQVqsHG0",
+      "track_name": "Heal The World",
+      "track_artist": "Michael Jackson",
+      "tempo": 80.923,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.485
+    },
+    {
+      "track_id": "6D3VGJz4hOCMGrEANXFu2f",
+      "track_name": "How Ya Like Me Now - Longer Version",
+      "track_artist": "Kool Moe Dee",
+      "tempo": 104.204,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.737
+    },
+    {
+      "track_id": "7My9HNyDC5qj7wreU8Yx2u",
+      "track_name": "The Rain",
+      "track_artist": "Oran Juice Jones",
+      "tempo": 109.214,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.969
+    },
+    {
+      "track_id": "0Clwo8t8LxxExXDJ7AqeVg",
+      "track_name": "Lyte as a Rock",
+      "track_artist": "MC Lyte",
+      "tempo": 113.986,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.546
+    },
+    {
+      "track_id": "15dAoYrYVbGB7PiSE45j1Y",
+      "track_name": "Do Me!",
+      "track_artist": "Bell Biv DeVoe",
+      "tempo": 107.808,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.791
+    },
+    {
+      "track_id": "0FPXDopNoeVy2GmE6ZLrv1",
+      "track_name": "Cha Cha Cha",
+      "track_artist": "MC Lyte",
+      "tempo": 91.325,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.889
+    },
+    {
+      "track_id": "0BTGqPIW9acmhhUmENkq5r",
+      "track_name": "If You Love Me",
+      "track_artist": "Brownstone",
+      "tempo": 95.137,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.583
+    },
+    {
+      "track_id": "00GfGwzlSB8DoA0cDP2Eit",
+      "track_name": "Tender Lover",
+      "track_artist": "Babyface",
+      "tempo": 102.459,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.86
+    },
+    {
+      "track_id": "2hSiACXW5Nt0yUxWUsoIpU",
+      "track_name": "Mama Said Knock You Out",
+      "track_artist": "LL Cool J",
+      "tempo": 102.396,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.807
+    },
+    {
+      "track_id": "3xMZoua2UaGidXpQ7sSQu7",
+      "track_name": "Uhh Ahh - Sequel Version",
+      "track_artist": "Boyz II Men",
+      "tempo": 126.091,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.338
+    },
+    {
+      "track_id": "6C1YAAL2KFTlpqfZqVN5LD",
+      "track_name": "State Of The World",
+      "track_artist": "Janet Jackson",
+      "tempo": 112.309,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.836
+    },
+    {
+      "track_id": "0L3BTsSDXfdRlIyvKLUcST",
+      "track_name": "Nasty",
+      "track_artist": "Janet Jackson",
+      "tempo": 103.652,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.873
+    },
+    {
+      "track_id": "1aWV3uY3SIEZVbmv45oFWS",
+      "track_name": "Creep",
+      "track_artist": "TLC",
+      "tempo": 92.94,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.458
+    },
+    {
+      "track_id": "15HUMkMOJm48NL1GQURjM7",
+      "track_name": "Motownphilly - Original Version",
+      "track_artist": "Boyz II Men",
+      "tempo": 114.141,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.849
+    },
+    {
+      "track_id": "05R2lE5g9hnaSmxIrUl3C0",
+      "track_name": "I Adore Mi Amor",
+      "track_artist": "Color Me Badd",
+      "tempo": 91.989,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.476
+    },
+    {
+      "track_id": "4ScNzmyZZId9kGK9iXuqjn",
+      "track_name": "Live and Learn",
+      "track_artist": "Joe Public",
+      "tempo": 106.641,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.891
+    },
+    {
+      "track_id": "4FHThyT81RGEPRW5ZTL00K",
+      "track_name": "Roni",
+      "track_artist": "Bobby Brown",
+      "tempo": 147.297,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.681
+    },
+    {
+      "track_id": "0BEIdPXZsO2pprPwKfTVjy",
+      "track_name": "Rump Shaker",
+      "track_artist": "Wreckx-N-Effect",
+      "tempo": 102.754,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.836
+    },
+    {
+      "track_id": "3HGE6Is63CrKHS9DZ26RIO",
+      "track_name": "Rub You The Right Way",
+      "track_artist": "Johnny Gill",
+      "tempo": 111.871,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.874
+    },
+    {
+      "track_id": "0gl8mWugSfOQqL485CzKAj",
+      "track_name": "Ain't 2 Proud 2 Beg - U.S. 7\" Edit",
+      "track_artist": "TLC",
+      "tempo": 104.855,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.888
+    },
+    {
+      "track_id": "30tkVyBPF2ZGF2oBnaE6cE",
+      "track_name": "Love Will Never Do (Without You)",
+      "track_artist": "Janet Jackson",
+      "tempo": 103.17,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.947
+    },
+    {
+      "track_id": "2BzxBQSZ4KERJvuNpeJatT",
+      "track_name": "Groove Me",
+      "track_artist": "Guy",
+      "tempo": 107.926,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.623
+    },
+    {
+      "track_id": "52yW8YAEwKcUZZVcflq3Fw",
+      "track_name": "Remember The Time",
+      "track_artist": "Michael Jackson",
+      "tempo": 108.002,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.921
+    },
+    {
+      "track_id": "4cRR2gUTOerkUOW5iZpm91",
+      "track_name": "Feels Good",
+      "track_artist": "Tony! Toni! Toné!",
+      "tempo": 117.17,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.852
+    },
+    {
+      "track_id": "3PAYDLeC1RxDIbzi9hZYne",
+      "track_name": "Every Little Step",
+      "track_artist": "Bobby Brown",
+      "tempo": 100.231,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.638
+    },
+    {
+      "track_id": "3R97rNX7JnmshCWBwOSFet",
+      "track_name": "My Lovin' (You're Never Gonna Get It)",
+      "track_artist": "En Vogue",
+      "tempo": 98.055,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.839
+    },
+    {
+      "track_id": "5rIr1MOh4cWwpdln1QqTPS",
+      "track_name": "Here We Go Again! - Radio Edit",
+      "track_artist": "Portrait",
+      "tempo": 106.709,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.745
+    },
+    {
+      "track_id": "7z38bideBRvGAgjXe2SECm",
+      "track_name": "Opposites Attract",
+      "track_artist": "Paula Abdul",
+      "tempo": 117.79,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.842
+    },
+    {
+      "track_id": "2zFqQ0xLiMHOVUuV5zw9Gq",
+      "track_name": "It's No Crime",
+      "track_artist": "Babyface",
+      "tempo": 116.316,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.802
+    },
+    {
+      "track_id": "2Vptb1uGay69Ql4B5NnGok",
+      "track_name": "Heat Of The Moment - Remix",
+      "track_artist": "After 7",
+      "tempo": 100.804,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.852
+    },
+    {
+      "track_id": "5zlwdlqDZ1cIr53ufIGBGh",
+      "track_name": "Jam",
+      "track_artist": "Michael Jackson",
+      "tempo": 116.273,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.96
+    },
+    {
+      "track_id": "21wxCbULEulBXZ4GaGqVNA",
+      "track_name": "Go See the Doctor",
+      "track_artist": "Kool Moe Dee",
+      "tempo": 89.289,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.455
+    },
+    {
+      "track_id": "4htbAEZWr53J08x3dUv00W",
+      "track_name": "Giving Him Something He Can Feel",
+      "track_artist": "En Vogue",
+      "tempo": 203.824,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.298
+    },
+    {
+      "track_id": "0QVCqacAloq7NsnPWhW3Pk",
+      "track_name": "It's So Hard To Say Goodbye To Yesterday - Original Version",
+      "track_artist": "Boyz II Men",
+      "tempo": 132.121,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.0986
+    },
+    {
+      "track_id": "2Iw5Rd1IGACxv2CPUZguiG",
+      "track_name": "I Want Her",
+      "track_artist": "Keith Sweat",
+      "tempo": 107.848,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.467
+    },
+    {
+      "track_id": "6Wgy62vZBMu9dkcSl7Ib78",
+      "track_name": "If It Isn't Love - Single Version",
+      "track_artist": "New Edition",
+      "tempo": 97.503,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.96
+    },
+    {
+      "track_id": "71EHOyEOhNx1SzTebRRyng",
+      "track_name": "Weak",
+      "track_artist": "SWV",
+      "tempo": 127.661,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.533
+    },
+    {
+      "track_id": "4fqNDb0QJ7j7xln6IvJFdz",
+      "track_name": "Now That We Found Love",
+      "track_artist": "Heavy D & The Boyz",
+      "tempo": 119.96,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.897
+    },
+    {
+      "track_id": "2bWcKoMFFIHYiFLXOMIDSm",
+      "track_name": "Merry Go Round",
+      "track_artist": "Keith Sweat",
+      "tempo": 131.829,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.55
+    },
+    {
+      "track_id": "5EBWCGlCn65HM8Hglrc5V1",
+      "track_name": "Come Back To Me",
+      "track_artist": "Janet Jackson",
+      "tempo": 77.906,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.396
+    },
+    {
+      "track_id": "1XAHwJPBNIBoLfQz81DiNl",
+      "track_name": "I Love Your Smile",
+      "track_artist": "Shanice",
+      "tempo": 187.974,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.824
+    },
+    {
+      "track_id": "3iI6xZkQSWGjWx5phFVLn2",
+      "track_name": "Make You Sweat",
+      "track_artist": "Keith Sweat",
+      "tempo": 104.968,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.805
+    },
+    {
+      "track_id": "062mh4qAZyDV9dIQK70iu0",
+      "track_name": "Miss You Much",
+      "track_artist": "Janet Jackson",
+      "tempo": 115.184,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.973
+    },
+    {
+      "track_id": "57ysLbmFhxX9WL9e5QTAmz",
+      "track_name": "The Way That You Love Me",
+      "track_artist": "Paula Abdul",
+      "tempo": 119.969,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.852
+    },
+    {
+      "track_id": "0K4qBG4ySviff81dZ0VdYU",
+      "track_name": "End Of The Road",
+      "track_artist": "Boyz II Men",
+      "tempo": 74.845,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.428
+    },
+    {
+      "track_id": "2BDRHFw5170t2kRHD3uEMU",
+      "track_name": "I Wanna Love You",
+      "track_artist": "Jade",
+      "tempo": 200.306,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.707
+    },
+    {
+      "track_id": "1eDCizNe4EQMj7okkjIeXo",
+      "track_name": "Romantic",
+      "track_artist": "Karyn White",
+      "tempo": 110.264,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.941
+    },
+    {
+      "track_id": "78fii1y8vrGtn5YtHEnpaN",
+      "track_name": "Ready Or Not",
+      "track_artist": "After 7",
+      "tempo": 141.691,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.737
+    },
+    {
+      "track_id": "356O2p4JCGVcsxSI0LBWiP",
+      "track_name": "Mr. Telephone Man",
+      "track_artist": "New Edition",
+      "tempo": 94.126,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.655
+    },
+    {
+      "track_id": "1TtJkmAW9Rc55iVOPgZ33z",
+      "track_name": "The Way You Love Me",
+      "track_artist": "Karyn White",
+      "tempo": 105.072,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.785
+    },
+    {
+      "track_id": "5xl5582IihbEZAnfj0xyso",
+      "track_name": "Straight Up",
+      "track_artist": "Paula Abdul",
+      "tempo": 95.862,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.826
+    },
+    {
+      "track_id": "10L4K7607BSC5aq8lc2leC",
+      "track_name": "Black Or White",
+      "track_artist": "Michael Jackson",
+      "tempo": 115.029,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.9
+    },
+    {
+      "track_id": "1vvfDEK6OeGQrYwQF9bVSO",
+      "track_name": "Cool It Now - Single Version",
+      "track_artist": "New Edition",
+      "tempo": 116.469,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.764
+    },
+    {
+      "track_id": "4wZzdnhpV0cjSlfh3fZvhp",
+      "track_name": "Is It Good To You",
+      "track_artist": "Teddy Riley",
+      "tempo": 107.709,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.81
+    },
+    {
+      "track_id": "2tMkYJbCdaL8p9NDTU3ISu",
+      "track_name": "Control",
+      "track_artist": "Janet Jackson",
+      "tempo": 120.397,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.755
+    },
+    {
+      "track_id": "7tsRp7QKUBp6hc9bth0h7x",
+      "track_name": "Don't Walk Away",
+      "track_artist": "Jade",
+      "tempo": 102.979,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.915
+    },
+    {
+      "track_id": "6qspW4YKycviDFjHBOaqUY",
+      "track_name": "Waterfalls",
+      "track_artist": "TLC",
+      "tempo": 171.798,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.505
+    },
+    {
+      "track_id": "39SBJ11H2SKe3Jx3vO3pON",
+      "track_name": "Don't Be Cruel",
+      "track_artist": "Bobby Brown",
+      "tempo": 102.824,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.662
+    },
+    {
+      "track_id": "7ySbfLwdCwl1EM0zNCJZ38",
+      "track_name": "One Sweet Day",
+      "track_artist": "Mariah Carey",
+      "tempo": 128.228,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.495
+    },
+    {
+      "track_id": "4XmsMIMjvDIFEjeY3ycMzW",
+      "track_name": "All 4 Love",
+      "track_artist": "Color Me Badd",
+      "tempo": 106.389,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.75
+    },
+    {
+      "track_id": "04VArZKHm1xesMxqnsutDY",
+      "track_name": "I'm Dreamin'",
+      "track_artist": "Christopher Williams",
+      "tempo": 110.133,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.745
+    },
+    {
+      "track_id": "0rEFyT5IzHweiULf6QZXmz",
+      "track_name": "Tender Love",
+      "track_artist": "Force M.D.'s",
+      "tempo": 142.631,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.336
+    },
+    {
+      "track_id": "7bPu9dgSyx0lTFm4iecxI2",
+      "track_name": "Alright",
+      "track_artist": "Janet Jackson",
+      "tempo": 111.722,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.881
+    },
+    {
+      "track_id": "0Ow2s49u3akTmiLDmb1GU0",
+      "track_name": "Rock Wit'cha",
+      "track_artist": "Bobby Brown",
+      "tempo": 77.837,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.544
+    },
+    {
+      "track_id": "7ujhMvJuLNkmm0hnhlNyv9",
+      "track_name": "Teddy's Jam",
+      "track_artist": "Guy",
+      "tempo": 104.592,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.926
+    },
+    {
+      "track_id": "5DHAUZAwwVxcaUnPeSth5I",
+      "track_name": "Two Occasions",
+      "track_artist": "The Deele",
+      "tempo": 170.038,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.706
+    },
+    {
+      "track_id": "55hCApSPesst6S7XmsBkJH",
+      "track_name": "The Pleasure Principle",
+      "track_artist": "Janet Jackson",
+      "tempo": 116.845,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.685
+    }
+  ]
+}

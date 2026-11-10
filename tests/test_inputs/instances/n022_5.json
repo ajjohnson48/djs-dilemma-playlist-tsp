@@ -1,0 +1,233 @@
+{
+  "name": "n022_5",
+  "set": "main",
+  "n": 22,
+  "seed": 24000225,
+  "playlist_id": "6RLvj5OnEuPzI1P02KwnzK",
+  "playlist_name": "New Jack City",
+  "playlist_genre": "r&b",
+  "playlist_songs": 56,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "2EI8uljBPaI23VUr2tv4eS",
+      "track_name": "Jam",
+      "track_artist": "Michael Jackson",
+      "tempo": 116.273,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.96
+    },
+    {
+      "track_id": "7k5lLjCSnyUB4S1LRvD3I4",
+      "track_name": "Here We Go Again! - Extended",
+      "track_artist": "Portrait",
+      "tempo": 104.883,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.679
+    },
+    {
+      "track_id": "6jL1SnyXcXiKOmw4M2RnmT",
+      "track_name": "Around The Way Girl",
+      "track_artist": "LL Cool J",
+      "tempo": 202.134,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.445
+    },
+    {
+      "track_id": "058LC5qOG4VDaa4scqYc6v",
+      "track_name": "Motownphilly",
+      "track_artist": "Boyz II Men",
+      "tempo": 114.173,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.942
+    },
+    {
+      "track_id": "0u4kWPHGLCnNhV1OlDxvpD",
+      "track_name": "Rub You The Right Way - J.G. Classic",
+      "track_artist": "Johnny Gill",
+      "tempo": 111.599,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.961
+    },
+    {
+      "track_id": "6Ct0xRDiianggXtNh1kWez",
+      "track_name": "Wanna Get With U",
+      "track_artist": "Guy",
+      "tempo": 110.087,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.718
+    },
+    {
+      "track_id": "0XPZzPRsYxxsVQCQYb6IEH",
+      "track_name": "Motownphilly - 12\" Dub",
+      "track_artist": "Boyz II Men",
+      "tempo": 113.728,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.91
+    },
+    {
+      "track_id": "4WxQGUmWBRNovxlF2g8Xdv",
+      "track_name": "The Humpty Dance",
+      "track_artist": "Digital Underground",
+      "tempo": 103.508,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.693
+    },
+    {
+      "track_id": "0nNgYDUY4zx9KJAM6ZkPAs",
+      "track_name": "That's The Way Love Is",
+      "track_artist": "Bobby Brown",
+      "tempo": 108.353,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.886
+    },
+    {
+      "track_id": "16ko8IV4T1jta7o77evpKO",
+      "track_name": "Dope! (aka: She's Dope!)",
+      "track_artist": "Bell Biv DeVoe",
+      "tempo": 108.296,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.785
+    },
+    {
+      "track_id": "6K0Cw5dXlVy20zQFpA8vUm",
+      "track_name": "New Jack Swing",
+      "track_artist": "Wreckx-N-Effect",
+      "tempo": 106.954,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.692
+    },
+    {
+      "track_id": "1Ps0eZFXGX8qLxSj3vQPfD",
+      "track_name": "I Like Your Style",
+      "track_artist": "Bubba",
+      "tempo": 105.327,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.635
+    },
+    {
+      "track_id": "0t414ewhjcIiuPVF3QECz2",
+      "track_name": "If",
+      "track_artist": "Janet Jackson",
+      "tempo": 105.575,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.976
+    },
+    {
+      "track_id": "1VvsWao3Tx3QjkWgr6sTaO",
+      "track_name": "Fantastic Voyage",
+      "track_artist": "Coolio",
+      "tempo": 104.653,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.768
+    },
+    {
+      "track_id": "7fG1ZnOM0oOwUOtmoh8KOo",
+      "track_name": "Down Wit Dat?",
+      "track_artist": "Portrait",
+      "tempo": 102.597,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.861
+    },
+    {
+      "track_id": "5259N9n38PvQHxuQf0t5U5",
+      "track_name": "Nobody Does It Betta - Single Edit",
+      "track_artist": "Mint Condition",
+      "tempo": 102.93,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.782
+    },
+    {
+      "track_id": "7ITAOjCWbkl2MQcBoPSBzC",
+      "track_name": "Stone Cold Gentleman - Extended Club Mix",
+      "track_artist": "Ralph Tresvant",
+      "tempo": 105.551,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.771
+    },
+    {
+      "track_id": "1DvFERTMTHRpLw2hKiqz3h",
+      "track_name": "Let's Get Down",
+      "track_artist": "Tony! Toni! Toné!",
+      "tempo": 103.33,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.661
+    },
+    {
+      "track_id": "1KONmY3enP3r3nIPQidWAy",
+      "track_name": "Now That We Found Love",
+      "track_artist": "Heavy D & The Boyz",
+      "tempo": 119.955,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.697
+    },
+    {
+      "track_id": "7vvRkLPIvfjjmCIqNxBuEZ",
+      "track_name": "Back To Life",
+      "track_artist": "Soul II Soul",
+      "tempo": 100.978,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.485
+    },
+    {
+      "track_id": "14FTOvR2Y5aZcDp5l5LCtB",
+      "track_name": "Stone Cold Gentleman - Radio Version",
+      "track_artist": "Ralph Tresvant",
+      "tempo": 105.518,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.747
+    },
+    {
+      "track_id": "5oPRLER8bCQN3RFFVvLbTC",
+      "track_name": "If I Had No Loot",
+      "track_artist": "Tony! Toni! Toné!",
+      "tempo": 106.725,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.721
+    }
+  ]
+}

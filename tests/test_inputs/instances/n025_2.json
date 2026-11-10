@@ -1,0 +1,263 @@
+{
+  "name": "n025_2",
+  "set": "main",
+  "n": 25,
+  "seed": 24000252,
+  "playlist_id": "0KNLLunbFh9XgitPMOGmQg",
+  "playlist_name": "The Black Album",
+  "playlist_genre": "rock",
+  "playlist_songs": 51,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0SEmf7XdvzCmmEjtpZKIKl",
+      "track_name": "Love - Remastered 2010",
+      "track_artist": "John Lennon",
+      "tempo": 80.988,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.0609
+    },
+    {
+      "track_id": "43Ud1IajwtBvw6ONj6aK2Q",
+      "track_name": "Mother - Remastered 2010",
+      "track_artist": "John Lennon",
+      "tempo": 135.935,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.347
+    },
+    {
+      "track_id": "1ixeHnO23pDi2A0AWBWmKh",
+      "track_name": "Another Day",
+      "track_artist": "Paul McCartney",
+      "tempo": 122.233,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.402
+    },
+    {
+      "track_id": "5wO14EzcJEdnaDRmI35PEP",
+      "track_name": "Grow Old With Me",
+      "track_artist": "John Lennon",
+      "tempo": 81.017,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.188
+    },
+    {
+      "track_id": "13VWHWIIVckG3bHq6oduFJ",
+      "track_name": "Jet - Remastered 2010",
+      "track_artist": "Paul McCartney",
+      "tempo": 128.918,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.739
+    },
+    {
+      "track_id": "41TcraLQnuKmJuJ13nNwSd",
+      "track_name": "Helen Wheels",
+      "track_artist": "Paul McCartney",
+      "tempo": 146.125,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.824
+    },
+    {
+      "track_id": "5phKqpI3sIyHPo53q2Rabh",
+      "track_name": "If Not For You",
+      "track_artist": "George Harrison",
+      "tempo": 116.131,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.758
+    },
+    {
+      "track_id": "3D9iV6cYkYJRAPFO6DRKIE",
+      "track_name": "Jealous Guy - Remastered 2010",
+      "track_artist": "John Lennon",
+      "tempo": 131.366,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.389
+    },
+    {
+      "track_id": "5MurSc4fn80xQPhmCjTRTE",
+      "track_name": "Here Today - Remixed 2015",
+      "track_artist": "Paul McCartney",
+      "tempo": 165.433,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.198
+    },
+    {
+      "track_id": "0szKeS5WTmnMzFIgJCQllo",
+      "track_name": "It Don't Come Easy",
+      "track_artist": "Ringo Starr",
+      "tempo": 123.063,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.738
+    },
+    {
+      "track_id": "7ewtBCQfNha1hzKCubsufW",
+      "track_name": "Not Guilty - 2004 Mix",
+      "track_artist": "George Harrison",
+      "tempo": 113.077,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.295
+    },
+    {
+      "track_id": "5n2dJROsTksXOXKwLIpEnx",
+      "track_name": "All Things Must Pass - 2009 Digital Remaster",
+      "track_artist": "George Harrison",
+      "tempo": 122.393,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.647
+    },
+    {
+      "track_id": "2xp6qbrEd1TAw98MCdOcsU",
+      "track_name": "Imagine - Remastered",
+      "track_artist": "John Lennon",
+      "tempo": 75.936,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.251
+    },
+    {
+      "track_id": "42dQmgOPH74StNUDD1hgYf",
+      "track_name": "Maybe I’m Amazed - Remastered 2011",
+      "track_artist": "Paul McCartney",
+      "tempo": 79.255,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.494
+    },
+    {
+      "track_id": "1RX0sGFlP6GYbpJhyNDzKz",
+      "track_name": "Oh Yoko! - Remastered 2010",
+      "track_artist": "John Lennon",
+      "tempo": 85.181,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.833
+    },
+    {
+      "track_id": "1XT3v8CIGQ1pbbSOhv8sS4",
+      "track_name": "Power To The People",
+      "track_artist": "John Lennon",
+      "tempo": 113.154,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.704
+    },
+    {
+      "track_id": "78bOURRHOm19pTFIh0yuEN",
+      "track_name": "And I Love Her - Live On MTV Unplugged",
+      "track_artist": "Paul McCartney",
+      "tempo": 79.647,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.188
+    },
+    {
+      "track_id": "0Fe8UbYzUVBlW60IlcYpHE",
+      "track_name": "Pipes Of Peace - Remastered 2015",
+      "track_artist": "Paul McCartney",
+      "tempo": 94.303,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.408
+    },
+    {
+      "track_id": "70mg60zcy50n3NWrjWlyRY",
+      "track_name": "Every Night - Remastered 2011",
+      "track_artist": "Paul McCartney",
+      "tempo": 94.285,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.404
+    },
+    {
+      "track_id": "09fyn2OvOyE55zYnQnZbGY",
+      "track_name": "Let Me Roll It - Remastered 2010",
+      "track_artist": "Paul McCartney",
+      "tempo": 172.612,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.407
+    },
+    {
+      "track_id": "2YnZugg0pdEkAtSHR4dwFo",
+      "track_name": "No-No Song",
+      "track_artist": "Ringo Starr",
+      "tempo": 118.766,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.534
+    },
+    {
+      "track_id": "2ZbFPXkcaYPq3tu1mLJkjk",
+      "track_name": "Instant Karma! (We All Shine On)",
+      "track_artist": "John Lennon",
+      "tempo": 119.933,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.934
+    },
+    {
+      "track_id": "6f48rqjb5C1sEQ4KutBI47",
+      "track_name": "My Love",
+      "track_artist": "Paul McCartney",
+      "tempo": 120.266,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.432
+    },
+    {
+      "track_id": "3QmUhaY5KZiOuaUH8H71LG",
+      "track_name": "Mind Games - Remastered 2010",
+      "track_artist": "John Lennon",
+      "tempo": 132.233,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.833
+    },
+    {
+      "track_id": "3dFfcTFKgz4zJTCiFUP5Wk",
+      "track_name": "Uncle Albert/Admiral Halsey",
+      "track_artist": "Paul McCartney",
+      "tempo": 91.351,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.381
+    }
+  ]
+}

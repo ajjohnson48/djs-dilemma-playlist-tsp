@@ -1,0 +1,813 @@
+{
+  "name": "n080_2",
+  "set": "main",
+  "n": 80,
+  "seed": 24000802,
+  "playlist_id": "54XvQQsViMBwjO1ws2o2wx",
+  "playlist_name": "New House   ‍",
+  "playlist_genre": "edm",
+  "playlist_songs": 97,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "63x2ylSiGxGU7dG54upqI4",
+      "track_name": "Riding Shotgun (feat. Bonnie McKee) - Ryan Riback Remix",
+      "track_artist": "Kygo",
+      "tempo": 102.016,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.743
+    },
+    {
+      "track_id": "36TYb3C2kMVeyy32ooHMse",
+      "track_name": "Out of the Darkness - Radio Edit",
+      "track_artist": "Pete Kingsman",
+      "tempo": 128.01,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.863
+    },
+    {
+      "track_id": "1sI9LpIHEEzQwSVnp8oyfD",
+      "track_name": "Summer Days (feat. Macklemore & Patrick Stump of Fall Out Boy) - Tiësto Remix",
+      "track_artist": "Martin Garrix",
+      "tempo": 126.07,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.78
+    },
+    {
+      "track_id": "23aLHpZkjMoczfmYeUZyto",
+      "track_name": "Wait For You",
+      "track_artist": "Sick Individuals",
+      "tempo": 102.056,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.726
+    },
+    {
+      "track_id": "2IQpgTBCsRuOtGNu9iRzaH",
+      "track_name": "With Me",
+      "track_artist": "Vic Roz",
+      "tempo": 126.034,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.659
+    },
+    {
+      "track_id": "5XUNFwRuBVEwL3ilsNSIfT",
+      "track_name": "Solo Dance - Club Mix",
+      "track_artist": "Martin Jensen",
+      "tempo": 122.983,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.837
+    },
+    {
+      "track_id": "0dowxVQPIR50MS1lqLE0om",
+      "track_name": "Go to Sleep - John De Sohn Remix",
+      "track_artist": "John De Sohn",
+      "tempo": 124.994,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.855
+    },
+    {
+      "track_id": "711Tr5BNM38pqJ71Ajt0nR",
+      "track_name": "People I Love (Club Mix) - Spotify Edit",
+      "track_artist": "Sick Individuals",
+      "tempo": 128.027,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.891
+    },
+    {
+      "track_id": "35mMXfym6C9VOTUVrcKKZp",
+      "track_name": "We Got Love",
+      "track_artist": "Sigala",
+      "tempo": 124.909,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.812
+    },
+    {
+      "track_id": "14aYMRpH5GUIrAGHwTBX6E",
+      "track_name": "Spicy (with Diplo & Charli XCX) - Majestic Remix",
+      "track_artist": "Herve Pagez",
+      "tempo": 121.996,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.818
+    },
+    {
+      "track_id": "1GFeOy4vXXMX7a2a63D46u",
+      "track_name": "Someone New",
+      "track_artist": "Hogland",
+      "tempo": 90.498,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.681
+    },
+    {
+      "track_id": "185KiwRpwjqe52jyaRUBFn",
+      "track_name": "Ruled the World",
+      "track_artist": "Hogland",
+      "tempo": 127.995,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.729
+    },
+    {
+      "track_id": "6a01n8nFLsXXYb5lxXJIBw",
+      "track_name": "Young & Reckless",
+      "track_artist": "Guy Gabriel",
+      "tempo": 96.989,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.702
+    },
+    {
+      "track_id": "4t4amM7zhbmiUrBfuIl0sK",
+      "track_name": "Found Love - Radio Edit",
+      "track_artist": "Roger Martin",
+      "tempo": 121.995,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.956
+    },
+    {
+      "track_id": "10LsIFdrT9iJrFelDP1EYW",
+      "track_name": "Ignite (feat. SEUNGRI) - Different Heaven Remix",
+      "track_artist": "K-391",
+      "tempo": 100.004,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.801
+    },
+    {
+      "track_id": "4DfxFGwreu9BquiLRClwh8",
+      "track_name": "Hum With Me",
+      "track_artist": "John De Sohn",
+      "tempo": 111.924,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.708
+    },
+    {
+      "track_id": "3dTmgecC7MCMbteWjf8Ls7",
+      "track_name": "Can't Get Over You",
+      "track_artist": "KVSH",
+      "tempo": 123.002,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.795
+    },
+    {
+      "track_id": "0aKNU0pxAon4dXwjY4GreO",
+      "track_name": "Storm (feat. Kyra Mastro)",
+      "track_artist": "Famba",
+      "tempo": 122.05,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.719
+    },
+    {
+      "track_id": "4DXjfzDxkhD5eYGk03LoA6",
+      "track_name": "Keep On Lovin'",
+      "track_artist": "Cat Dealers",
+      "tempo": 124.078,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.726
+    },
+    {
+      "track_id": "0irKU6Iir7gBMelIXPnXtF",
+      "track_name": "Do It for Love",
+      "track_artist": "Erlandsson",
+      "tempo": 127.896,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.766
+    },
+    {
+      "track_id": "1mRiOkXyGl8aHw9TqMYN0U",
+      "track_name": "Part Of Me (Club Remix) (feat. Kareem)",
+      "track_artist": "LittleKings",
+      "tempo": 124.002,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.747
+    },
+    {
+      "track_id": "2Lh9Vp6Bi83hNe5RFYh8SA",
+      "track_name": "Heading Home",
+      "track_artist": "Ludvigsson",
+      "tempo": 122.038,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.78
+    },
+    {
+      "track_id": "1bZCA8kaaYYIMpU3Mh7R7U",
+      "track_name": "Made For You",
+      "track_artist": "John De Sohn",
+      "tempo": 149.955,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.673
+    },
+    {
+      "track_id": "6kTsWBU0JLeFYQ9f0bGEYN",
+      "track_name": "Ready for the Summer",
+      "track_artist": "RudeLies",
+      "tempo": 126.021,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.906
+    },
+    {
+      "track_id": "4M8x1TR36VMQMFMbGCdoyA",
+      "track_name": "Back & Forth",
+      "track_artist": "MK",
+      "tempo": 121.993,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.816
+    },
+    {
+      "track_id": "15DwFznkBJir7AK9PyMyRR",
+      "track_name": "17",
+      "track_artist": "MK",
+      "tempo": 122.029,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.832
+    },
+    {
+      "track_id": "7MpYTQdxdkrXv2jgXNViBj",
+      "track_name": "Love Me Louder",
+      "track_artist": "Ericé",
+      "tempo": 114.957,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.672
+    },
+    {
+      "track_id": "1yAPglN5AGf7UoLK062ZYq",
+      "track_name": "Wish You Well",
+      "track_artist": "Sigala",
+      "tempo": 124.964,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.895
+    },
+    {
+      "track_id": "7DCdlReHytM62WN1KBktrS",
+      "track_name": "A Place For Us (feat. Ynnox)",
+      "track_artist": "Dualities",
+      "tempo": 125.025,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.855
+    },
+    {
+      "track_id": "2MAkRdJohGSnQJXNcRZPIs",
+      "track_name": "Safe Place",
+      "track_artist": "Pelago",
+      "tempo": 119.991,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.694
+    },
+    {
+      "track_id": "3kGfazcbVvVkuZunzlLgTD",
+      "track_name": "Came Here for Love",
+      "track_artist": "Sigala",
+      "tempo": 124.994,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.868
+    },
+    {
+      "track_id": "1S7hEPenrIVKVTuEjtXKz9",
+      "track_name": "Letting Go",
+      "track_artist": "Hogland",
+      "tempo": 119.948,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.635
+    },
+    {
+      "track_id": "45TbnoJF2Swax0zEEsUOcb",
+      "track_name": "Look At Us Now - Dzeko Remix",
+      "track_artist": "Lost Kings",
+      "tempo": 126.001,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.906
+    },
+    {
+      "track_id": "4JvgDvUxtG3qwbzbCgucwq",
+      "track_name": "We Don't Care",
+      "track_artist": "Hogland",
+      "tempo": 125.819,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.819
+    },
+    {
+      "track_id": "3CP5U0Eg3dtpWsexPYemOq",
+      "track_name": "Alright",
+      "track_artist": "Jayceeoh",
+      "tempo": 99.009,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.671
+    },
+    {
+      "track_id": "2ezQ7Qe2itIl6HvCbyqZXX",
+      "track_name": "Never Let You Go (feat. John Newman) - Jack Wins Remix",
+      "track_artist": "Kygo",
+      "tempo": 124.968,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.841
+    },
+    {
+      "track_id": "4h2ohOfzR74qDhUmeYE2za",
+      "track_name": "Nobody Else",
+      "track_artist": "Wahlstedt",
+      "tempo": 122.978,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.661
+    },
+    {
+      "track_id": "0bPzjRMx3BXMiQPIhvWCVE",
+      "track_name": "On My Way (feat. Martyn Ell) - TooManyLeftHands & Cueto Club Remix",
+      "track_artist": "TooManyLeftHands",
+      "tempo": 130.024,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.869
+    },
+    {
+      "track_id": "1Sl3njkhhz8nrSPZroDQ82",
+      "track_name": "Complicated (feat. Kiiara)",
+      "track_artist": "Dimitri Vegas & Like Mike",
+      "tempo": 90.004,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.819
+    },
+    {
+      "track_id": "5EwwwdsQfKI8ZnFG93j5Zu",
+      "track_name": "Forever",
+      "track_artist": "Martin Garrix",
+      "tempo": 127.983,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.898
+    },
+    {
+      "track_id": "2Yp9RZD8reu2mQ2mgFGfOZ",
+      "track_name": "Honest - Gil Glaze Remix",
+      "track_artist": "The Chainsmokers",
+      "tempo": 119.97,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.93
+    },
+    {
+      "track_id": "5YN0zHycJ0Yxz31A5QsVov",
+      "track_name": "These Are The Times (feat. JRM)",
+      "track_artist": "Martin Garrix",
+      "tempo": 127.033,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.707
+    },
+    {
+      "track_id": "1tWQK2NoRsWj6JECrLhotv",
+      "track_name": "Who Am I (feat. Conrad Sewell)",
+      "track_artist": "Enzo Ingrosso",
+      "tempo": 128.001,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.889
+    },
+    {
+      "track_id": "5Xt5iEbljmwJW51LMTQ6Nx",
+      "track_name": "What About Us - Cash Cash Remix",
+      "track_artist": "P!nk",
+      "tempo": 122.801,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.797
+    },
+    {
+      "track_id": "3mgFOCbfQKowaSRg4rBTDb",
+      "track_name": "Whine Up - Wideboys House Remix Radio Edit",
+      "track_artist": "Chloé Gisele",
+      "tempo": 124.037,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.932
+    },
+    {
+      "track_id": "7e7hic6gtPVhOrVVIZMIWr",
+      "track_name": "Malibu - The Him Remix",
+      "track_artist": "Miley Cyrus",
+      "tempo": 125.002,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.675
+    },
+    {
+      "track_id": "6bERyJwcB3qHDZMnT6Wy9p",
+      "track_name": "Forgive or Forget - R3HAB Remix",
+      "track_artist": "Ina Wroldsen",
+      "tempo": 127.18,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.813
+    },
+    {
+      "track_id": "6VP3410weACXiPCVLKSkOb",
+      "track_name": "Not Ok - Frank Walker Remix",
+      "track_artist": "Kygo",
+      "tempo": 121.927,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.866
+    },
+    {
+      "track_id": "3tGhzuFRXJdHEge0MN0sC2",
+      "track_name": "Told You Once",
+      "track_artist": "Foxa",
+      "tempo": 127.776,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.974
+    },
+    {
+      "track_id": "6LIe9o2p1xfj72rx4NDY8k",
+      "track_name": "First Time - Gryffin Remix",
+      "track_artist": "Kygo",
+      "tempo": 104.913,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.81
+    },
+    {
+      "track_id": "3m2Bsp7otjIddiGoTaiSKO",
+      "track_name": "Like I Love You - Rowen Reecks Remix",
+      "track_artist": "Theresa Rex",
+      "tempo": 124.01,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.923
+    },
+    {
+      "track_id": "27F9FlipD657qYRQT3qxFm",
+      "track_name": "Treehouse - R3HAB Remix",
+      "track_artist": "James Arthur",
+      "tempo": 88.013,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.783
+    },
+    {
+      "track_id": "35Z5CNt0GVIAACouXzDwpO",
+      "track_name": "Lonely",
+      "track_artist": "TooManyLeftHands",
+      "tempo": 109.947,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.838
+    },
+    {
+      "track_id": "4fK2NU9UyQJV74ZGiSVYsr",
+      "track_name": "Carry On - Nicky Romero Remix",
+      "track_artist": "Kygo",
+      "tempo": 125.655,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.684
+    },
+    {
+      "track_id": "3Kuu5vASpXK8oRsxOvau6P",
+      "track_name": "Think About You",
+      "track_artist": "Kygo",
+      "tempo": 123.969,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.596
+    },
+    {
+      "track_id": "5oAgI7Pzg6vxuKrfapg3Pi",
+      "track_name": "Pizza",
+      "track_artist": "Martin Garrix",
+      "tempo": 127.967,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.712
+    },
+    {
+      "track_id": "4QUA94c3ycZm8dnpPih4sf",
+      "track_name": "One Night (feat. Raphaella)",
+      "track_artist": "MK",
+      "tempo": 123.967,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.896
+    },
+    {
+      "track_id": "2aRWvh5XCMy86wmRsL6sFr",
+      "track_name": "Our Show",
+      "track_artist": "Ericé",
+      "tempo": 120.015,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.516
+    },
+    {
+      "track_id": "2ZEqEHPOhJdkI9pCCW9pBD",
+      "track_name": "Kids in Love - Don Diablo Remix",
+      "track_artist": "Kygo",
+      "tempo": 125.959,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.911
+    },
+    {
+      "track_id": "3pX3ku3Dep3Z5jQEYDR7PK",
+      "track_name": "Go to Sleep",
+      "track_artist": "John De Sohn",
+      "tempo": 113.978,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.738
+    },
+    {
+      "track_id": "4PTnMiPAfGFV1tqmeAxXGB",
+      "track_name": "Back to You",
+      "track_artist": "Manse",
+      "tempo": 124.923,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.914
+    },
+    {
+      "track_id": "5wM4n7Y50JPMOwdJPZFL5G",
+      "track_name": "Is It Real? (feat. Salena Mastroianni)",
+      "track_artist": "Tobtok",
+      "tempo": 124.037,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.875
+    },
+    {
+      "track_id": "2DGa7iaidT5s0qnINlwMjJ",
+      "track_name": "The Spectre",
+      "track_artist": "Alan Walker",
+      "tempo": 127.957,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.711
+    },
+    {
+      "track_id": "18KjYhghq6K3ZmfcewWDp6",
+      "track_name": "Mistaken (feat. Alex Aris)",
+      "track_artist": "Martin Garrix",
+      "tempo": 128.034,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.694
+    },
+    {
+      "track_id": "2cTGafydY9vdnqJQ2Gw6t8",
+      "track_name": "Butterflies",
+      "track_artist": "Myon",
+      "tempo": 128.016,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.912
+    },
+    {
+      "track_id": "4ut5G4rgB1ClpMTMfjoIuy",
+      "track_name": "High On Life (feat. Bonn)",
+      "track_artist": "Martin Garrix",
+      "tempo": 128.038,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.486
+    },
+    {
+      "track_id": "4qQnE12IwOkgPUOtvPJW3Q",
+      "track_name": "Radio Love - Dualities Remix",
+      "track_artist": "Lucas Estrada",
+      "tempo": 121.931,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.865
+    },
+    {
+      "track_id": "3nVJ4tGeLFR6HUiz3e7qAe",
+      "track_name": "Happy Kids",
+      "track_artist": "John De Sohn",
+      "tempo": 124.073,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.649
+    },
+    {
+      "track_id": "2YBQa1P6da0Xy8UuayPyGm",
+      "track_name": "Doomsday",
+      "track_artist": "VASSY",
+      "tempo": 126.077,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.645
+    },
+    {
+      "track_id": "2wenGTypSYHXl1sN1pNC7X",
+      "track_name": "Slow Dance (feat. Ava Max) - Sam Feldt Remix",
+      "track_artist": "AJ Mitchell",
+      "tempo": 124.024,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.85
+    },
+    {
+      "track_id": "58ctD8HaEUXJkdv7TTsmG8",
+      "track_name": "Dreamer - Nicky Romero Remix",
+      "track_artist": "Martin Garrix",
+      "tempo": 124.332,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.751
+    },
+    {
+      "track_id": "0rE7P5d3R1q1rdmi4busL1",
+      "track_name": "Tired - Kovan & Alex Skrindo Remix",
+      "track_artist": "Alan Walker",
+      "tempo": 127.894,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.813
+    },
+    {
+      "track_id": "0vrmHPfoBadXVr2n0m1aqZ",
+      "track_name": "Heaven",
+      "track_artist": "Avicii",
+      "tempo": 122.011,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.873
+    },
+    {
+      "track_id": "6JRJbyOIVV70SFzNCvH9xX",
+      "track_name": "Lovesick",
+      "track_artist": "SJUR",
+      "tempo": 106.031,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.695
+    },
+    {
+      "track_id": "4jEJEJHmbR7WyZF6mz9Uvr",
+      "track_name": "Concrete Heart",
+      "track_artist": "VASSY",
+      "tempo": 123.009,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.862
+    },
+    {
+      "track_id": "4yfIBuEnkdmZNUpMICBlsv",
+      "track_name": "Dreamers - Uta & Jay Forest Remix",
+      "track_artist": "TooManyLeftHands",
+      "tempo": 127.809,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.864
+    },
+    {
+      "track_id": "7zkhXNN6zIevhWwGZzIz2O",
+      "track_name": "Animals (feat. Moa Lisa) - Alora & Senii Remix",
+      "track_artist": "Charlie Who?",
+      "tempo": 123.974,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.886
+    },
+    {
+      "track_id": "57OOUUm8evWsioEolcEbOb",
+      "track_name": "Kings & Queens",
+      "track_artist": "Kovan",
+      "tempo": 123.973,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.876
+    },
+    {
+      "track_id": "4lharVQjYNhByFR8dSHkMA",
+      "track_name": "Don't Want You Back",
+      "track_artist": "Bakermat",
+      "tempo": 125.997,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.862
+    },
+    {
+      "track_id": "2V9Jtmhr0wPZ5fNwHaZM3t",
+      "track_name": "Baby, You Are Wrong",
+      "track_artist": "Wave Wave",
+      "tempo": 121.96,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.588
+    }
+  ]
+}

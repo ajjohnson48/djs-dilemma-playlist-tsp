@@ -1,0 +1,73 @@
+{
+  "name": "n006_3",
+  "set": "main",
+  "n": 6,
+  "seed": 24000063,
+  "playlist_id": "2Tisn6NZbeofpc57Oc6MGo",
+  "playlist_name": "Jeff Seid Electro House",
+  "playlist_genre": "edm",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "7Ktv8bQUjZt0rr16qgB4h2",
+      "track_name": "Spaceships",
+      "track_artist": "AREA21",
+      "tempo": 150.054,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.766
+    },
+    {
+      "track_id": "397gYrJRNvdMnQdPQtSeG3",
+      "track_name": "Can't Get Enough",
+      "track_artist": "Lookas",
+      "tempo": 150.119,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.969
+    },
+    {
+      "track_id": "3yzJxgqXvOQv77bsRe6aLu",
+      "track_name": "Amsterdam (AMF 2016 Anthem)",
+      "track_artist": "Jay Hardway",
+      "tempo": 128.079,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.843
+    },
+    {
+      "track_id": "5Su8uGrktYXM9inlzmL99W",
+      "track_name": "Kinetic (Original Mix)",
+      "track_artist": "Jay Eskar",
+      "tempo": 126.015,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.816
+    },
+    {
+      "track_id": "5rE7rJwrAiCypgcYfvFnE9",
+      "track_name": "Lean On (feat. MØ & DJ Snake) - Tiësto & MOTi Remix",
+      "track_artist": "Major Lazer",
+      "tempo": 127.973,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.889
+    },
+    {
+      "track_id": "7nAO8p9s39A3lYXhRezK98",
+      "track_name": "Gold Skies - Radio Edit",
+      "track_artist": "Sander van Doorn",
+      "tempo": 128.018,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.771
+    }
+  ]
+}

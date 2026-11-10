@@ -1,0 +1,93 @@
+{
+  "name": "n008_2",
+  "set": "main",
+  "n": 8,
+  "seed": 24000082,
+  "playlist_id": "5hvf4yL105Rw6cvCP6AMjM",
+  "playlist_name": "Rock Hubspot",
+  "playlist_genre": "rock",
+  "playlist_songs": 20,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4PUO11T670jn0QfvElS8FN",
+      "track_name": "Stuck in My Head",
+      "track_artist": "Xuinn",
+      "tempo": 130.029,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.28
+    },
+    {
+      "track_id": "3XU6GFkPFhxK0hJLsIJDH7",
+      "track_name": "Inner Hell",
+      "track_artist": "Auralist",
+      "tempo": 119.996,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.903
+    },
+    {
+      "track_id": "0MiA21t3re8Uh463Zrt0gp",
+      "track_name": "Devil’s Den 鬼",
+      "track_artist": "October Ends",
+      "tempo": 100.04,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.969
+    },
+    {
+      "track_id": "0iRk0TRxGqhQT9FTTGDQlb",
+      "track_name": "Find My Way",
+      "track_artist": "From Inside",
+      "tempo": 140.059,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.92
+    },
+    {
+      "track_id": "3zp9opbhvvgVHsEf0CU8Uj",
+      "track_name": "TV Dinner",
+      "track_artist": "Scooped Up!",
+      "tempo": 131.333,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.974
+    },
+    {
+      "track_id": "36mNg15fAijSqafcNgEtIc",
+      "track_name": "Uni",
+      "track_artist": "Atlas",
+      "tempo": 159.969,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.941
+    },
+    {
+      "track_id": "477Vaa5czrnd9xB5lD4FZ2",
+      "track_name": "Summiteer",
+      "track_artist": "Watch Out Stampede",
+      "tempo": 168.076,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.961
+    },
+    {
+      "track_id": "2PEfsNLgQSm2zAzdRNkCr1",
+      "track_name": "G X D S ?",
+      "track_artist": "LxngCat",
+      "tempo": 139.964,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.871
+    }
+  ]
+}

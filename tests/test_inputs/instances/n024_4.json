@@ -1,0 +1,253 @@
+{
+  "name": "n024_4",
+  "set": "main",
+  "n": 24,
+  "seed": 24000244,
+  "playlist_id": "0tOy7ZY4E2PadXIyj8zU43",
+  "playlist_name": "Permanent wave",
+  "playlist_genre": "rock",
+  "playlist_songs": 87,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0gEyKnHvgkrkBM6fbeHdwK",
+      "track_name": "Linger",
+      "track_artist": "The Cranberries",
+      "tempo": 94.845,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.434
+    },
+    {
+      "track_id": "5W8YXBz9MTIDyrpYaCg2Ky",
+      "track_name": "Last Resort",
+      "track_artist": "Papa Roach",
+      "tempo": 90.598,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.89
+    },
+    {
+      "track_id": "3bE5slaVEfaDreqARl6k4M",
+      "track_name": "Yellow Ledbetter",
+      "track_artist": "Pearl Jam",
+      "tempo": 140.87,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.354
+    },
+    {
+      "track_id": "5YciOakY5dB5dULkiLdCaf",
+      "track_name": "Stop Crying Your Heart Out",
+      "track_artist": "Oasis",
+      "tempo": 74.988,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.573
+    },
+    {
+      "track_id": "0UvCh63URrLFcPkKt99hHd",
+      "track_name": "Don't Look Back in Anger - Remastered",
+      "track_artist": "Oasis",
+      "tempo": 162.937,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.938
+    },
+    {
+      "track_id": "2IZZqH4K02UIYg5EohpNHF",
+      "track_name": "Zombie",
+      "track_artist": "The Cranberries",
+      "tempo": 166.978,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.635
+    },
+    {
+      "track_id": "7o2CTH4ctstm8TNelqjb51",
+      "track_name": "Sweet Child O' Mine",
+      "track_artist": "Guns N' Roses",
+      "tempo": 125.116,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.91
+    },
+    {
+      "track_id": "2Ms33RTRCT6gArrpcrPxmo",
+      "track_name": "Feel",
+      "track_artist": "Robbie Williams",
+      "tempo": 97.989,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.732
+    },
+    {
+      "track_id": "5MzphLubufqPp6GYQAjhQD",
+      "track_name": "The Second You Sleep",
+      "track_artist": "Saybia",
+      "tempo": 71.75,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.454
+    },
+    {
+      "track_id": "2gANywSFYF58YFMPdDSAjC",
+      "track_name": "Stand by Me",
+      "track_artist": "Oasis",
+      "tempo": 169.876,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.828
+    },
+    {
+      "track_id": "2pX4FpOgwItRVPPUFdRcxA",
+      "track_name": "Smooth (feat. Rob Thomas)",
+      "track_artist": "Santana",
+      "tempo": 115.996,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.923
+    },
+    {
+      "track_id": "2TVxnKdb3tqe1nhQWwwZCO",
+      "track_name": "Tiny Dancer",
+      "track_artist": "Elton John",
+      "tempo": 145.075,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.428
+    },
+    {
+      "track_id": "60a0Rd6pjrkxjPbaKzXjfq",
+      "track_name": "In the End",
+      "track_artist": "Linkin Park",
+      "tempo": 105.143,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.864
+    },
+    {
+      "track_id": "0wokCRaKD0zPNhMRXAgVsr",
+      "track_name": "Ordinary World",
+      "track_artist": "Duran Duran",
+      "tempo": 140.124,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.652
+    },
+    {
+      "track_id": "2N2yrmodOnVF10mKvItC9P",
+      "track_name": "Don't Cry (Original)",
+      "track_artist": "Guns N' Roses",
+      "tempo": 124.635,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.59
+    },
+    {
+      "track_id": "3EYOJ48Et32uATr9ZmLnAo",
+      "track_name": "Roxanne",
+      "track_artist": "The Police",
+      "tempo": 134.114,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.748
+    },
+    {
+      "track_id": "1AfYo6cKm3yHsJHdmNoGO1",
+      "track_name": "Interstate Love Song",
+      "track_artist": "Stone Temple Pilots",
+      "tempo": 170.616,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.947
+    },
+    {
+      "track_id": "3G69vJMWsX6ZohTykad2AU",
+      "track_name": "One",
+      "track_artist": "U2",
+      "tempo": 181.305,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.534
+    },
+    {
+      "track_id": "3MCuDi4gQrf7Xms8lTpTAx",
+      "track_name": "Don't Go Away",
+      "track_artist": "Oasis",
+      "tempo": 81.089,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.838
+    },
+    {
+      "track_id": "3YuaBvuZqcwN3CEAyyoaei",
+      "track_name": "Like a Stone",
+      "track_artist": "Audioslave",
+      "tempo": 107.849,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.568
+    },
+    {
+      "track_id": "0gmbgwZ8iqyMPmXefof8Yf",
+      "track_name": "How You Remind Me",
+      "track_artist": "Nickelback",
+      "tempo": 172.094,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.764
+    },
+    {
+      "track_id": "1Cwsd5xI8CajJz795oy4XF",
+      "track_name": "You Get What You Give",
+      "track_artist": "New Radicals",
+      "tempo": 113.967,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.901
+    },
+    {
+      "track_id": "6y20BV5L33R8YXM0YuI38N",
+      "track_name": "No One Knows",
+      "track_artist": "Queens of the Stone Age",
+      "tempo": 170.411,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.584
+    },
+    {
+      "track_id": "5jafMI8FLibnjkYTZ33m0c",
+      "track_name": "High And Dry",
+      "track_artist": "Radiohead",
+      "tempo": 87.773,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.383
+    }
+  ]
+}

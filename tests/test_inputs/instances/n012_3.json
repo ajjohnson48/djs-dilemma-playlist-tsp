@@ -1,0 +1,133 @@
+{
+  "name": "n012_3",
+  "set": "main",
+  "n": 12,
+  "seed": 24000123,
+  "playlist_id": "37i9dQZF1DX0SM0LYsmbMT",
+  "playlist_name": "Jazz Vibes",
+  "playlist_genre": "rap",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6sCNSFRrvhVlLGWJTvTvbm",
+      "track_name": "Whales",
+      "track_artist": "Cap Kendricks",
+      "tempo": 82.788,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.325
+    },
+    {
+      "track_id": "4G2WtXPgkDl0dnwzoBbBSj",
+      "track_name": "4:20 PM",
+      "track_artist": "Bluedoom",
+      "tempo": 79.997,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.322
+    },
+    {
+      "track_id": "5fwLp5qIOxEtM7BzP5Mj12",
+      "track_name": "Neighbors",
+      "track_artist": "Don Philippe",
+      "tempo": 144.95,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.0986
+    },
+    {
+      "track_id": "2VZ2N0hfF1XQIPEhot4BXq",
+      "track_name": "Smile Again",
+      "track_artist": "Green Assassin Dollar",
+      "tempo": 83.047,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.443
+    },
+    {
+      "track_id": "1YG7HsQ6msnV0z2FDTptnf",
+      "track_name": "City Stroll",
+      "track_artist": "Otis Ubaka",
+      "tempo": 86.06,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.453
+    },
+    {
+      "track_id": "7tzVMfgxbeMoxpBPz4EKoK",
+      "track_name": "A Moment to Bill It - Beat Edit",
+      "track_artist": "Summers Sons",
+      "tempo": 90.53,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.244
+    },
+    {
+      "track_id": "51mcuqQpPcsMRZ5KW0A0In",
+      "track_name": "cherry",
+      "track_artist": "Tom Doolie",
+      "tempo": 118.925,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.427
+    },
+    {
+      "track_id": "6BwCkzxd3h6eA5xqOUZzUY",
+      "track_name": "Leaves covered by snow",
+      "track_artist": "No Spirit",
+      "tempo": 89.992,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.318
+    },
+    {
+      "track_id": "4ZngBJlBDwEwl3Fv2Hy6QQ",
+      "track_name": "tilda",
+      "track_artist": "keko.the.dog",
+      "tempo": 170.009,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.472
+    },
+    {
+      "track_id": "4Chy83oRs3pToekNNpvTU6",
+      "track_name": "Her",
+      "track_artist": "DAO",
+      "tempo": 89.967,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.723
+    },
+    {
+      "track_id": "19K24V0kGvNLFYCR8jMs88",
+      "track_name": "It's Ok",
+      "track_artist": "Pandrezz",
+      "tempo": 87.0,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.277
+    },
+    {
+      "track_id": "3o9rQJLHEq9mNQIOD4VF3C",
+      "track_name": "Soulstice",
+      "track_artist": "Freddie Joachim",
+      "tempo": 80.049,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.452
+    }
+  ]
+}

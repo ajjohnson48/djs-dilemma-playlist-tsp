@@ -1,0 +1,163 @@
+{
+  "name": "n015_2",
+  "set": "main",
+  "n": 15,
+  "seed": 24000152,
+  "playlist_id": "1QJ66s6YBZgxMUaVUyrhbo",
+  "playlist_name": "3rd Coast Classics",
+  "playlist_genre": "rap",
+  "playlist_songs": 37,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5FEBritagmW6iAy5wL5uXg",
+      "track_name": "The Way We Ball",
+      "track_artist": "Lil' Flip",
+      "tempo": 75.035,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.635
+    },
+    {
+      "track_id": "4KegtKX6D86OmNy8xCXsow",
+      "track_name": "Pimp Tha Pen",
+      "track_artist": "DJ Screw",
+      "tempo": 138.8,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.54
+    },
+    {
+      "track_id": "4edZCE9G5hMfScEpLNZqFL",
+      "track_name": "Barre Baby",
+      "track_artist": "Big Moe featuring Ronnetta Spencer",
+      "tempo": 64.872,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.418
+    },
+    {
+      "track_id": "5dVdllwQxufHF5c2LhEbL6",
+      "track_name": "Can You Feel Me Now",
+      "track_artist": "DJ Screw & The Screwed Up Click",
+      "tempo": 73.934,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.514
+    },
+    {
+      "track_id": "7L3Cy0EUBxNRdftb2IoX2n",
+      "track_name": "Drop Yo Top",
+      "track_artist": "E.S.G. featuring Big Moe",
+      "tempo": 144.005,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.79
+    },
+    {
+      "track_id": "1Qbca84SoalSDtwF73xbxG",
+      "track_name": "The Way You Make Me Feel",
+      "track_artist": "DJ Screw & The Screwed Up Click",
+      "tempo": 72.359,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.68
+    },
+    {
+      "track_id": "7bn5WFv9CmhcrsYb3Krgun",
+      "track_name": "Head Motion",
+      "track_artist": "Wreckshop Family",
+      "tempo": 75.755,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.557
+    },
+    {
+      "track_id": "0KPzS5YoxH3Et4UlktrzBX",
+      "track_name": "All About My Doe - Feat. Ronnie Spencer & Fat Pat",
+      "track_artist": "Pymp Tyte",
+      "tempo": 95.99,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.807
+    },
+    {
+      "track_id": "3zagi2b65in52cZnFSnyAG",
+      "track_name": "Hell Yeah - Feat. D-wreck & Tyte Eyez",
+      "track_artist": "Big Moe",
+      "tempo": 163.85,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.888
+    },
+    {
+      "track_id": "7zKZwfo5J4KA2vBpQHfQWp",
+      "track_name": "Heart Of A Hustler",
+      "track_artist": "Fat Pat",
+      "tempo": 168.403,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.652
+    },
+    {
+      "track_id": "0x7bpdy4ACNf7kOcWIHbKe",
+      "track_name": "Wanna Know Who You Are",
+      "track_artist": "DJ Screw & The Screwed Up Click",
+      "tempo": 147.775,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.614
+    },
+    {
+      "track_id": "6QffQWx4dzqk7rL57A4FMB",
+      "track_name": "It Was All a Dream",
+      "track_artist": "DJ Screw & The Screwed Up Click",
+      "tempo": 170.119,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.741
+    },
+    {
+      "track_id": "4yCoB7NLTxHQoNclRnbGav",
+      "track_name": "Body Roc",
+      "track_artist": "Fat Pat",
+      "tempo": 176.72,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.584
+    },
+    {
+      "track_id": "5Rkbnhwkb6oiqq1HQcXirN",
+      "track_name": "Rubber Band Man",
+      "track_artist": "T.I.",
+      "tempo": 152.45,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.768
+    },
+    {
+      "track_id": "4n3i8iYdTpOHUTf3BmGmaF",
+      "track_name": "Comin' Out Hard",
+      "track_artist": "8Ball & MJG",
+      "tempo": 86.907,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.563
+    }
+  ]
+}

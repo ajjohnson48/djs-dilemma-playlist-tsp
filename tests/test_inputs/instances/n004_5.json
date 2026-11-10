@@ -1,0 +1,53 @@
+{
+  "name": "n004_5",
+  "set": "main",
+  "n": 4,
+  "seed": 24000045,
+  "playlist_id": "39IFMVQdRNdb7kVfyTvHjM",
+  "playlist_name": "Gangsta Rap/90's Hip-Hop",
+  "playlist_genre": "rap",
+  "playlist_songs": 63,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "3NGT0Td7H4Is1qrlDQJxma",
+      "track_name": "Check Yo Self - Remix",
+      "track_artist": "Ice Cube",
+      "tempo": 101.368,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.735
+    },
+    {
+      "track_id": "1XvHiCTd0MDb16S8bQNl74",
+      "track_name": "All Of The Lights",
+      "track_artist": "Kanye West",
+      "tempo": 142.123,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.796
+    },
+    {
+      "track_id": "5oc70i45QAxUeE9mj5dAsB",
+      "track_name": "Ghetto Vet",
+      "track_artist": "Ice Cube",
+      "tempo": 178.683,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.835
+    },
+    {
+      "track_id": "4w7yrP4RAeeyhfG9nJqQvS",
+      "track_name": "I Don't Fuck With You",
+      "track_artist": "Big Sean",
+      "tempo": 97.972,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.733
+    }
+  ]
+}

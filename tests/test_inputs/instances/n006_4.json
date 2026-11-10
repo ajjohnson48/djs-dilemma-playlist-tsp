@@ -1,0 +1,73 @@
+{
+  "name": "n006_4",
+  "set": "main",
+  "n": 6,
+  "seed": 24000064,
+  "playlist_id": "2NMW1nwQYSVlXd26uLenX6",
+  "playlist_name": "90's Southern Hip Hop",
+  "playlist_genre": "rap",
+  "playlist_songs": 94,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "1oyU3zCBIVREo7RmTVAyBL",
+      "track_name": "Front, Back & Side to Side",
+      "track_artist": "UGK",
+      "tempo": 150.004,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.675
+    },
+    {
+      "track_id": "7fOa2YngldFhZpkPpQVwpb",
+      "track_name": "Six Feet Deep",
+      "track_artist": "Geto Boys",
+      "tempo": 137.81,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.502
+    },
+    {
+      "track_id": "4VJEgV3CAmfGANrhtRpCpM",
+      "track_name": "Ghetto Dreams",
+      "track_artist": "Fat Pat",
+      "tempo": 91.313,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.795
+    },
+    {
+      "track_id": "4VeCg1rkHHiu1utqoNNUhH",
+      "track_name": "Lay It Down",
+      "track_artist": "8Ball & MJG",
+      "tempo": 166.253,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.582
+    },
+    {
+      "track_id": "7GZ6edN5wxF9icp7wIUoR8",
+      "track_name": "Maan!!",
+      "track_artist": "Big Moe featuring E.S.G. & Big Pokey",
+      "tempo": 91.068,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.744
+    },
+    {
+      "track_id": "3rNF3QG3xFER9YditvdLgQ",
+      "track_name": "Ball And Bun",
+      "track_artist": "Bun B",
+      "tempo": 176.181,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.818
+    }
+  ]
+}

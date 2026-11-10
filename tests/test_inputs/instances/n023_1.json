@@ -1,0 +1,243 @@
+{
+  "name": "n023_1",
+  "set": "main",
+  "n": 23,
+  "seed": 24000231,
+  "playlist_id": "64BvJcehegyvhqQtV82Ddz",
+  "playlist_name": "New Hard Rock",
+  "playlist_genre": "rock",
+  "playlist_songs": 90,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5SwCwWPx2LjBEkC8DXei4Q",
+      "track_name": "Nothing Left to Lose",
+      "track_artist": "Heaven's Basement",
+      "tempo": 104.829,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.958
+    },
+    {
+      "track_id": "2D1O6DE5aJDGHsb0W38EAN",
+      "track_name": "The Unforgiven II",
+      "track_artist": "Metallica",
+      "tempo": 132.978,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.884
+    },
+    {
+      "track_id": "3JDq9RHax5vBjyamtba48p",
+      "track_name": "Rise Up",
+      "track_artist": "Saliva",
+      "tempo": 172.124,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.887
+    },
+    {
+      "track_id": "6jEDx1AuVMOrK58yydBgmA",
+      "track_name": "We Don't Belong",
+      "track_artist": "Black Veil Brides",
+      "tempo": 129.998,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.932
+    },
+    {
+      "track_id": "3iWlbqAaoIR7H7gyO3a6rV",
+      "track_name": "Tears Don't Fall",
+      "track_artist": "Bullet For My Valentine",
+      "tempo": 162.128,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.924
+    },
+    {
+      "track_id": "0rSdhfeQmYAfzO3kcjsCpg",
+      "track_name": "Whore",
+      "track_artist": "In This Moment",
+      "tempo": 90.001,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.883
+    },
+    {
+      "track_id": "1ugJHNt9h6R2PSuITjw3aH",
+      "track_name": "Die For You",
+      "track_artist": "Otherwise",
+      "tempo": 96.016,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.96
+    },
+    {
+      "track_id": "0AY6XbTfRSk9wpCIQTnwc0",
+      "track_name": "Light Up the Sky",
+      "track_artist": "Thousand Foot Krutch",
+      "tempo": 178.13,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.945
+    },
+    {
+      "track_id": "2tlETUiIcT9IiQYDUdnj4B",
+      "track_name": "Painkiller",
+      "track_artist": "Three Days Grace",
+      "tempo": 88.95,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.941
+    },
+    {
+      "track_id": "2uU3O5BpNnOAN7RIvsPT41",
+      "track_name": "Say It",
+      "track_artist": "Evans Blue",
+      "tempo": 91.01,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.928
+    },
+    {
+      "track_id": "2fM6IykCVPDUucdkbdX5mf",
+      "track_name": "Heaven Knows",
+      "track_artist": "The Pretty Reckless",
+      "tempo": 83.979,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.801
+    },
+    {
+      "track_id": "6bdt0GYvmh3lCMfZOMswfE",
+      "track_name": "Let the Sparks Fly",
+      "track_artist": "Thousand Foot Krutch",
+      "tempo": 120.063,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.859
+    },
+    {
+      "track_id": "02MjAy2BTPTdqO19O5VtHO",
+      "track_name": "Getting Away With Murder",
+      "track_artist": "Papa Roach",
+      "tempo": 103.887,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.959
+    },
+    {
+      "track_id": "1yYLeHIe61GotPPs5Cqu7s",
+      "track_name": "What You Want",
+      "track_artist": "Evanescence",
+      "tempo": 121.982,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.921
+    },
+    {
+      "track_id": "2opyAm6zOyjR0An5LkblfN",
+      "track_name": "Make Me Wanna Die",
+      "track_artist": "The Pretty Reckless",
+      "tempo": 97.106,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.905
+    },
+    {
+      "track_id": "1FgFXxPsmUmiJMoJNi8idR",
+      "track_name": "Take the Bullets Away (feat. Lacey Sturm)",
+      "track_artist": "We As Human",
+      "tempo": 140.996,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.932
+    },
+    {
+      "track_id": "3X8pRT8kfaXUmuDl26P5Pa",
+      "track_name": "If Anything At All",
+      "track_artist": "Cathercist",
+      "tempo": 154.972,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.937
+    },
+    {
+      "track_id": "5jGeQRvBScdvFEkbiAlS7J",
+      "track_name": "No Surprise - Edit",
+      "track_artist": "Theory of a Deadman",
+      "tempo": 129.829,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.839
+    },
+    {
+      "track_id": "3siZ8Gr2G9zelmm1NZOmP3",
+      "track_name": "Dead But Rising",
+      "track_artist": "Volbeat",
+      "tempo": 107.703,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.978
+    },
+    {
+      "track_id": "2weyHZ3Rk4PZVZODz1asqz",
+      "track_name": "Temper Temper",
+      "track_artist": "Bullet For My Valentine",
+      "tempo": 163.393,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.987
+    },
+    {
+      "track_id": "0fE5kL2rRlaSQ86OvZG1NX",
+      "track_name": "Always",
+      "track_artist": "Killswitch Engage",
+      "tempo": 115.005,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.936
+    },
+    {
+      "track_id": "51EmxIMMOFEY3G6REpX9Ze",
+      "track_name": "House Of The Rising Sun",
+      "track_artist": "Five Finger Death Punch",
+      "tempo": 77.0,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.962
+    },
+    {
+      "track_id": "24Pi0KCtYWtnKxxzopkcPG",
+      "track_name": "Get Stoned",
+      "track_artist": "Hinder",
+      "tempo": 75.991,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.933
+    }
+  ]
+}

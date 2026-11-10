@@ -1,0 +1,203 @@
+{
+  "name": "n019_3",
+  "set": "main",
+  "n": 19,
+  "seed": 24000193,
+  "playlist_id": "53CmFroG6MWR5reOOXJX6B",
+  "playlist_name": "Gothic / Industrial / Mittelalter / EBM / Futurepop / Gothik / Electropop",
+  "playlist_genre": "pop",
+  "playlist_songs": 95,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "35rnikz5NAOTvdc4gYzJFN",
+      "track_name": "Sieben",
+      "track_artist": "Subway To Sally",
+      "tempo": 161.928,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.986
+    },
+    {
+      "track_id": "0ebnzIUpJu8QHyt1oy2S87",
+      "track_name": "Harsh Generation",
+      "track_artist": "Grendel",
+      "tempo": 140.011,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.99
+    },
+    {
+      "track_id": "6WirIUSpGjB8iQ5o4U8JJ8",
+      "track_name": "Hard Bass Hard Soundz",
+      "track_artist": "X-RX",
+      "tempo": 142.959,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.985
+    },
+    {
+      "track_id": "7ycmSrLzeS2tddca6hKqY5",
+      "track_name": "Our Darkness",
+      "track_artist": "Anne Clark",
+      "tempo": 129.912,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.909
+    },
+    {
+      "track_id": "5tYYM8M1tL3v5jQYQFbJio",
+      "track_name": "Winter Born (This Sacrifice)",
+      "track_artist": "The Crüxshadows",
+      "tempo": 132.991,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.918
+    },
+    {
+      "track_id": "14TfQoQHxTjxVKfTxb5plI",
+      "track_name": "Staatsfeind",
+      "track_artist": "Agonoize",
+      "tempo": 139.987,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.999
+    },
+    {
+      "track_id": "5VLuVbmpfP6s2oWVvbUdYp",
+      "track_name": "Roter Stern",
+      "track_artist": "Centhron",
+      "tempo": 142.041,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.983
+    },
+    {
+      "track_id": "1fYEmBLpU9IIuWrAUGggSg",
+      "track_name": "Kleid Aus Rosen",
+      "track_artist": "Subway To Sally",
+      "tempo": 86.097,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.877
+    },
+    {
+      "track_id": "42WPVWtxYdFE9fb8Vp24FR",
+      "track_name": "Running Up That Hill",
+      "track_artist": "Placebo",
+      "tempo": 180.013,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.458
+    },
+    {
+      "track_id": "0T7Horo32W34iuW6iC6iRU",
+      "track_name": "Dream On",
+      "track_artist": "Depeche Mode",
+      "tempo": 128.0,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.56
+    },
+    {
+      "track_id": "5njUSJjEOAZI18UPfToQrU",
+      "track_name": "Steine sind Steine",
+      "track_artist": "And One",
+      "tempo": 128.018,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.753
+    },
+    {
+      "track_id": "0HCl2cFW2ISiJOZtZ92vJe",
+      "track_name": "Lieber sterben",
+      "track_artist": "Sündenklang",
+      "tempo": 150.013,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.933
+    },
+    {
+      "track_id": "3XVZXRteaLrwa6GTlsQ5i6",
+      "track_name": "Dark Allies",
+      "track_artist": "Light Asylum",
+      "tempo": 140.065,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.926
+    },
+    {
+      "track_id": "08d01k2LOAsQ3n9JyXq3Jb",
+      "track_name": "Mädchen in Unform (Faderhead Remix)",
+      "track_artist": "Nachtmahr",
+      "tempo": 142.01,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.968
+    },
+    {
+      "track_id": "2s34HcmAMFCttPq8Bh4I41",
+      "track_name": "Robuste Maschine",
+      "track_artist": "Reaper",
+      "tempo": 138.007,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.995
+    },
+    {
+      "track_id": "34HsljNJ5u8aOTpZMb9O76",
+      "track_name": "Cold Massive Blue",
+      "track_artist": "Wynardtage",
+      "tempo": 125.929,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.766
+    },
+    {
+      "track_id": "6gjCB9TQq3cwuT3IhPLV5H",
+      "track_name": "Kind von Traurigkeit",
+      "track_artist": "Unzucht",
+      "tempo": 109.989,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.794
+    },
+    {
+      "track_id": "4jRGCR89tUVCQ3A6wnBhef",
+      "track_name": "Wir trauen uns was",
+      "track_artist": "Hertzinfarkt",
+      "tempo": 128.065,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.756
+    },
+    {
+      "track_id": "5VCk4tEn6pXqDqOGBNNmdt",
+      "track_name": "Gott noch nicht",
+      "track_artist": "Funker Vogt",
+      "tempo": 128.026,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.93
+    }
+  ]
+}

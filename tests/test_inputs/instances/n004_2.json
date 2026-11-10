@@ -1,0 +1,53 @@
+{
+  "name": "n004_2",
+  "set": "main",
+  "n": 4,
+  "seed": 24000042,
+  "playlist_id": "7GhTpb4eOp6403Bmgqz3db",
+  "playlist_name": "Progressive Rock / Metal - Rock /Metal  Progresivo",
+  "playlist_genre": "rock",
+  "playlist_songs": 76,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "2de98HzQLgj4mN9X68IjAu",
+      "track_name": "Wonderous Stories - 2013 Remaster",
+      "track_artist": "Yes",
+      "tempo": 141.065,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.605
+    },
+    {
+      "track_id": "6A8NdRN6j5wlrxOl40pp4r",
+      "track_name": "Me and My Downfall",
+      "track_artist": "DeeExpus",
+      "tempo": 98.015,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.856
+    },
+    {
+      "track_id": "3q4hJtKfWjpJrEFtSFmqAf",
+      "track_name": "Master of the Universe - 1996 Remaster",
+      "track_artist": "Hawkwind",
+      "tempo": 150.017,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.603
+    },
+    {
+      "track_id": "6laytN8QTrImYMil9yMySN",
+      "track_name": "Kicking and Collecting",
+      "track_artist": "Carptree",
+      "tempo": 148.177,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.466
+    }
+  ]
+}

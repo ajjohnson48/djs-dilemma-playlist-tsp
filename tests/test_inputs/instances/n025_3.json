@@ -1,0 +1,263 @@
+{
+  "name": "n025_3",
+  "set": "main",
+  "n": 25,
+  "seed": 24000253,
+  "playlist_id": "1fqkbjEACMlekdddm5aobE",
+  "playlist_name": "Most Popular 2020 TOP 50",
+  "playlist_genre": "r&b",
+  "playlist_songs": 48,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "41L3O37CECZt3N7ziG2z7l",
+      "track_name": "Yummy",
+      "track_artist": "Justin Bieber",
+      "tempo": 145.841,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.519
+    },
+    {
+      "track_id": "2Dpe4Wnm8lQ07nk2SfzvEz",
+      "track_name": "Cold",
+      "track_artist": "James Blunt",
+      "tempo": 109.065,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.829
+    },
+    {
+      "track_id": "4hPpVbbakQNv8YTHYaOJP4",
+      "track_name": "One Thing Right",
+      "track_artist": "Marshmello",
+      "tempo": 88.042,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.623
+    },
+    {
+      "track_id": "3y3brCCecHC3Db18aIOnny",
+      "track_name": "Carry On (from the Original Motion Picture \"POKÉMON Detective Pikachu\")",
+      "track_artist": "Kygo",
+      "tempo": 121.799,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.705
+    },
+    {
+      "track_id": "0sf12qNH5qcw8qpgymFOqD",
+      "track_name": "Blinding Lights",
+      "track_artist": "The Weeknd",
+      "tempo": 171.017,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.796
+    },
+    {
+      "track_id": "7CHi4DtfK4heMlQaudCuHK",
+      "track_name": "Lose Control",
+      "track_artist": "MEDUZA",
+      "tempo": 123.935,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.526
+    },
+    {
+      "track_id": "2Fn4gZI3MAeWTiv7cSVxZQ",
+      "track_name": "Another Place",
+      "track_artist": "Bastille",
+      "tempo": 115.008,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.742
+    },
+    {
+      "track_id": "4wuCQX7JvAZLlrcmH4AeZF",
+      "track_name": "Cross Me (feat. Chance the Rapper & PnB Rock)",
+      "track_artist": "Ed Sheeran",
+      "tempo": 95.005,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.787
+    },
+    {
+      "track_id": "6CeeoAi5qUa4ZjQo1S7Ho7",
+      "track_name": "Somebody Else",
+      "track_artist": "Isac Elliot",
+      "tempo": 122.057,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.589
+    },
+    {
+      "track_id": "4D7ERaKgv8NAeck8RzUtRz",
+      "track_name": "Younger",
+      "track_artist": "Jonas Blue",
+      "tempo": 105.981,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.845
+    },
+    {
+      "track_id": "2zoNNEAyPK2OGDfajardlY",
+      "track_name": "Rushing Back",
+      "track_artist": "Flume",
+      "tempo": 136.046,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.612
+    },
+    {
+      "track_id": "6V9fHiv84WlVTg7CSnIVY2",
+      "track_name": "Graveyard",
+      "track_artist": "Halsey",
+      "tempo": 92.043,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.583
+    },
+    {
+      "track_id": "4jp4Z02kzzg8gK0NmDGgml",
+      "track_name": "Play",
+      "track_artist": "K-391",
+      "tempo": 101.944,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.798
+    },
+    {
+      "track_id": "0ZBP7LB2JvzoaKsBFElGRF",
+      "track_name": "Do You Mean (feat. Ty Dolla $ign & bülow)",
+      "track_artist": "The Chainsmokers",
+      "tempo": 99.989,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.666
+    },
+    {
+      "track_id": "6wo37KVqFJhtuxPTpLCcfe",
+      "track_name": "Takeaway (feat. Lennon Stella)",
+      "track_artist": "The Chainsmokers",
+      "tempo": 85.332,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.505
+    },
+    {
+      "track_id": "0bMbDctzMmTyK2j74j3nF3",
+      "track_name": "Alone, Pt. II",
+      "track_artist": "Alan Walker",
+      "tempo": 88.033,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.668
+    },
+    {
+      "track_id": "2uZVfvOK7MTjBTRICYmpso",
+      "track_name": "Birds (feat. Elisa)",
+      "track_artist": "Imagine Dragons",
+      "tempo": 119.995,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.527
+    },
+    {
+      "track_id": "3Yh9lZcWyKrK9GjbhuS0hR",
+      "track_name": "Good as Hell",
+      "track_artist": "Lizzo",
+      "tempo": 95.982,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.919
+    },
+    {
+      "track_id": "7ce20yLkzuXXLUhzIDoZih",
+      "track_name": "Before You Go",
+      "track_artist": "Lewis Capaldi",
+      "tempo": 111.881,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.575
+    },
+    {
+      "track_id": "2plLJpUcYPFrl1sW2pMG63",
+      "track_name": "Lights Up",
+      "track_artist": "Harry Styles",
+      "tempo": 101.939,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.62
+    },
+    {
+      "track_id": "2grAr8pWMuLWn8ZYEE9wDV",
+      "track_name": "Never Seen the Rain",
+      "track_artist": "Tones and I",
+      "tempo": 87.009,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.461
+    },
+    {
+      "track_id": "3NkJNL3WqO1Lqc3uNDxvCN",
+      "track_name": "Don’t Call Me Angel (Charlie’s Angels) (with Miley Cyrus & Lana Del Rey)",
+      "track_artist": "Ariana Grande",
+      "tempo": 102.914,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.721
+    },
+    {
+      "track_id": "0rIAC4PXANcKmitJfoqmVm",
+      "track_name": "Motivation",
+      "track_artist": "Normani",
+      "tempo": 170.918,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.887
+    },
+    {
+      "track_id": "3ZCTVFBt2Brf31RLEnCkWJ",
+      "track_name": "everything i wanted",
+      "track_artist": "Billie Eilish",
+      "tempo": 120.006,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.225
+    },
+    {
+      "track_id": "0mP5HOkHoaW9Q7qf7cJ7Gk",
+      "track_name": "Lie",
+      "track_artist": "Lukas Graham",
+      "tempo": 92.326,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.614
+    }
+  ]
+}

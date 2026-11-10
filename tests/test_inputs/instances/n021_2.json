@@ -1,0 +1,223 @@
+{
+  "name": "n021_2",
+  "set": "main",
+  "n": 21,
+  "seed": 24000212,
+  "playlist_id": "37i9dQZF1DWT5MrZnPU1zD",
+  "playlist_name": "Hip Hop Controller",
+  "playlist_genre": "rap",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "11kWiaqMGj4BMv6syMEFT0",
+      "track_name": "Heebiejeebies",
+      "track_artist": "Aminé",
+      "tempo": 107.082,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.496
+    },
+    {
+      "track_id": "7tbyiwnLhtKYXNMjCZ60BT",
+      "track_name": "Intro",
+      "track_artist": "Quality Control",
+      "tempo": 137.024,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.569
+    },
+    {
+      "track_id": "5hfpu8saHLGedbHRtNCYjm",
+      "track_name": "Trap Paris (feat. Quavo & Ty Dolla $ign)",
+      "track_artist": "Machine Gun Kelly",
+      "tempo": 124.994,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.646
+    },
+    {
+      "track_id": "34oWbFBfGEElvgO0a5c9V4",
+      "track_name": "No Flockin'",
+      "track_artist": "Kodak Black",
+      "tempo": 117.532,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.595
+    },
+    {
+      "track_id": "4RVbK6cV0VqWdpCDcx3hiT",
+      "track_name": "Reborn",
+      "track_artist": "KIDS SEE GHOSTS",
+      "tempo": 100.051,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.597
+    },
+    {
+      "track_id": "6CUBgX8bXC5YQCkdgRHqyg",
+      "track_name": "do re mi",
+      "track_artist": "blackbear",
+      "tempo": 110.966,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.595
+    },
+    {
+      "track_id": "1faIb3PPSzEifCHUOJ691R",
+      "track_name": "Broke As Fuck",
+      "track_artist": "YBN Cordae",
+      "tempo": 154.056,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.669
+    },
+    {
+      "track_id": "5is0hEWWStAbbHCjWyoxq2",
+      "track_name": "Too Young",
+      "track_artist": "Post Malone",
+      "tempo": 122.999,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.67
+    },
+    {
+      "track_id": "4URQKHMxklDp1WQY0c6lZu",
+      "track_name": "Tunnel Vision",
+      "track_artist": "Kodak Black",
+      "tempo": 171.896,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.486
+    },
+    {
+      "track_id": "0D21XvHcVsIvJM6FcGY2BT",
+      "track_name": "OOOUUU",
+      "track_artist": "Young M.A",
+      "tempo": 166.012,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.819
+    },
+    {
+      "track_id": "5lFDtgWsjRJu8fPOAyJIAK",
+      "track_name": "Back To Back",
+      "track_artist": "Drake",
+      "tempo": 86.976,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.48
+    },
+    {
+      "track_id": "0NBiC3zLXoBQXBjsbnbwJq",
+      "track_name": "Molly (feat. Brendon Urie of Panic at the Disco)",
+      "track_artist": "Lil Dicky",
+      "tempo": 114.94,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.514
+    },
+    {
+      "track_id": "7cGFbx7MP0H23iHZTZpqMM",
+      "track_name": "Everybody",
+      "track_artist": "Logic",
+      "tempo": 110.005,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.94
+    },
+    {
+      "track_id": "6jmTHeoWvBaSrwWttr8Xvu",
+      "track_name": "I Mean It (feat. Remo)",
+      "track_artist": "G-Eazy",
+      "tempo": 140.0,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.562
+    },
+    {
+      "track_id": "0sr5LOMv4x0jmTYfe6oOvP",
+      "track_name": "Back Up",
+      "track_artist": "DeJ Loaf",
+      "tempo": 80.012,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.535
+    },
+    {
+      "track_id": "62vpWI1CHwFy7tMIcSStl8",
+      "track_name": "No Role Modelz",
+      "track_artist": "J. Cole",
+      "tempo": 100.0,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.521
+    },
+    {
+      "track_id": "6PGoSes0D9eUDeeAafB2As",
+      "track_name": "LOVE. FEAT. ZACARI.",
+      "track_artist": "Kendrick Lamar",
+      "tempo": 126.058,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.585
+    },
+    {
+      "track_id": "7DTlsMOQjGysXHpwwpHuPl",
+      "track_name": "Lifestyle",
+      "track_artist": "Rich Gang",
+      "tempo": 87.666,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.667
+    },
+    {
+      "track_id": "4Sj8JZ9zZfl8HaOav5yTVq",
+      "track_name": "1-800-273-8255",
+      "track_artist": "Logic",
+      "tempo": 100.048,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.593
+    },
+    {
+      "track_id": "1wHZx0LgzFHyeIZkUydNXq",
+      "track_name": "Antidote",
+      "track_artist": "Travis Scott",
+      "tempo": 131.05,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.526
+    },
+    {
+      "track_id": "5tsI3xxDHDgzHhn30LTQNz",
+      "track_name": "These Days",
+      "track_artist": "Mike Stud",
+      "tempo": 129.937,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.364
+    }
+  ]
+}

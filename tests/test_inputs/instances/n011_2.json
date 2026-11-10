@@ -1,0 +1,123 @@
+{
+  "name": "n011_2",
+  "set": "main",
+  "n": 11,
+  "seed": 24000112,
+  "playlist_id": "37i9dQZF1DWTc5QDlvD7t0",
+  "playlist_name": "Ultimate Indie Presents... Best Tracks of 2019",
+  "playlist_genre": "r&b",
+  "playlist_songs": 45,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0d6bZwEAi1XblGRhnzPfgC",
+      "track_name": "Hey, Ma",
+      "track_artist": "Bon Iver",
+      "tempo": 72.139,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.285
+    },
+    {
+      "track_id": "4S4Mfvv03M1cHgIOJcbUCL",
+      "track_name": "In My Room",
+      "track_artist": "Frank Ocean",
+      "tempo": 158.037,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.647
+    },
+    {
+      "track_id": "711gGx1GpUv9YW9KTSfJfH",
+      "track_name": "Home",
+      "track_artist": "Caribou",
+      "tempo": 96.996,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.663
+    },
+    {
+      "track_id": "0Ws3ORFcdtgqA3FITquhQ7",
+      "track_name": "george",
+      "track_artist": "Arlo Parks",
+      "tempo": 96.985,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.394
+    },
+    {
+      "track_id": "6K9QPIt8AR422heY9O372w",
+      "track_name": "Old Man",
+      "track_artist": "Stella Donnelly",
+      "tempo": 98.005,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.759
+    },
+    {
+      "track_id": "5YIVVzQcJG7pFhyNo0Ytlh",
+      "track_name": "Door",
+      "track_artist": "Caroline Polachek",
+      "tempo": 123.997,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.438
+    },
+    {
+      "track_id": "7GWAIzOmt5iznpu8RbSiSI",
+      "track_name": "Song 32",
+      "track_artist": "Noname",
+      "tempo": 91.757,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.479
+    },
+    {
+      "track_id": "7KkaLfkFpMErkarBZivJbP",
+      "track_name": "Lucky",
+      "track_artist": "Dehd",
+      "tempo": 130.632,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.722
+    },
+    {
+      "track_id": "3onYsieuDICdVt5ULZSExF",
+      "track_name": "Barefoot In The Park (feat. ROSALÍA)",
+      "track_artist": "James Blake",
+      "tempo": 161.764,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.632
+    },
+    {
+      "track_id": "1DXvEWgI1xoxmKv2Zd3pNE",
+      "track_name": "UFOF",
+      "track_artist": "Big Thief",
+      "tempo": 147.168,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.613
+    },
+    {
+      "track_id": "6ABQcgTtAPCUyMkVwdRNJo",
+      "track_name": "placeholder",
+      "track_artist": "Hand Habits",
+      "tempo": 133.65,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.414
+    }
+  ]
+}

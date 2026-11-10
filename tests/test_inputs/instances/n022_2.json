@@ -1,0 +1,233 @@
+{
+  "name": "n022_2",
+  "set": "main",
+  "n": 22,
+  "seed": 24000222,
+  "playlist_id": "222nc9tKxKhfZ2GBrOpwH3",
+  "playlist_name": "Post pop teen",
+  "playlist_genre": "pop",
+  "playlist_songs": 66,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "1rfofaqEpACxVEHIZBJe6W",
+      "track_name": "Havana (feat. Young Thug)",
+      "track_artist": "Camila Cabello",
+      "tempo": 104.988,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.523
+    },
+    {
+      "track_id": "7ef4DlsgrMEH11cDZd32M6",
+      "track_name": "One Kiss (with Dua Lipa)",
+      "track_artist": "Calvin Harris",
+      "tempo": 123.994,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.862
+    },
+    {
+      "track_id": "6GzApXoBQiiAjak3tOQfV3",
+      "track_name": "Lie To Me (feat. Julia Michaels)",
+      "track_artist": "5 Seconds of Summer",
+      "tempo": 159.927,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.52
+    },
+    {
+      "track_id": "3cfOd4CMv2snFaKAnMdnvK",
+      "track_name": "All Star",
+      "track_artist": "Smash Mouth",
+      "tempo": 104.019,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.867
+    },
+    {
+      "track_id": "7vGuf3Y35N4wmASOKLUVVU",
+      "track_name": "Silence",
+      "track_artist": "Marshmello",
+      "tempo": 141.971,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.761
+    },
+    {
+      "track_id": "5Hroj5K7vLpIG4FNCRIjbP",
+      "track_name": "Best Day Of My Life",
+      "track_artist": "American Authors",
+      "tempo": 100.012,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.902
+    },
+    {
+      "track_id": "2zFF6jG5hQArbzcXz3KUWk",
+      "track_name": "Cool for the Summer",
+      "track_artist": "Demi Lovato",
+      "tempo": 114.06,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.61
+    },
+    {
+      "track_id": "3OtMnyUaiipcAT23A8liyi",
+      "track_name": "Swish Swish",
+      "track_artist": "Katy Perry",
+      "tempo": 119.954,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.705
+    },
+    {
+      "track_id": "1sYSP7gKa5kdKIfhANfori",
+      "track_name": "Lights Down Low",
+      "track_artist": "MAX",
+      "tempo": 81.019,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.493
+    },
+    {
+      "track_id": "7fa9MBXhVfQ8P8Df9OEbD8",
+      "track_name": "Girls Like You (feat. Cardi B)",
+      "track_artist": "Maroon 5",
+      "tempo": 124.959,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.541
+    },
+    {
+      "track_id": "0tBbt8CrmxbjRP0pueQkyU",
+      "track_name": "Wolves",
+      "track_artist": "Selena Gomez",
+      "tempo": 124.987,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.804
+    },
+    {
+      "track_id": "5uCax9HTNlzGybIStD3vDh",
+      "track_name": "Say You Won't Let Go",
+      "track_artist": "James Arthur",
+      "tempo": 85.043,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.557
+    },
+    {
+      "track_id": "4Ro98RCK90oHqqSZUnTFq5",
+      "track_name": "Strip That Down",
+      "track_artist": "Liam Payne",
+      "tempo": 106.023,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.497
+    },
+    {
+      "track_id": "0TDLuuLlV54CkRRUOahJb4",
+      "track_name": "Titanium (feat. Sia)",
+      "track_artist": "David Guetta",
+      "tempo": 126.062,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.787
+    },
+    {
+      "track_id": "2DpCdPMg1BADE4HDnxt3Rd",
+      "track_name": "Sit Still, Look Pretty",
+      "track_artist": "Daya",
+      "tempo": 181.799,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.787
+    },
+    {
+      "track_id": "2cOUlop2ZakjOKe4WinesN",
+      "track_name": "Slow Hands",
+      "track_artist": "Niall Horan",
+      "tempo": 85.894,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.425
+    },
+    {
+      "track_id": "3zkWCteF82vJwv0hRLba76",
+      "track_name": "Stitches",
+      "track_artist": "Shawn Mendes",
+      "tempo": 149.882,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.754
+    },
+    {
+      "track_id": "3C0nOe05EIt1390bVABLyN",
+      "track_name": "On The Floor",
+      "track_artist": "Jennifer Lopez",
+      "tempo": 130.0,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.777
+    },
+    {
+      "track_id": "32OlwWuMpZ6b0aN2RZOeMS",
+      "track_name": "Uptown Funk",
+      "track_artist": "Mark Ronson",
+      "tempo": 114.988,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.609
+    },
+    {
+      "track_id": "036GQb6SETOJJG8BxJTNxc",
+      "track_name": "Chloe (You're the One I Want)",
+      "track_artist": "Emblem3",
+      "tempo": 118.024,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.925
+    },
+    {
+      "track_id": "7w87IxuO7BDcJ3YUqCyMTT",
+      "track_name": "Pumped Up Kicks",
+      "track_artist": "Foster The People",
+      "tempo": 127.975,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.71
+    },
+    {
+      "track_id": "0qcr5FMsEO85NAQjrlDRKo",
+      "track_name": "Let It Go - From \"Frozen\"/Soundtrack Version",
+      "track_artist": "Idina Menzel",
+      "tempo": 136.956,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.485
+    }
+  ]
+}

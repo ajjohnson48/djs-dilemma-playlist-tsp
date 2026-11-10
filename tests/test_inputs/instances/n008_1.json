@@ -1,0 +1,93 @@
+{
+  "name": "n008_1",
+  "set": "main",
+  "n": 8,
+  "seed": 24000081,
+  "playlist_id": "3uFyGoayrP71xS6T6Y8Bh2",
+  "playlist_name": "permanent wave",
+  "playlist_genre": "rock",
+  "playlist_songs": 51,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6BqWhxll86CGGE6WxgdRqG",
+      "track_name": "Golden Skans",
+      "track_artist": "Klaxons",
+      "tempo": 141.955,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.836
+    },
+    {
+      "track_id": "0wDEiGfq4pw7FAkYKpkwMo",
+      "track_name": "Trojans",
+      "track_artist": "Atlas Genius",
+      "tempo": 140.002,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.822
+    },
+    {
+      "track_id": "5ghIJDpPoe3CfHMGu71E6T",
+      "track_name": "Smells Like Teen Spirit",
+      "track_artist": "Nirvana",
+      "tempo": 116.761,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.912
+    },
+    {
+      "track_id": "1cWD3SRnt48gFWzqTC3pWM",
+      "track_name": "Disappear Here",
+      "track_artist": "Bad Suns",
+      "tempo": 145.998,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.907
+    },
+    {
+      "track_id": "6i40XRqEwHAnSxwZWasMRp",
+      "track_name": "For Elise",
+      "track_artist": "Saint Motel",
+      "tempo": 152.855,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.504
+    },
+    {
+      "track_id": "7CVYxHq1L0Z4G84jTDS6Jl",
+      "track_name": "Don't Look Back In Anger - Remastered",
+      "track_artist": "Oasis",
+      "tempo": 162.978,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.922
+    },
+    {
+      "track_id": "3FtYbEfBqAlGO46NUDQSAt",
+      "track_name": "Electric Feel",
+      "track_artist": "MGMT",
+      "tempo": 103.038,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.807
+    },
+    {
+      "track_id": "4iG2gAwKXsOcijVaVXzRPW",
+      "track_name": "Time to Pretend",
+      "track_artist": "MGMT",
+      "tempo": 100.99,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.94
+    }
+  ]
+}

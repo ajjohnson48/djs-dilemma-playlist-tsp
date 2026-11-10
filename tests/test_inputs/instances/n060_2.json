@@ -1,0 +1,613 @@
+{
+  "name": "n060_2",
+  "set": "main",
+  "n": 60,
+  "seed": 24000602,
+  "playlist_id": "37i9dQZF1DWTIuAboZgTMf",
+  "playlist_name": "This Is Logic",
+  "playlist_genre": "rap",
+  "playlist_songs": 62,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4EQSeRRJmk3h3HQ5KlkzVy",
+      "track_name": "Confessions of a Dangerous Mind",
+      "track_artist": "Logic",
+      "tempo": 141.97,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.756
+    },
+    {
+      "track_id": "6bM3GKo47KVgvj3gHdWS0U",
+      "track_name": "Like Woah",
+      "track_artist": "Logic",
+      "tempo": 107.051,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.907
+    },
+    {
+      "track_id": "2zIAPysksDdMAiG33qH6kW",
+      "track_name": "Ordinary Day (ft. Hailee Steinfeld)",
+      "track_artist": "Logic",
+      "tempo": 157.988,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.894
+    },
+    {
+      "track_id": "2MuMD298IpYqKF367wegUd",
+      "track_name": "Homicide (feat. Eminem)",
+      "track_artist": "Logic",
+      "tempo": 140.055,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.759
+    },
+    {
+      "track_id": "43IfdE75ficQgsI8QGBvwb",
+      "track_name": "Mama/Show Love (feat. YBN Cordae)",
+      "track_artist": "Logic",
+      "tempo": 154.053,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.823
+    },
+    {
+      "track_id": "4fZxGiES1FKbNqJPrI4L3s",
+      "track_name": "BoomTrap Protocol",
+      "track_artist": "Logic",
+      "tempo": 77.032,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.532
+    },
+    {
+      "track_id": "66urf1ZXFy4qVKdNqcdbaZ",
+      "track_name": "Till The End",
+      "track_artist": "Logic",
+      "tempo": 151.882,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.726
+    },
+    {
+      "track_id": "7cj7vEylXFN6Lfjj183A3f",
+      "track_name": "Buried Alive",
+      "track_artist": "Logic",
+      "tempo": 139.943,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.826
+    },
+    {
+      "track_id": "4QRWA5UqYU1st9aO0UfxOj",
+      "track_name": "Fade Away",
+      "track_artist": "Logic",
+      "tempo": 75.986,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.787
+    },
+    {
+      "track_id": "2SDFznsHkeFXiPFwN0npVM",
+      "track_name": "COMMANDO (feat. G-Eazy)",
+      "track_artist": "Logic",
+      "tempo": 77.028,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.486
+    },
+    {
+      "track_id": "0fpzjL5pP2M8sWifmQqLZn",
+      "track_name": "BOBBY (feat. My Dad)",
+      "track_artist": "Logic",
+      "tempo": 111.564,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.873
+    },
+    {
+      "track_id": "1FmdAhS8FqRoEJ4jcSfuKZ",
+      "track_name": "ICONIC (ft. Jaden Smith)",
+      "track_artist": "Logic",
+      "tempo": 175.933,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.777
+    },
+    {
+      "track_id": "4q6oNFTjZmJqkIgPdp8iR1",
+      "track_name": "Lord Willin'",
+      "track_artist": "Logic",
+      "tempo": 170.061,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.85
+    },
+    {
+      "track_id": "0KiKfllNTmhImvXVIHqR0z",
+      "track_name": "Young Jesus",
+      "track_artist": "Logic",
+      "tempo": 95.047,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.903
+    },
+    {
+      "track_id": "39Q27NGvm812YC9PJkXTSi",
+      "track_name": "Driving Ms Daisy",
+      "track_artist": "Logic",
+      "tempo": 159.991,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.826
+    },
+    {
+      "track_id": "6XoAT50mgAcIDpYXRqWOnV",
+      "track_name": "City Of Stars",
+      "track_artist": "Logic",
+      "tempo": 93.628,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.868
+    },
+    {
+      "track_id": "17N5FdRwJuv3UXQ7MHnbhF",
+      "track_name": "Ballin",
+      "track_artist": "Logic",
+      "tempo": 150.621,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.854
+    },
+    {
+      "track_id": "5AebNkVaY2zcdNFCqPBIV7",
+      "track_name": "OCD (with Dwn2earth)",
+      "track_artist": "Logic",
+      "tempo": 81.952,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.76
+    },
+    {
+      "track_id": "0t2wki0faiwqVkQ0oJ9EVO",
+      "track_name": "Fun Up Here (feat. Logic)",
+      "track_artist": "Mike Posner",
+      "tempo": 130.039,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.413
+    },
+    {
+      "track_id": "2CqMWqcHywYRvwzdw2Wh4P",
+      "track_name": "Wannabe",
+      "track_artist": "Logic",
+      "tempo": 134.012,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.828
+    },
+    {
+      "track_id": "6uS8KevqrhUjVjFZfWxsTh",
+      "track_name": "Limitless",
+      "track_artist": "Logic",
+      "tempo": 155.059,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.776
+    },
+    {
+      "track_id": "6vKXDgJmquMzFSVBCH55Nc",
+      "track_name": "Killing Spree",
+      "track_artist": "Logic",
+      "tempo": 123.984,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.77
+    },
+    {
+      "track_id": "36TO60sxDduIsO3xH8IcUh",
+      "track_name": "Isis",
+      "track_artist": "Joyner Lucas",
+      "tempo": 120.017,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.837
+    },
+    {
+      "track_id": "7rKKh8AGVXuNXgLBpTBTFH",
+      "track_name": "One Day (ft. Ryan Tedder)",
+      "track_artist": "Logic",
+      "tempo": 189.723,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.871
+    },
+    {
+      "track_id": "2gOYY2glUc6XMTnzBG59I4",
+      "track_name": "Stainless",
+      "track_artist": "Logic",
+      "tempo": 139.993,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.891
+    },
+    {
+      "track_id": "5JDwLHI2YUkFSFSn4g5pGd",
+      "track_name": "Can I Kick It",
+      "track_artist": "Logic",
+      "tempo": 100.077,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.774
+    },
+    {
+      "track_id": "4iq3zHwgHSxstFvYw4yIsQ",
+      "track_name": "Run It",
+      "track_artist": "Logic",
+      "tempo": 108.972,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.815
+    },
+    {
+      "track_id": "4npTFQuKygDyXdExVLJ2de",
+      "track_name": "Never Been",
+      "track_artist": "Logic",
+      "tempo": 98.848,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.781
+    },
+    {
+      "track_id": "3s3VVLE1kB7Xk2AoJKlGmr",
+      "track_name": "Overnight",
+      "track_artist": "Logic",
+      "tempo": 150.002,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.745
+    },
+    {
+      "track_id": "3SoJfUu95PNVx1rmcXwGsL",
+      "track_name": "Don't Be Afraid To Be Different (feat. Will Smith)",
+      "track_artist": "Logic",
+      "tempo": 111.025,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.791
+    },
+    {
+      "track_id": "3n3b5WNEohHP7Ou4ndBo6b",
+      "track_name": "Pray",
+      "track_artist": "Sam Smith",
+      "tempo": 87.919,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.448
+    },
+    {
+      "track_id": "1Kp6WFxRzc0sRBmGSgIYat",
+      "track_name": "Gang Related",
+      "track_artist": "Logic",
+      "tempo": 131.95,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.856
+    },
+    {
+      "track_id": "4s2BWgnSQ9NZiOQM4PP4HB",
+      "track_name": "44 Bars",
+      "track_artist": "Logic",
+      "tempo": 94.128,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.628
+    },
+    {
+      "track_id": "3lWCa9e0KhDghboM5L9C6d",
+      "track_name": "Soul Food",
+      "track_artist": "Logic",
+      "tempo": 167.771,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.869
+    },
+    {
+      "track_id": "7qT7NUDywO7vNJNTNxqWiN",
+      "track_name": "Wrist",
+      "track_artist": "Logic",
+      "tempo": 139.988,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.685
+    },
+    {
+      "track_id": "1GtVGc1UYin3zpMUdNSSpM",
+      "track_name": "Midnight",
+      "track_artist": "Logic",
+      "tempo": 95.056,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.607
+    },
+    {
+      "track_id": "0XIsaklmegqPEdOr38DVEt",
+      "track_name": "clickbait",
+      "track_artist": "Logic",
+      "tempo": 156.007,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.708
+    },
+    {
+      "track_id": "1JFx9R87En9oJOi4DRH1e9",
+      "track_name": "Nikki",
+      "track_artist": "Logic",
+      "tempo": 97.99,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.74
+    },
+    {
+      "track_id": "0ZN72tCEgbwPXEtj6TPMxK",
+      "track_name": "Still Ballin (feat. Wiz Khalifa)",
+      "track_artist": "Logic",
+      "tempo": 160.001,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.677
+    },
+    {
+      "track_id": "2Egoo3acImq7hV6TfYV90E",
+      "track_name": "Everybody Dies",
+      "track_artist": "Logic",
+      "tempo": 94.082,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.922
+    },
+    {
+      "track_id": "6HN5XPJEV31RQJGoyqZ81K",
+      "track_name": "Take It Back",
+      "track_artist": "Logic",
+      "tempo": 135.004,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.84
+    },
+    {
+      "track_id": "5sCwso3aURYAdieWEFI1nE",
+      "track_name": "Icy (feat. Gucci Mane)",
+      "track_artist": "Logic",
+      "tempo": 151.99,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.522
+    },
+    {
+      "track_id": "2M71Inc9camxaIGtmQ6I87",
+      "track_name": "All of Me (feat. Logic, ROZES)",
+      "track_artist": "Big Gigantic",
+      "tempo": 142.034,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.877
+    },
+    {
+      "track_id": "0D5CXSUx8GOCHSY8KWgi9h",
+      "track_name": "Yuck",
+      "track_artist": "Logic",
+      "tempo": 156.151,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.798
+    },
+    {
+      "track_id": "1py4qzrEEkOvU8uTHYLuOW",
+      "track_name": "Super Mario World",
+      "track_artist": "Logic",
+      "tempo": 131.964,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.662
+    },
+    {
+      "track_id": "5ZcMWSpUeUPvO87FkSZbJB",
+      "track_name": "The Return",
+      "track_artist": "Logic",
+      "tempo": 90.012,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.958
+    },
+    {
+      "track_id": "7u90MSvVyEjL0c8icaE7jl",
+      "track_name": "Contra",
+      "track_artist": "Logic",
+      "tempo": 126.007,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.823
+    },
+    {
+      "track_id": "3Z6O6zNyxqmqevwy5Dy4cs",
+      "track_name": "Out Of Sight",
+      "track_artist": "Logic",
+      "tempo": 174.022,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.918
+    },
+    {
+      "track_id": "1JIgaRnqtzS7DuGM3hVZU9",
+      "track_name": "Keanu Reeves",
+      "track_artist": "Logic",
+      "tempo": 170.13,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.891
+    },
+    {
+      "track_id": "1BTj47Up5m8601KOFrTvkj",
+      "track_name": "I Am The Greatest",
+      "track_artist": "Logic",
+      "tempo": 90.017,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.815
+    },
+    {
+      "track_id": "2c8sgbZoEanC3QyFNZxUcA",
+      "track_name": "Flexicution",
+      "track_artist": "Logic",
+      "tempo": 159.839,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.713
+    },
+    {
+      "track_id": "2lef7yeg5qkPNt0ptulqfW",
+      "track_name": "Lost In Translation",
+      "track_artist": "Logic",
+      "tempo": 156.947,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.791
+    },
+    {
+      "track_id": "7BKUWh5sdtdS17crohRe4L",
+      "track_name": "Black SpiderMan",
+      "track_artist": "Logic",
+      "tempo": 140.011,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.867
+    },
+    {
+      "track_id": "6R59nB9CEaOqrRVxu7JAoR",
+      "track_name": "Cocaine",
+      "track_artist": "Logic",
+      "tempo": 176.022,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.808
+    },
+    {
+      "track_id": "4dASQiO1Eoo3RJvt74FtXB",
+      "track_name": "Sucker For Pain (with Wiz Khalifa, Imagine Dragons, Logic & Ty Dolla $ign feat. X Ambassadors)",
+      "track_artist": "Lil Wayne",
+      "tempo": 169.021,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.786
+    },
+    {
+      "track_id": "4Mr73gFwZUeFnrfRov23we",
+      "track_name": "Slave II",
+      "track_artist": "Logic",
+      "tempo": 90.507,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.508
+    },
+    {
+      "track_id": "5tz69p7tJuGPeMGwNTxYuV",
+      "track_name": "1-800-273-8255",
+      "track_artist": "Logic",
+      "tempo": 100.021,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.574
+    },
+    {
+      "track_id": "0jqBo5RYn008f4ZY8kPewW",
+      "track_name": "Indica Badu",
+      "track_artist": "Logic",
+      "tempo": 77.011,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.72
+    },
+    {
+      "track_id": "45uPKvMUFmObuDYka9AnKa",
+      "track_name": "Pardon My Ego",
+      "track_artist": "Logic",
+      "tempo": 95.489,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.954
+    },
+    {
+      "track_id": "4dVJyyeCPEONr44NIrXvie",
+      "track_name": "The Jam",
+      "track_artist": "Logic",
+      "tempo": 149.08,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.589
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "name": "n013_3",
+  "set": "main",
+  "n": 13,
+  "seed": 24000133,
+  "playlist_id": "0TT57Pe3RZNGCy98G1UQpM",
+  "playlist_name": "TROPICAL🌴",
+  "playlist_genre": "latin",
+  "playlist_songs": 20,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5fSDXbY8o9pA3TKwAbfwML",
+      "track_name": "Mi primer millon",
+      "track_artist": "Bacilos",
+      "tempo": 103.033,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.924
+    },
+    {
+      "track_id": "5zqb9vPcTA8rCwvIJQSxoO",
+      "track_name": "La Tierra del Olvido",
+      "track_artist": "Carlos Vives",
+      "tempo": 100.854,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.605
+    },
+    {
+      "track_id": "3DF2hxIwdG7DxAwr9DKpYe",
+      "track_name": "Visa Para Un Sueño - En Vivo Estadio Olímpico De República Dominicana/2012",
+      "track_artist": "Juan Luis Guerra 4.40",
+      "tempo": 144.864,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.949
+    },
+    {
+      "track_id": "0K1XXuhaJBPWMcgjj3ug3u",
+      "track_name": "Las Avispas",
+      "track_artist": "Juan Luis Guerra 4.40",
+      "tempo": 130.082,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.944
+    },
+    {
+      "track_id": "3zbSYBDUbDEbqUIlCmOw09",
+      "track_name": "Procura",
+      "track_artist": "ChiChi Peralta",
+      "tempo": 102.14,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.757
+    },
+    {
+      "track_id": "35AoMYhAm6slJkJTB5HOge",
+      "track_name": "Ojala Que Llueva Cafe",
+      "track_artist": "Juan Luis Guerra 4.40",
+      "tempo": 115.614,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.807
+    },
+    {
+      "track_id": "5fq4jxlqyjAVFLOB0lZIdT",
+      "track_name": "25 Horas",
+      "track_artist": "Proyecto Uno",
+      "tempo": 125.043,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.954
+    },
+    {
+      "track_id": "2sH1DIngiSA8EQfkcQXpBq",
+      "track_name": "La Melodía",
+      "track_artist": "Joey Montana",
+      "tempo": 116.998,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.836
+    },
+    {
+      "track_id": "5AYu4sjnd68gu3NkfM856Y",
+      "track_name": "La Sirena",
+      "track_artist": "Luis Felipe Gonzalez",
+      "tempo": 100.358,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.858
+    },
+    {
+      "track_id": "72wEtgEkcLQ5x4F4ktiVSH",
+      "track_name": "Pa' Mayté",
+      "track_artist": "Carlos Vives",
+      "tempo": 123.851,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.871
+    },
+    {
+      "track_id": "5uRd1tmUAvfFGSPR5266Xp",
+      "track_name": "Tu Cariñito",
+      "track_artist": "Puerto Rican Power",
+      "tempo": 187.435,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.874
+    },
+    {
+      "track_id": "16LDbpqgCtvEZDQ5wfOWrj",
+      "track_name": "Nuestra Cancion",
+      "track_artist": "Elvis Crespo",
+      "tempo": 126.228,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.885
+    },
+    {
+      "track_id": "1siV5UzcXuFK5tMUVQ5KiM",
+      "track_name": "Amor Narcótico",
+      "track_artist": "ChiChi Peralta",
+      "tempo": 111.932,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.687
+    }
+  ]
+}

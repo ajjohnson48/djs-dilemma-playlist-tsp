@@ -1,0 +1,53 @@
+{
+  "name": "n004_1",
+  "set": "main",
+  "n": 4,
+  "seed": 24000041,
+  "playlist_id": "37i9dQZF1DXdnGF35OawbN",
+  "playlist_name": "Verano Forever",
+  "playlist_genre": "latin",
+  "playlist_songs": 24,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "3tOmzBrWaHg97FKgsqhhEd",
+      "track_name": "Destino",
+      "track_artist": "Greeicy",
+      "tempo": 188.124,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.761
+    },
+    {
+      "track_id": "6VxuSFyAV3AjGsmI4GQq8d",
+      "track_name": "Haz Lo Que Quieras",
+      "track_artist": "Haze",
+      "tempo": 100.002,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.777
+    },
+    {
+      "track_id": "6WrI0LAC5M1Rw2MnX2ZvEg",
+      "track_name": "Don't Start Now",
+      "track_artist": "Dua Lipa",
+      "tempo": 123.941,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.793
+    },
+    {
+      "track_id": "6ORMS8Ep717H3vzQFahFiy",
+      "track_name": "Cariño Mío",
+      "track_artist": "Chyno Miranda",
+      "tempo": 112.008,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.751
+    }
+  ]
+}

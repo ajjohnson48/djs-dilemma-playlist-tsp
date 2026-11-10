@@ -1,0 +1,113 @@
+{
+  "name": "n010_2",
+  "set": "main",
+  "n": 10,
+  "seed": 24000102,
+  "playlist_id": "3Dr4NKbsFQ2m7tmPxGRroO",
+  "playlist_name": "Electro Swing",
+  "playlist_genre": "edm",
+  "playlist_songs": 81,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "03ERbwKRWWdgPz60LOwrKy",
+      "track_name": "My Bad Alice",
+      "track_artist": "Jenova Collective",
+      "tempo": 130.032,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.974
+    },
+    {
+      "track_id": "38y2r6F9E3VutUPgBlcnpc",
+      "track_name": "Butterfly - Wolfgang Lohr Remix",
+      "track_artist": "Swingrowers",
+      "tempo": 125.994,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.972
+    },
+    {
+      "track_id": "14RrzxMs07EhE8bUso5Pso",
+      "track_name": "Mambo Rap",
+      "track_artist": "Parov Stelar",
+      "tempo": 119.985,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.837
+    },
+    {
+      "track_id": "6ptpOr9mCnqingjjObKd12",
+      "track_name": "The Cat Came Back - Bdd Remix Edit",
+      "track_artist": "Luca Lento",
+      "tempo": 126.95,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.932
+    },
+    {
+      "track_id": "7aNTFhSXwUtXWP063Y46rV",
+      "track_name": "As You Will",
+      "track_artist": "Wolfgang Lohr",
+      "tempo": 123.034,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.845
+    },
+    {
+      "track_id": "6oFrnNtYCU1oswN3sz5cP4",
+      "track_name": "Wochenend Und Sonnenschein (Electro Swing)",
+      "track_artist": "Wolfgang Lohr",
+      "tempo": 124.056,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.89
+    },
+    {
+      "track_id": "15tFVhuNMklFTudioIzRF5",
+      "track_name": "Take It Easy",
+      "track_artist": "Carola Jasmins",
+      "tempo": 115.006,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.827
+    },
+    {
+      "track_id": "4Vjc2hFx7GT7YtyfRmomgR",
+      "track_name": "Street Lamp Swing",
+      "track_artist": "Dirty Honkers",
+      "tempo": 99.792,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.619
+    },
+    {
+      "track_id": "5kAbhPC9z3sJEfQQxaoMfu",
+      "track_name": "Otto Croy",
+      "track_artist": "OdjBox",
+      "tempo": 110.984,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.918
+    },
+    {
+      "track_id": "2Ag6FZjxfu3raD2EgmPfYq",
+      "track_name": "Moonlight Jive",
+      "track_artist": "Proleter",
+      "tempo": 98.962,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.624
+    }
+  ]
+}

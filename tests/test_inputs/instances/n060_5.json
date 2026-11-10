@@ -1,0 +1,613 @@
+{
+  "name": "n060_5",
+  "set": "main",
+  "n": 60,
+  "seed": 24000605,
+  "playlist_id": "07zF8MjQPsiYUXiAIGZ5TA",
+  "playlist_name": "The Sound of Urban Contemporary",
+  "playlist_genre": "r&b",
+  "playlist_songs": 99,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "4Wtk0YYWUcx1JYicaq5Jd0",
+      "track_name": "It's All About Me",
+      "track_artist": "Mýa",
+      "tempo": 137.039,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.501
+    },
+    {
+      "track_id": "4fgQMbN9r8d9V2exSTsLFs",
+      "track_name": "For You",
+      "track_artist": "Kenny Lattimore",
+      "tempo": 137.693,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.42
+    },
+    {
+      "track_id": "2xRYnHQdLD9ketvC01UYYT",
+      "track_name": "It Won't Stop (feat. Chris Brown)",
+      "track_artist": "Sevyn Streeter",
+      "tempo": 119.992,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.574
+    },
+    {
+      "track_id": "18sytW2s53Of6NVudQyUlH",
+      "track_name": "Breakin' My Heart (Pretty Brown Eyes)",
+      "track_artist": "Mint Condition",
+      "tempo": 137.213,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.52
+    },
+    {
+      "track_id": "0fgZUSa7D7aVvv3GfO0A1n",
+      "track_name": "Post to Be (feat. Chris Brown & Jhene Aiko)",
+      "track_artist": "Omarion",
+      "tempo": 97.448,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.676
+    },
+    {
+      "track_id": "5xE7sFTlv2yrG9mmhDSpdq",
+      "track_name": "Come and Talk to Me - Remix",
+      "track_artist": "Jodeci",
+      "tempo": 172.168,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.657
+    },
+    {
+      "track_id": "1vbe9sh7U9vdMceAhitWr2",
+      "track_name": "Can You Stand The Rain",
+      "track_artist": "New Edition",
+      "tempo": 143.319,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.369
+    },
+    {
+      "track_id": "7f1Dmr246cJ9uQYdbplTbh",
+      "track_name": "He Wasn't Man Enough",
+      "track_artist": "Toni Braxton",
+      "tempo": 88.009,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.947
+    },
+    {
+      "track_id": "4awnQTwynhz0j6Rk2ZwM6A",
+      "track_name": "Circle",
+      "track_artist": "Marques Houston",
+      "tempo": 127.997,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.662
+    },
+    {
+      "track_id": "58s4iqgXFzXhBndBkg2AaD",
+      "track_name": "Spend My Life with You",
+      "track_artist": "Eric Benét",
+      "tempo": 72.01,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.435
+    },
+    {
+      "track_id": "6BIcjFZIVDZxNAcofRFPx4",
+      "track_name": "So Gone",
+      "track_artist": "Monica",
+      "tempo": 81.975,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.552
+    },
+    {
+      "track_id": "0BTGqPIW9acmhhUmENkq5r",
+      "track_name": "If You Love Me",
+      "track_artist": "Brownstone",
+      "tempo": 95.137,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.583
+    },
+    {
+      "track_id": "6uQKuonTU8VKBz5SHZuQXD",
+      "track_name": "This Is How We Do It",
+      "track_artist": "Montell Jordan",
+      "tempo": 103.649,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.623
+    },
+    {
+      "track_id": "0XHt0UmBzFJy1KKigTZ0tN",
+      "track_name": "Complicated",
+      "track_artist": "Nivea",
+      "tempo": 113.979,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.613
+    },
+    {
+      "track_id": "174UISK3l7VRbigEHxEev7",
+      "track_name": "Can't You See (feat. The Notorious B.I.G.)",
+      "track_artist": "Total",
+      "tempo": 86.278,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.574
+    },
+    {
+      "track_id": "54Ev13Dca9qrYZDNLFUYpb",
+      "track_name": "Nothing In This World",
+      "track_artist": "KeKe Wyatt",
+      "tempo": 131.95,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.63
+    },
+    {
+      "track_id": "6mz1fBdKATx6qP4oP1I65G",
+      "track_name": "Pony",
+      "track_artist": "Ginuwine",
+      "tempo": 142.024,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.605
+    },
+    {
+      "track_id": "4h7wUvVV8Ff8UL7JqAByiL",
+      "track_name": "I Don't Wanna",
+      "track_artist": "Aaliyah",
+      "tempo": 129.999,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.573
+    },
+    {
+      "track_id": "0b5w1gamS9f239Sms9guAB",
+      "track_name": "They Don't Know",
+      "track_artist": "Jon B.",
+      "tempo": 125.858,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.388
+    },
+    {
+      "track_id": "6FTJuZtQZvmPPRFmrcno9J",
+      "track_name": "Bump, Bump, Bump",
+      "track_artist": "B2K",
+      "tempo": 95.509,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.685
+    },
+    {
+      "track_id": "2tEifcUedZAkWUnRB1O4E5",
+      "track_name": "Come Share My Love",
+      "track_artist": "Miki Howard",
+      "tempo": 81.482,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.531
+    },
+    {
+      "track_id": "2mp3sLUNQaJ025Lx5f4AAJ",
+      "track_name": "Must Be Nice",
+      "track_artist": "Lyfe Jennings",
+      "tempo": 82.942,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.401
+    },
+    {
+      "track_id": "3OQu3z3okKVmWxSXTTHak5",
+      "track_name": "Put That Woman First",
+      "track_artist": "Jaheim",
+      "tempo": 78.935,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.536
+    },
+    {
+      "track_id": "4cRR2gUTOerkUOW5iZpm91",
+      "track_name": "Feels Good",
+      "track_artist": "Tony! Toni! Toné!",
+      "tempo": 117.17,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.852
+    },
+    {
+      "track_id": "6Vas6h9lB5mmeVDXdFqlQA",
+      "track_name": "Freak Like Me",
+      "track_artist": "Adina Howard",
+      "tempo": 91.014,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.837
+    },
+    {
+      "track_id": "3l3xTXsUXeWlkPqzMs7mPD",
+      "track_name": "End Of The Road",
+      "track_artist": "Boyz II Men",
+      "tempo": 149.703,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.427
+    },
+    {
+      "track_id": "3B7i9OKRRmIsSBHEbJz58Y",
+      "track_name": "Grind with Me",
+      "track_artist": "Pretty Ricky",
+      "tempo": 136.518,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.538
+    },
+    {
+      "track_id": "6QnCf3tdlfCZLRcgfImwJb",
+      "track_name": "Made to Love Ya",
+      "track_artist": "Gerald Levert",
+      "tempo": 120.101,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.534
+    },
+    {
+      "track_id": "6mwA6YiKDjAUG8kWvRRUPh",
+      "track_name": "Back At One",
+      "track_artist": "Brian McKnight",
+      "tempo": 129.752,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.346
+    },
+    {
+      "track_id": "7lurcq2Yw96B1K0KOJAHxg",
+      "track_name": "Southside",
+      "track_artist": "Lloyd",
+      "tempo": 75.009,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.404
+    },
+    {
+      "track_id": "6TlRNJaezOdzdECnQeRuMM",
+      "track_name": "Bed",
+      "track_artist": "J. Holiday",
+      "tempo": 127.901,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.606
+    },
+    {
+      "track_id": "1jCsCYgzQQHk3bDJDuFbNi",
+      "track_name": "If I Ever Fall In Love",
+      "track_artist": "Shai",
+      "tempo": 143.994,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.205
+    },
+    {
+      "track_id": "1GrikfH0jDejDvrxo84n4P",
+      "track_name": "Together Again",
+      "track_artist": "Janet Jackson",
+      "tempo": 123.091,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.591
+    },
+    {
+      "track_id": "0v9kGNjkKdQUdDoBIuiph4",
+      "track_name": "My Prerogative",
+      "track_artist": "Bobby Brown",
+      "tempo": 110.172,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.62
+    },
+    {
+      "track_id": "7H6ev70Weq6DdpZyyTmUXk",
+      "track_name": "Say My Name",
+      "track_artist": "Destiny's Child",
+      "tempo": 138.009,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.678
+    },
+    {
+      "track_id": "6iWs0J0CnadMMbxLQtZrCG",
+      "track_name": "I Can't Stop Loving You",
+      "track_artist": "Kem",
+      "tempo": 141.193,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.297
+    },
+    {
+      "track_id": "5MPxgVGxq79wcoNKtlRaTf",
+      "track_name": "You Are My Lady",
+      "track_artist": "Freddie Jackson",
+      "tempo": 91.437,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.254
+    },
+    {
+      "track_id": "5PMKzsUsTpZZGsCcJBuhP2",
+      "track_name": "U Know What's Up (feat. Lisa \"Left Eye\" Lopes)",
+      "track_artist": "Donell Jones",
+      "tempo": 103.032,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.543
+    },
+    {
+      "track_id": "5XWaXNh3jEy29P1S7Ug1v5",
+      "track_name": "I'm Blessed",
+      "track_artist": "Charlie Wilson",
+      "tempo": 160.017,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.696
+    },
+    {
+      "track_id": "2PN3gbuBn5WBEwrEJH3xiu",
+      "track_name": "sobeautiful",
+      "track_artist": "Musiq Soulchild",
+      "tempo": 133.987,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.562
+    },
+    {
+      "track_id": "58FUwmyGUqkt53YPUcm7cJ",
+      "track_name": "Knock You Down",
+      "track_artist": "Keri Hilson",
+      "tempo": 155.165,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.877
+    },
+    {
+      "track_id": "0Z9FRM5zukGVagh8TVSdrI",
+      "track_name": "My, My, My",
+      "track_artist": "Johnny Gill",
+      "tempo": 74.033,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.596
+    },
+    {
+      "track_id": "3fLBmhcgWkPI47LfVQ8paB",
+      "track_name": "Love and War",
+      "track_artist": "Tamar Braxton",
+      "tempo": 179.919,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.58
+    },
+    {
+      "track_id": "6rbhWExtuchhpLC5fHnB8n",
+      "track_name": "Motivation",
+      "track_artist": "Kelly Rowland",
+      "tempo": 140.889,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.672
+    },
+    {
+      "track_id": "6l4TNbfPtNAOOlGIfceSaO",
+      "track_name": "Ascension (Don't Ever Wonder)",
+      "track_artist": "Maxwell",
+      "tempo": 96.038,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.471
+    },
+    {
+      "track_id": "1CAw3ethNuSDPf3E7luSFF",
+      "track_name": "Faded Pictures",
+      "track_artist": "Case",
+      "tempo": 82.011,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.511
+    },
+    {
+      "track_id": "5mNV8Mz59bzyuQ53gTw0c0",
+      "track_name": "Where the Party At (feat. Nelly)",
+      "track_artist": "Jagged Edge",
+      "tempo": 129.491,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.661
+    },
+    {
+      "track_id": "69QIVIjPMnI1ABLBqh9P1b",
+      "track_name": "Twisted",
+      "track_artist": "Keith Sweat",
+      "tempo": 175.849,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.514
+    },
+    {
+      "track_id": "0n4bITAu0Y0nigrz3MFJMb",
+      "track_name": "Blurred Lines",
+      "track_artist": "Robin Thicke",
+      "tempo": 119.993,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.599
+    },
+    {
+      "track_id": "3c6afiysmB7OnxQzzSqRfD",
+      "track_name": "So Into You",
+      "track_artist": "Tamia",
+      "tempo": 184.374,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.479
+    },
+    {
+      "track_id": "5HrVgmO1govSOrPUehW1VV",
+      "track_name": "On My Own",
+      "track_artist": "Patti LaBelle",
+      "tempo": 92.093,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.402
+    },
+    {
+      "track_id": "5yGTQzYbEdY6B9RFZJypgt",
+      "track_name": "Rhythm Of The Night",
+      "track_artist": "DeBarge",
+      "tempo": 115.142,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.759
+    },
+    {
+      "track_id": "125dAqUSmX1nOG50fBz9vb",
+      "track_name": "Beauty",
+      "track_artist": "Dru Hill",
+      "tempo": 119.787,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.279
+    },
+    {
+      "track_id": "3vMIAawCfJdR6A86JGqLc5",
+      "track_name": "4AM",
+      "track_artist": "Melanie Fiona",
+      "tempo": 128.399,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.445
+    },
+    {
+      "track_id": "0NBHHa8wwwmBnn3aAzX5wJ",
+      "track_name": "Summer Rain",
+      "track_artist": "Carl Thomas",
+      "tempo": 186.081,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.627
+    },
+    {
+      "track_id": "3OUApyz3jDB3syGUNGqB1d",
+      "track_name": "How You Gonna Act Like That",
+      "track_artist": "Tyrese",
+      "tempo": 112.913,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.521
+    },
+    {
+      "track_id": "2Vlk8O848wZuu9CLWnAYSb",
+      "track_name": "A Couple Of Forevers",
+      "track_artist": "Chrisette Michele",
+      "tempo": 116.293,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.452
+    },
+    {
+      "track_id": "4Ilen0VxPEsVRLpnePji8P",
+      "track_name": "Slow Down - 12\" Version",
+      "track_artist": "Bobby V.",
+      "tempo": 186.048,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.732
+    },
+    {
+      "track_id": "3r0Rhl5Zdo9YjACZNsaBvN",
+      "track_name": "Nite and Day",
+      "track_artist": "Al B. Sure!",
+      "tempo": 92.097,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.477
+    },
+    {
+      "track_id": "174rZBKJAqD10VBnOjlQQ3",
+      "track_name": "How Do I Breathe",
+      "track_artist": "Mario",
+      "tempo": 97.956,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.455
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "name": "n030_4",
+  "set": "main",
+  "n": 30,
+  "seed": 24000304,
+  "playlist_id": "37i9dQZF1DX4OjfOteYnH8",
+  "playlist_name": "Flow Selecto",
+  "playlist_genre": "rap",
+  "playlist_songs": 39,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "7bKssEnDzj8sNo5gOuyJDl",
+      "track_name": "Difícil",
+      "track_artist": "ICON",
+      "tempo": 91.99,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.634
+    },
+    {
+      "track_id": "6AWKtjjv0R9WnYXqbokH12",
+      "track_name": "No Te Dejas",
+      "track_artist": "D-Note The Beatllionare",
+      "tempo": 92.018,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.73
+    },
+    {
+      "track_id": "0iQmZXv7e8EHcmJmHpZX3o",
+      "track_name": "Eres Top",
+      "track_artist": "Ozuna",
+      "tempo": 100.022,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.622
+    },
+    {
+      "track_id": "7tjlKy75efLaSz5JYJq9Ru",
+      "track_name": "Perriando",
+      "track_artist": "Reykon",
+      "tempo": 179.967,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.624
+    },
+    {
+      "track_id": "2y6EbYibgxMVQ0T5YjZYWN",
+      "track_name": "TE SUPERÉ",
+      "track_artist": "Becky G",
+      "tempo": 176.027,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.783
+    },
+    {
+      "track_id": "4mOXPQEZLD85vyLCfOWV7Z",
+      "track_name": "Bailame Así",
+      "track_artist": "Myke Towers",
+      "tempo": 89.004,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.94
+    },
+    {
+      "track_id": "0D3wXKkXF8EskL5ipBnYl7",
+      "track_name": "Canam",
+      "track_artist": "Farruko",
+      "tempo": 151.932,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.745
+    },
+    {
+      "track_id": "7wQQLVAxrmY4fox5GKasHX",
+      "track_name": "Video Llamada",
+      "track_artist": "Arcangel",
+      "tempo": 101.053,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.634
+    },
+    {
+      "track_id": "1UPv6g8BKczPfZpqztTTiT",
+      "track_name": "Tu Boca",
+      "track_artist": "Beéle",
+      "tempo": 95.065,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.605
+    },
+    {
+      "track_id": "4EnBmpGjcTOG5FEZa6rz83",
+      "track_name": "Evidencia",
+      "track_artist": "Baby Rasta & Gringo",
+      "tempo": 93.05,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.776
+    },
+    {
+      "track_id": "64IRsSyqwD0CBbFAfrR0rT",
+      "track_name": "Mami",
+      "track_artist": "Paloma Mami",
+      "tempo": 95.018,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.717
+    },
+    {
+      "track_id": "0lbhKycRyqkOMKZ6thzfU4",
+      "track_name": "Mi Error - Remix",
+      "track_artist": "Eladio Carrion",
+      "tempo": 174.021,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.841
+    },
+    {
+      "track_id": "4aN4QlhHVjgvXYkF3hlW2b",
+      "track_name": "Otra Noche Más - Remix",
+      "track_artist": "Jay Wheeler",
+      "tempo": 90.021,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.681
+    },
+    {
+      "track_id": "5NOHsDSfLIH45y3i9PfRyh",
+      "track_name": "Fantasmita - Remix",
+      "track_artist": "Casper Magico",
+      "tempo": 173.939,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.87
+    },
+    {
+      "track_id": "6xKajuvfA6d4mfv7HhxYp2",
+      "track_name": "Desde Que Te Conocí",
+      "track_artist": "Jonna Torres",
+      "tempo": 181.435,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.676
+    },
+    {
+      "track_id": "3rZxzqH3vl8yY0BTL4lzxL",
+      "track_name": "En Cero - Remix",
+      "track_artist": "Yandel",
+      "tempo": 92.995,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.782
+    },
+    {
+      "track_id": "3C4KPCcAUNRviPtazWy39H",
+      "track_name": "Trampa (feat. Zion & Lennox)",
+      "track_artist": "Prince Royce",
+      "tempo": 100.064,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.829
+    },
+    {
+      "track_id": "3TcHjpCQ1s2l5JErq5Goki",
+      "track_name": "Vacilón",
+      "track_artist": "iZaak",
+      "tempo": 166.009,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.745
+    },
+    {
+      "track_id": "7JUvz8eMJTJYJ1dHYUcK7y",
+      "track_name": "Loco por Verte",
+      "track_artist": "Los Hitmen",
+      "tempo": 159.904,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.521
+    },
+    {
+      "track_id": "7busfkOzRWvXsi009i3FUO",
+      "track_name": "Fanático",
+      "track_artist": "Maxiolly",
+      "tempo": 169.979,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.658
+    },
+    {
+      "track_id": "4RaWbMItxVbuUExNkFsITP",
+      "track_name": "La Jeepeta",
+      "track_artist": "Nio Garcia",
+      "tempo": 175.933,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.726
+    },
+    {
+      "track_id": "6W7rpcXo9vWeDKY0HWM2e6",
+      "track_name": "La Prision",
+      "track_artist": "Nengo Flow",
+      "tempo": 90.118,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.783
+    },
+    {
+      "track_id": "0oeF5V2gTRUnAdG7BtaABA",
+      "track_name": "Me Pichea",
+      "track_artist": "Casper Magico",
+      "tempo": 95.075,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.765
+    },
+    {
+      "track_id": "1W3PmIlBplo5X5T67yLmY5",
+      "track_name": "Rehén",
+      "track_artist": "Arcangel",
+      "tempo": 186.034,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.682
+    },
+    {
+      "track_id": "4MxYiw28F30NGOaTZ1ySqd",
+      "track_name": "BOTA FUEGO (feat. Dímelo Flow, Justin Quiles & Lenny Tavárez) - Remix",
+      "track_artist": "Mau y Ricky",
+      "tempo": 175.884,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.886
+    },
+    {
+      "track_id": "6qhgi3McyMuwZv2GLR2aHP",
+      "track_name": "MIAmi Ye",
+      "track_artist": "Roco",
+      "tempo": 99.994,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.859
+    },
+    {
+      "track_id": "5KFx45L84KmBINWLh6TEiL",
+      "track_name": "Demasiado Tarde",
+      "track_artist": "Micro Tdh",
+      "tempo": 129.985,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.556
+    },
+    {
+      "track_id": "45tGi5L8jSUDHy1RC714jl",
+      "track_name": "Perriandote",
+      "track_artist": "Myke Towers",
+      "tempo": 168.92,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.631
+    },
+    {
+      "track_id": "3iQOfefMGDVDwo8dZoco8T",
+      "track_name": "Porfa",
+      "track_artist": "Feid",
+      "tempo": 83.982,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.549
+    },
+    {
+      "track_id": "1NkNSncDRaf3VSlNjQHTa8",
+      "track_name": "Lento",
+      "track_artist": "Nio Garcia",
+      "tempo": 188.044,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.556
+    }
+  ]
+}

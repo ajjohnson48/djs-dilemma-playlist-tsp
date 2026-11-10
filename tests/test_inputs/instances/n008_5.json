@@ -1,0 +1,93 @@
+{
+  "name": "n008_5",
+  "set": "main",
+  "n": 8,
+  "seed": 24000085,
+  "playlist_id": "39IFMVQdRNdb7kVfyTvHjM",
+  "playlist_name": "Gangsta Rap/90's Hip-Hop",
+  "playlist_genre": "rap",
+  "playlist_songs": 63,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "6bc5RKT0IZyUnyfOaH4eNl",
+      "track_name": "My Life (feat. YK Osiris)",
+      "track_artist": "Jae Mansa",
+      "tempo": 155.055,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.742
+    },
+    {
+      "track_id": "6aQOdVS4SLBoCk4ZDfFEPg",
+      "track_name": "Arabian Knights",
+      "track_artist": "Mishaal",
+      "tempo": 75.992,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.388
+    },
+    {
+      "track_id": "4w7yrP4RAeeyhfG9nJqQvS",
+      "track_name": "I Don't Fuck With You",
+      "track_artist": "Big Sean",
+      "tempo": 97.972,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.733
+    },
+    {
+      "track_id": "2Q7sv9S6AaKBjNn7DKIJKD",
+      "track_name": "Spend Some Time",
+      "track_artist": "Eminem",
+      "tempo": 83.659,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.61
+    },
+    {
+      "track_id": "42LiXQn3xibOEodtBMoJp3",
+      "track_name": "Drop The Bomb On 'Em",
+      "track_artist": "Eminem",
+      "tempo": 91.989,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.693
+    },
+    {
+      "track_id": "0eJzykWzPq1TW7hrvMxKc9",
+      "track_name": "I Made It (feat. Trick Trick)",
+      "track_artist": "D12",
+      "tempo": 90.018,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.658
+    },
+    {
+      "track_id": "2qOm7ukLyHUXWyR4ZWLwxA",
+      "track_name": "It Was A Good Day",
+      "track_artist": "Ice Cube",
+      "tempo": 82.356,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.744
+    },
+    {
+      "track_id": "2mVdGXEfBzV1yJNq64nvVy",
+      "track_name": "Holdin on All Day",
+      "track_artist": "Jeriqo",
+      "tempo": 143.583,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.647
+    }
+  ]
+}

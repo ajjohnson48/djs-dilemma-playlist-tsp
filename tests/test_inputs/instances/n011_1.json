@@ -1,0 +1,123 @@
+{
+  "name": "n011_1",
+  "set": "main",
+  "n": 11,
+  "seed": 24000111,
+  "playlist_id": "2oivDYqm1dQK4KbwVJTaf6",
+  "playlist_name": "Tropical House 2020",
+  "playlist_genre": "latin",
+  "playlist_songs": 82,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0la7YuIt0UPKZmx4Q3xnqN",
+      "track_name": "Please Don't Go",
+      "track_artist": "SRTW",
+      "tempo": 119.964,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.53
+    },
+    {
+      "track_id": "0BGDxbVSbFN9eKHFFbDNzL",
+      "track_name": "Lose It All",
+      "track_artist": "James Carter",
+      "tempo": 173.931,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.756
+    },
+    {
+      "track_id": "4QmX6NWDXToguEWGirkAA5",
+      "track_name": "Alright",
+      "track_artist": "NLSN",
+      "tempo": 112.054,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.734
+    },
+    {
+      "track_id": "05QSh6nyG3AEBVUTrJPgIk",
+      "track_name": "Take Me Higher",
+      "track_artist": "Bogenhausen",
+      "tempo": 120.906,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.85
+    },
+    {
+      "track_id": "2OVzmJZRQ5Kl2kRewDsQus",
+      "track_name": "Stranger - Dualities Remix",
+      "track_artist": "Ruhde",
+      "tempo": 120.002,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.799
+    },
+    {
+      "track_id": "2gHCys9k2MuEWXNnPvzWmb",
+      "track_name": "Coming Home",
+      "track_artist": "Citna",
+      "tempo": 119.997,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.566
+    },
+    {
+      "track_id": "7ehQWfxXFsY21fez0xjxgf",
+      "track_name": "First Time Lovers",
+      "track_artist": "NLSN",
+      "tempo": 107.941,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.74
+    },
+    {
+      "track_id": "1CwLl4IIMSeEtwsyZ6fdzh",
+      "track_name": "Hit and Run",
+      "track_artist": "Goldbird",
+      "tempo": 110.004,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.687
+    },
+    {
+      "track_id": "0sSR1w67eahakowkEpWVln",
+      "track_name": "Pure Shores",
+      "track_artist": "Meynberg",
+      "tempo": 122.021,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.648
+    },
+    {
+      "track_id": "2sZGmtVUX89JIhO0JIyryO",
+      "track_name": "Geronimo",
+      "track_artist": "Max Lean",
+      "tempo": 122.86,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.688
+    },
+    {
+      "track_id": "3YPhgbRDotBitv4FQBnoum",
+      "track_name": "Just Stay",
+      "track_artist": "Mauve",
+      "tempo": 120.021,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.426
+    }
+  ]
+}

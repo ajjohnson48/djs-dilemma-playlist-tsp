@@ -1,0 +1,183 @@
+{
+  "name": "n017_1",
+  "set": "main",
+  "n": 17,
+  "seed": 24000171,
+  "playlist_id": "44bkJI1QGkT2O0GYJSsbkp",
+  "playlist_name": "Badass Rock",
+  "playlist_genre": "rap",
+  "playlist_songs": 98,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "2AYzOAV74uB3YahrDHiYxV",
+      "track_name": "How We Do It",
+      "track_artist": "Royal Deluxe",
+      "tempo": 76.989,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.727
+    },
+    {
+      "track_id": "3G58YAOF6553O7jNneeEId",
+      "track_name": "Hello To Oblivion",
+      "track_artist": "Formula",
+      "tempo": 118.316,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.809
+    },
+    {
+      "track_id": "7kKLHjFif3r0HG5YyBTv6d",
+      "track_name": "I'm a Wanted Man",
+      "track_artist": "Royal Deluxe",
+      "tempo": 164.644,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.596
+    },
+    {
+      "track_id": "0XEUKN8CnHAKNmWmK1FG0d",
+      "track_name": "The Heat",
+      "track_artist": "The Bones of J.R. Jones",
+      "tempo": 92.992,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.841
+    },
+    {
+      "track_id": "5VXfsQX2NYS9USmDgVyys0",
+      "track_name": "Call Me Devil",
+      "track_artist": "Friends in Tokyo",
+      "tempo": 62.469,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.733
+    },
+    {
+      "track_id": "5c4X3PrLDtzAqXOWDtfX2t",
+      "track_name": "Whiskey Fever",
+      "track_artist": "Dorothy",
+      "tempo": 126.016,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.835
+    },
+    {
+      "track_id": "0ps0e9UUY3XgEajDj6jYAV",
+      "track_name": "Sweet Things",
+      "track_artist": "The Pretty Reckless",
+      "tempo": 77.511,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.971
+    },
+    {
+      "track_id": "0rkcFGA6XEVd2XV2JI6msk",
+      "track_name": "When Love Comes To Town",
+      "track_artist": "U2",
+      "tempo": 115.51,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.665
+    },
+    {
+      "track_id": "08PjS6opdc0vLlaf0Z7YIl",
+      "track_name": "Dogs of War",
+      "track_artist": "Blues Saraceno",
+      "tempo": 94.2,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.439
+    },
+    {
+      "track_id": "3mMLNYqksF82jffNPJseaz",
+      "track_name": "Wicked Games",
+      "track_artist": "The Hot Damns",
+      "tempo": 84.975,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.543
+    },
+    {
+      "track_id": "7bNFkCSO1ofu3uzr6voY7T",
+      "track_name": "Just Got Paid",
+      "track_artist": "ZZ Top",
+      "tempo": 99.93,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.687
+    },
+    {
+      "track_id": "5GoaMYsGRwJa1kHT2WL6Hw",
+      "track_name": "Search and Destroy",
+      "track_artist": "All Good Things",
+      "tempo": 123.016,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.888
+    },
+    {
+      "track_id": "1ohphTiYoW84NPGpPY6HW6",
+      "track_name": "Love Is Pain",
+      "track_artist": "Joan Jett & The Blackhearts",
+      "tempo": 112.012,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.887
+    },
+    {
+      "track_id": "0LL2iuwjFIObiUEiC5SedP",
+      "track_name": "All For One",
+      "track_artist": "The Phantoms",
+      "tempo": 66.503,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.721
+    },
+    {
+      "track_id": "1DG8aQMP3dS9Pxf1lUnKh4",
+      "track_name": "That Thing You Do",
+      "track_artist": "Ellem",
+      "tempo": 119.979,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.937
+    },
+    {
+      "track_id": "3PrPbuCs02pv3jZtWieaFa",
+      "track_name": "Die of Thirst",
+      "track_artist": "Gorilla Pulp",
+      "tempo": 130.803,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.544
+    },
+    {
+      "track_id": "3xKLnqf5nBIm5WFvFmhWDX",
+      "track_name": "Changed Man",
+      "track_artist": "Michael Burks",
+      "tempo": 120.552,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.94
+    }
+  ]
+}

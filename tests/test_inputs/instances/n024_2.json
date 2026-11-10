@@ -1,0 +1,253 @@
+{
+  "name": "n024_2",
+  "set": "main",
+  "n": 24,
+  "seed": 24000242,
+  "playlist_id": "37i9dQZF1DWXRqgorJj26U",
+  "playlist_name": "Rock Classics",
+  "playlist_genre": "rock",
+  "playlist_songs": 98,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "32kgOw8wejH7zUhtXCM8DH",
+      "track_name": "More Than a Feeling",
+      "track_artist": "Boston",
+      "tempo": 108.736,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.682
+    },
+    {
+      "track_id": "1lhpxZT57yw5toGJtt8fGE",
+      "track_name": "Old Time Rock & Roll",
+      "track_artist": "Bob Seger",
+      "tempo": 124.127,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.931
+    },
+    {
+      "track_id": "1fDsrQ23eTAVFElUMaf38X",
+      "track_name": "American Pie",
+      "track_artist": "Don McLean",
+      "tempo": 138.45,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.481
+    },
+    {
+      "track_id": "5e6x5YRnMJIKvYpZxLqdpH",
+      "track_name": "Fortunate Son",
+      "track_artist": "Creedence Clearwater Revival",
+      "tempo": 132.31,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.746
+    },
+    {
+      "track_id": "2udGjDmpK1dH9VGyw7nrei",
+      "track_name": "Cocaine",
+      "track_artist": "Eric Clapton",
+      "tempo": 105.266,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.502
+    },
+    {
+      "track_id": "2vX5WL7s6UdeQyweZEx7PP",
+      "track_name": "Walk This Way",
+      "track_artist": "Aerosmith",
+      "tempo": 108.531,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.785
+    },
+    {
+      "track_id": "6FBmHx1FuaSnTnnnaThgbF",
+      "track_name": "Cum on Feel the Noize",
+      "track_artist": "Quiet Riot",
+      "tempo": 145.439,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.908
+    },
+    {
+      "track_id": "1Ly0ssAgeM7YqdHptao8Oe",
+      "track_name": "Paranoid",
+      "track_artist": "Black Sabbath",
+      "tempo": 162.721,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.619
+    },
+    {
+      "track_id": "5UwbnHhjnbinJH8TefuQfN",
+      "track_name": "Long Cool Woman (In a Black Dress) - 1999 Remaster",
+      "track_artist": "The Hollies",
+      "tempo": 138.923,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.868
+    },
+    {
+      "track_id": "6NxsCnLeLd8Ai1TrgGxzIx",
+      "track_name": "Bad Moon Rising",
+      "track_artist": "Creedence Clearwater Revival",
+      "tempo": 89.837,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.762
+    },
+    {
+      "track_id": "4nuUssdgKFy2QyYHHNkZQW",
+      "track_name": "Sunday Bloody Sunday - Remastered 2008",
+      "track_artist": "U2",
+      "tempo": 101.174,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.944
+    },
+    {
+      "track_id": "6Qg7cgN1oZ5mG5nZe9UG0X",
+      "track_name": "Behind Blue Eyes - Original Album Version",
+      "track_artist": "The Who",
+      "tempo": 127.084,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.518
+    },
+    {
+      "track_id": "43DeSV93pJPT4lCZaWZ6b1",
+      "track_name": "The Boys Are Back In Town",
+      "track_artist": "Thin Lizzy",
+      "tempo": 80.823,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.706
+    },
+    {
+      "track_id": "5BIMPccDwShpXq784RJlJp",
+      "track_name": "Enter Sandman",
+      "track_artist": "Metallica",
+      "tempo": 123.331,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.824
+    },
+    {
+      "track_id": "63OFKbMaZSDZ4wtesuuq6f",
+      "track_name": "Born To Be Wild",
+      "track_artist": "Steppenwolf",
+      "tempo": 145.928,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.71
+    },
+    {
+      "track_id": "6KTv0Z8BmVqM7DPxbGzpVC",
+      "track_name": "Rock And Roll All Nite",
+      "track_artist": "KISS",
+      "tempo": 144.774,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.929
+    },
+    {
+      "track_id": "3qT4bUD1MaWpGrTwcvguhb",
+      "track_name": "Black Dog - Remaster",
+      "track_artist": "Led Zeppelin",
+      "tempo": 81.394,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.864
+    },
+    {
+      "track_id": "6XUHsYE38CEbYunT983O9G",
+      "track_name": "Give A Little Bit",
+      "track_artist": "Supertramp",
+      "tempo": 90.767,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.818
+    },
+    {
+      "track_id": "6cr6UDpkjEaMQ80OjWqEBQ",
+      "track_name": "Sultans of Swing",
+      "track_artist": "Dire Straits",
+      "tempo": 148.217,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.868
+    },
+    {
+      "track_id": "2LawezPeJhN4AWuSB0GtAU",
+      "track_name": "Have You Ever Seen The Rain",
+      "track_artist": "Creedence Clearwater Revival",
+      "tempo": 116.109,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.697
+    },
+    {
+      "track_id": "3x2bXiU0o4WbsPkawXlfDA",
+      "track_name": "Who Are You",
+      "track_artist": "The Who",
+      "tempo": 156.371,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.661
+    },
+    {
+      "track_id": "57JVGBtBLCfHw2muk5416J",
+      "track_name": "Another One Bites The Dust - Remastered 2011",
+      "track_artist": "Queen",
+      "tempo": 109.975,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.528
+    },
+    {
+      "track_id": "4d8CxkF9zNGiHWd7lUqyOo",
+      "track_name": "Rock’N Me - Alternate Version 1",
+      "track_artist": "Steve Miller Band",
+      "tempo": 129.381,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.854
+    },
+    {
+      "track_id": "5MxNLUsfh7uzROypsoO5qe",
+      "track_name": "Dream On",
+      "track_artist": "Aerosmith",
+      "tempo": 160.9,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.433
+    }
+  ]
+}

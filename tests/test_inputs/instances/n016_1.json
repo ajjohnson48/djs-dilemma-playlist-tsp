@@ -1,0 +1,173 @@
+{
+  "name": "n016_1",
+  "set": "main",
+  "n": 16,
+  "seed": 24000161,
+  "playlist_id": "54XvQQsViMBwjO1ws2o2wx",
+  "playlist_name": "New House   ‍",
+  "playlist_genre": "edm",
+  "playlist_songs": 97,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "1bZCA8kaaYYIMpU3Mh7R7U",
+      "track_name": "Made For You",
+      "track_artist": "John De Sohn",
+      "tempo": 149.955,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.673
+    },
+    {
+      "track_id": "3dTmgecC7MCMbteWjf8Ls7",
+      "track_name": "Can't Get Over You",
+      "track_artist": "KVSH",
+      "tempo": 123.002,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.795
+    },
+    {
+      "track_id": "63x2ylSiGxGU7dG54upqI4",
+      "track_name": "Riding Shotgun (feat. Bonnie McKee) - Ryan Riback Remix",
+      "track_artist": "Kygo",
+      "tempo": 102.016,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.743
+    },
+    {
+      "track_id": "2UPXQ1UumX1qBh8COMbo6K",
+      "track_name": "Staring At The Sun",
+      "track_artist": "Vanic",
+      "tempo": 105.034,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.737
+    },
+    {
+      "track_id": "10LsIFdrT9iJrFelDP1EYW",
+      "track_name": "Ignite (feat. SEUNGRI) - Different Heaven Remix",
+      "track_artist": "K-391",
+      "tempo": 100.004,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.801
+    },
+    {
+      "track_id": "5Xt5iEbljmwJW51LMTQ6Nx",
+      "track_name": "What About Us - Cash Cash Remix",
+      "track_artist": "P!nk",
+      "tempo": 122.801,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.797
+    },
+    {
+      "track_id": "0dowxVQPIR50MS1lqLE0om",
+      "track_name": "Go to Sleep - John De Sohn Remix",
+      "track_artist": "John De Sohn",
+      "tempo": 124.994,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.855
+    },
+    {
+      "track_id": "7e7hic6gtPVhOrVVIZMIWr",
+      "track_name": "Malibu - The Him Remix",
+      "track_artist": "Miley Cyrus",
+      "tempo": 125.002,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.675
+    },
+    {
+      "track_id": "7IWTIkiWGWNQyYfOLdMrGD",
+      "track_name": "Burn Out (feat. Dewain Whitmore)",
+      "track_artist": "Martin Garrix",
+      "tempo": 127.877,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.722
+    },
+    {
+      "track_id": "2pEJjOaIpVvp1gC0N40ehs",
+      "track_name": "The Rhythm of the Night",
+      "track_artist": "Sean Finn",
+      "tempo": 125.964,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.944
+    },
+    {
+      "track_id": "5wM4n7Y50JPMOwdJPZFL5G",
+      "track_name": "Is It Real? (feat. Salena Mastroianni)",
+      "track_artist": "Tobtok",
+      "tempo": 124.037,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.875
+    },
+    {
+      "track_id": "4fK2NU9UyQJV74ZGiSVYsr",
+      "track_name": "Carry On - Nicky Romero Remix",
+      "track_artist": "Kygo",
+      "tempo": 125.655,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.684
+    },
+    {
+      "track_id": "4lharVQjYNhByFR8dSHkMA",
+      "track_name": "Don't Want You Back",
+      "track_artist": "Bakermat",
+      "tempo": 125.997,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.862
+    },
+    {
+      "track_id": "3GE52DOmiSQ2R3FHGmYSif",
+      "track_name": "We Got It All (feat. MPH)",
+      "track_artist": "Sick Individuals",
+      "tempo": 107.968,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.744
+    },
+    {
+      "track_id": "2MAkRdJohGSnQJXNcRZPIs",
+      "track_name": "Safe Place",
+      "track_artist": "Pelago",
+      "tempo": 119.991,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.694
+    },
+    {
+      "track_id": "5XUNFwRuBVEwL3ilsNSIfT",
+      "track_name": "Solo Dance - Club Mix",
+      "track_artist": "Martin Jensen",
+      "tempo": 122.983,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.837
+    }
+  ]
+}

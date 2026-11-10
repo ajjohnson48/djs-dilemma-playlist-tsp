@@ -1,0 +1,1013 @@
+{
+  "name": "n100_1",
+  "set": "main",
+  "n": 100,
+  "seed": 24001001,
+  "playlist_id": "4NlAd9NpIa92IjErMyAriM",
+  "playlist_name": "Chillout & Remixes 💜",
+  "playlist_genre": "pop",
+  "playlist_songs": 100,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "1a5Yu5L18qNxVhXx38njON",
+      "track_name": "Hear Me Now",
+      "track_artist": "Alok",
+      "tempo": 121.996,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.43
+    },
+    {
+      "track_id": "2HkL6IDXIzUBB3LZuGk0xE",
+      "track_name": "Running Away",
+      "track_artist": "Fullife",
+      "tempo": 100.024,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.817
+    },
+    {
+      "track_id": "7ri4jOlUUpAOivi56ONeTm",
+      "track_name": "Operate (Illenium Remix) [feat. Royal]",
+      "track_artist": "Kill Paris",
+      "tempo": 91.94,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.705
+    },
+    {
+      "track_id": "00YeYHw6zhoy1y7EPTgIkj",
+      "track_name": "Shine - Kygo Remix",
+      "track_artist": "Benjamin Francis Leftwich",
+      "tempo": 112.017,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.599
+    },
+    {
+      "track_id": "73OZcwiBI41R0o5TDGeZ7i",
+      "track_name": "I've Fallen for You",
+      "track_artist": "Tom Redwood",
+      "tempo": 107.983,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.532
+    },
+    {
+      "track_id": "2nDRtDihYqKsHUbxheXRTR",
+      "track_name": "The Devil's Tears - Sam Feldt Edit",
+      "track_artist": "On June",
+      "tempo": 111.998,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.595
+    },
+    {
+      "track_id": "0SWgjMbFFzariuvxAxbybu",
+      "track_name": "Give Me Sunshine - Jerome Dub",
+      "track_artist": "Santa Maradona F.C.",
+      "tempo": 119.001,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.677
+    },
+    {
+      "track_id": "4Sir1bXEwLvZDjz7h0LZIP",
+      "track_name": "Salvation - Remix",
+      "track_artist": "Gabrielle Aplin",
+      "tempo": 124.086,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.729
+    },
+    {
+      "track_id": "6W4GTXLYX8HkmZGmVkfrSC",
+      "track_name": "Ohio - filous Remix",
+      "track_artist": "Damien Jurado",
+      "tempo": 120.927,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.699
+    },
+    {
+      "track_id": "2Jh56ObNpv46PFBu95qqVj",
+      "track_name": "Something New (feat. Allison Graaff)",
+      "track_artist": "Hyperion",
+      "tempo": 94.028,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.721
+    },
+    {
+      "track_id": "2779sByIJexX6nBSXEJsVP",
+      "track_name": "I Was Wrong",
+      "track_artist": "A R I Z O N A",
+      "tempo": 118.015,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.502
+    },
+    {
+      "track_id": "13SwfYe1rAehjzZCYNcXwb",
+      "track_name": "Me and My Guitar",
+      "track_artist": "Tep No",
+      "tempo": 120.0,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.623
+    },
+    {
+      "track_id": "3Efi1Za9jvExuHtNKH1NBa",
+      "track_name": "High On You",
+      "track_artist": "Sebastien",
+      "tempo": 120.012,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.58
+    },
+    {
+      "track_id": "1OcCoDKGaQyuBQBYWoGSbo",
+      "track_name": "Take Me Back",
+      "track_artist": "Christopher",
+      "tempo": 97.988,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.605
+    },
+    {
+      "track_id": "5e3tHHlxpLfuLRfa2kIsY8",
+      "track_name": "Lose Control",
+      "track_artist": "Matt Simons",
+      "tempo": 107.02,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.747
+    },
+    {
+      "track_id": "6KBCPmeUIbUgXJr3GOcYU1",
+      "track_name": "Time - Yelhigh Remix",
+      "track_artist": "Yelhigh",
+      "tempo": 145.99,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.842
+    },
+    {
+      "track_id": "6IvoGzMiniDkBc95x1d1iH",
+      "track_name": "Vibes",
+      "track_artist": "Maybon",
+      "tempo": 108.974,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.694
+    },
+    {
+      "track_id": "2wOrU3z0ivb4L7f46c9Nf9",
+      "track_name": "Closing In (feat. Calum Venice)",
+      "track_artist": "Ludomir",
+      "tempo": 99.978,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.647
+    },
+    {
+      "track_id": "5V5429MhHn9vSOSZzVKlwK",
+      "track_name": "What I've done - Feast. Remix",
+      "track_artist": "James Hersey",
+      "tempo": 120.013,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.645
+    },
+    {
+      "track_id": "19aAvyfu96PEYMVigkJTgN",
+      "track_name": "Follow Me",
+      "track_artist": "Syn Cole",
+      "tempo": 121.987,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.909
+    },
+    {
+      "track_id": "2psMX6T06eYYa2UhAjrsNQ",
+      "track_name": "Keep Me in Mind",
+      "track_artist": "Cape Cub",
+      "tempo": 117.987,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.438
+    },
+    {
+      "track_id": "3NFuE3uDOr6QUw9UZ9HzKo",
+      "track_name": "Sugar (feat. Francesco Yates)",
+      "track_artist": "Robin Schulz",
+      "tempo": 123.063,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.815
+    },
+    {
+      "track_id": "3Il5pMKaV6gOwad9PwMhPv",
+      "track_name": "Sanctify (feat. Ilang)",
+      "track_artist": "Kenn Colt",
+      "tempo": 124.93,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.869
+    },
+    {
+      "track_id": "14CsUVcoKztExH6aSgfrfb",
+      "track_name": "Is This Love - Montmartre Remix",
+      "track_artist": "Bob Marley & The Wailers",
+      "tempo": 122.93,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.616
+    },
+    {
+      "track_id": "5G5IX0zeEIYhHKe71Zecx6",
+      "track_name": "Home (feat. Nico Santos)",
+      "track_artist": "Topic",
+      "tempo": 126.072,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.527
+    },
+    {
+      "track_id": "0hNduWmlWmEmuwEFcYvRu1",
+      "track_name": "Sunset Lover",
+      "track_artist": "Petit Biscuit",
+      "tempo": 90.838,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.467
+    },
+    {
+      "track_id": "64U22qDcIs0iXzwQeDOuRj",
+      "track_name": "Hitchhiker - Bergs Remix",
+      "track_artist": "OMI",
+      "tempo": 106.918,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.532
+    },
+    {
+      "track_id": "3cwProa7pzzqTGYPYp5Efc",
+      "track_name": "Another Love - Dimitri Vangelis & Wyman Remix",
+      "track_artist": "Tom Odell",
+      "tempo": 127.968,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.863
+    },
+    {
+      "track_id": "2sHY6sT0EomTon1pVVLwjF",
+      "track_name": "2AM - Matoma Remix",
+      "track_artist": "Astrid S",
+      "tempo": 100.004,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.748
+    },
+    {
+      "track_id": "5kZRoc6Gz7u5eu4a0YM2LS",
+      "track_name": "Reality - Radio Edit",
+      "track_artist": "Lost Frequencies",
+      "tempo": 122.08,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.639
+    },
+    {
+      "track_id": "2XBWT6qciUWR1HCmiPwrEV",
+      "track_name": "People Crying Every Night",
+      "track_artist": "A R I Z O N A",
+      "tempo": 99.997,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.584
+    },
+    {
+      "track_id": "2XM9PGYRKLL0kgJK7WLR7S",
+      "track_name": "Bones - LEEX Remix",
+      "track_artist": "Kafka Tamura",
+      "tempo": 119.971,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.254
+    },
+    {
+      "track_id": "7gZQfdEQpmwAoPHSbEHzms",
+      "track_name": "False Alarm",
+      "track_artist": "Matoma",
+      "tempo": 102.979,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.732
+    },
+    {
+      "track_id": "7qVbgfYUPrcPcJtqZoRis3",
+      "track_name": "High Hopes - filous Remix",
+      "track_artist": "Kodaline",
+      "tempo": 120.016,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.654
+    },
+    {
+      "track_id": "2tCSrGNARBfix0duHMLkGF",
+      "track_name": "Another You (feat. Mr. Probz) - Pretty Pink Radio Edit",
+      "track_artist": "Armin van Buuren",
+      "tempo": 122.028,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.589
+    },
+    {
+      "track_id": "0h4FK0CnlZ3oJnZ6quEk1P",
+      "track_name": "What Do You Love",
+      "track_artist": "Seeb",
+      "tempo": 96.028,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.903
+    },
+    {
+      "track_id": "7tirhoEiNOaHD2RYrjt1k9",
+      "track_name": "Take Care",
+      "track_artist": "BCX",
+      "tempo": 120.033,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.637
+    },
+    {
+      "track_id": "7Lk17yd6wYC4um3grYnSqV",
+      "track_name": "Hurricane Highlife",
+      "track_artist": "WDL",
+      "tempo": 94.956,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.684
+    },
+    {
+      "track_id": "77M0970AjqzXYTdCxHvQiN",
+      "track_name": "Let's Go Home (Pegato Remix)",
+      "track_artist": "Eklo",
+      "tempo": 103.522,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.715
+    },
+    {
+      "track_id": "0k93MXOj0kSXo84SvSDeUz",
+      "track_name": "Ocean Drive",
+      "track_artist": "Duke Dumont",
+      "tempo": 115.048,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.711
+    },
+    {
+      "track_id": "6vw0UxeHGLCRhWhOZdFxjh",
+      "track_name": "Anything for You",
+      "track_artist": "Chelsea Cutler",
+      "tempo": 126.028,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.442
+    },
+    {
+      "track_id": "5EEb0Vm8xUKjpwH2jlftOl",
+      "track_name": "Divinity - filous Remix",
+      "track_artist": "Porter Robinson",
+      "tempo": 99.977,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.721
+    },
+    {
+      "track_id": "0OfZ9imMwFU03zc2wl8pBt",
+      "track_name": "How Hard I Try (feat. James Hersey)",
+      "track_artist": "filous",
+      "tempo": 120.012,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.564
+    },
+    {
+      "track_id": "0i3utbege8Iy3q7Hy86QCF",
+      "track_name": "Klanga - De Hofnar Remix",
+      "track_artist": "Gostan",
+      "tempo": 123.955,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.527
+    },
+    {
+      "track_id": "6AOHd0PzHGNo0tBh2olFx1",
+      "track_name": "It's You - Broiler Remix",
+      "track_artist": "Syn Cole",
+      "tempo": 127.984,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.753
+    },
+    {
+      "track_id": "6kSoZBTDLlyukdWgLM0TUZ",
+      "track_name": "Say My Name (feat. Zyra) - Jai Wolf Remix",
+      "track_artist": "ODESZA",
+      "tempo": 115.009,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.688
+    },
+    {
+      "track_id": "7p7GKEtJj5vhtr624s2foI",
+      "track_name": "Blind Faith",
+      "track_artist": "GAMPER & DADONI",
+      "tempo": 125.982,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.711
+    },
+    {
+      "track_id": "7GWaGnbGZEg1Pquhr07cVz",
+      "track_name": "Drive",
+      "track_artist": "Glades",
+      "tempo": 128.014,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.72
+    },
+    {
+      "track_id": "4r8hRPbidDIoDPphxi78aY",
+      "track_name": "I Got U",
+      "track_artist": "Duke Dumont",
+      "tempo": 120.82,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.756
+    },
+    {
+      "track_id": "37sijFfgFJRxDBrCqyD6It",
+      "track_name": "Waiting Here - filous Remix",
+      "track_artist": "Jake Isaac",
+      "tempo": 125.002,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.556
+    },
+    {
+      "track_id": "2s25Z079T5KRzfqEQRMQQ4",
+      "track_name": "Beautiful Life",
+      "track_artist": "Lost Frequencies",
+      "tempo": 119.979,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.52
+    },
+    {
+      "track_id": "6DsFZITJMPnh8z5XewfVmL",
+      "track_name": "Raging",
+      "track_artist": "Kygo",
+      "tempo": 99.904,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.689
+    },
+    {
+      "track_id": "6qbaRdGTS1lEV0PKgolUoS",
+      "track_name": "Hard Time - Kretsen Remix",
+      "track_artist": "Seinabo Sey",
+      "tempo": 96.046,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.86
+    },
+    {
+      "track_id": "7iOwtEpJvvUp631D97KAmz",
+      "track_name": "Rush",
+      "track_artist": "Zwette",
+      "tempo": 124.979,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.564
+    },
+    {
+      "track_id": "0AYr6VOn2CXG3siNrBrtKK",
+      "track_name": "You & Me",
+      "track_artist": "SMOKN",
+      "tempo": 119.967,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.689
+    },
+    {
+      "track_id": "2s76aKBWKShlwPC4xTtEEE",
+      "track_name": "Wake Up Where You Are",
+      "track_artist": "State of Sound",
+      "tempo": 113.956,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.674
+    },
+    {
+      "track_id": "6YuFrGKapNrKSDVnBmcBj3",
+      "track_name": "Journey Feat. Emma Carn - Radio Mix",
+      "track_artist": "BUNT.",
+      "tempo": 123.824,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.438
+    },
+    {
+      "track_id": "0nMqAzCOdTbB4AtNUe2qZ6",
+      "track_name": "burning gold - Autograf Remix",
+      "track_artist": "Christina Perri",
+      "tempo": 97.853,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.842
+    },
+    {
+      "track_id": "54MSbtjeIe8nFGZLfc7rlD",
+      "track_name": "What - Radio Edit",
+      "track_artist": "Ferdinand Weber",
+      "tempo": 119.983,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.718
+    },
+    {
+      "track_id": "0wGFNHfPbknx9LAt8Nj8FE",
+      "track_name": "I Bet My Life - Alex Adair Remix",
+      "track_artist": "Imagine Dragons",
+      "tempo": 117.159,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.519
+    },
+    {
+      "track_id": "7J2EJ4QMpGUbB2H3SYYYtU",
+      "track_name": "Alive",
+      "track_artist": "Madden",
+      "tempo": 95.996,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.715
+    },
+    {
+      "track_id": "0aHOXu219Z4MqEKwiKsddl",
+      "track_name": "Show Me Love",
+      "track_artist": "Robin Schulz",
+      "tempo": 123.972,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.65
+    },
+    {
+      "track_id": "2eFxaSHpZcJiwKlUpHqtLp",
+      "track_name": "Wild Eyes",
+      "track_artist": "Broiler",
+      "tempo": 126.01,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.747
+    },
+    {
+      "track_id": "2mtmVxxieIIJdMqDvy5aq3",
+      "track_name": "I Can`t Say No! - Broiler Remix",
+      "track_artist": "Lea Rue",
+      "tempo": 128.011,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.588
+    },
+    {
+      "track_id": "6mp9IeMdujzozbEJdeQ4DW",
+      "track_name": "Come Back To Me - filous Remix",
+      "track_artist": "Urban Cone",
+      "tempo": 95.064,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.714
+    },
+    {
+      "track_id": "4YTaOCQZqdOVeigs99IntL",
+      "track_name": "Find U",
+      "track_artist": "Raise",
+      "tempo": 130.043,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.612
+    },
+    {
+      "track_id": "3C0uXzWyIg8d6WBrBviGKc",
+      "track_name": "We Go Home",
+      "track_artist": "The Avener",
+      "tempo": 120.07,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.634
+    },
+    {
+      "track_id": "3iQHc5Mk6yN1ntBjJYD89H",
+      "track_name": "Shots - Broiler Remix",
+      "track_artist": "Imagine Dragons",
+      "tempo": 120.007,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.794
+    },
+    {
+      "track_id": "6EIETcclomf0Kq1QzteiqM",
+      "track_name": "Solid Ground - Deepend Remix",
+      "track_artist": "Alex Vargas",
+      "tempo": 123.002,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.718
+    },
+    {
+      "track_id": "6b9eQGMWwf7Du1cadR3a8c",
+      "track_name": "Losing U (feat. Daylight) - Radio Edit",
+      "track_artist": "Klingande",
+      "tempo": 121.933,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.677
+    },
+    {
+      "track_id": "30DvrKbciJunUOfIlg0FQy",
+      "track_name": "Heart (Samuraii Remix)",
+      "track_artist": "Stonefox",
+      "tempo": 103.998,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.664
+    },
+    {
+      "track_id": "0oVWKw4ZgoM51WXieVOE6Z",
+      "track_name": "Echoes - Edeema Remix",
+      "track_artist": "Lauren Aquilina",
+      "tempo": 94.995,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.483
+    },
+    {
+      "track_id": "0SzWYIT1tVV27FjUkruzLD",
+      "track_name": "All That - The Knocks Remix",
+      "track_artist": "Carly Rae Jepsen",
+      "tempo": 121.007,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.785
+    },
+    {
+      "track_id": "4dJBrqwQdAoy0vQERFwFRk",
+      "track_name": "Paris - Lost Frequencies Radio Edit",
+      "track_artist": "Antoine Malye",
+      "tempo": 100.036,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.59
+    },
+    {
+      "track_id": "2APqQANaVkJ7erarpujjHh",
+      "track_name": "Miracle in the Middle of My Heart - Radio Edit",
+      "track_artist": "Clément Bcx",
+      "tempo": 115.017,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.627
+    },
+    {
+      "track_id": "0KOMzOpAeg3CNrs7UceEpO",
+      "track_name": "Hurricane - Arty Remix",
+      "track_artist": "Halsey",
+      "tempo": 127.956,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.853
+    },
+    {
+      "track_id": "55XEfvRKAkrOYJAeo74YFD",
+      "track_name": "Slip Away (ft. Sophia Koop) [Bergs]",
+      "track_artist": "Bergs",
+      "tempo": 107.012,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.533
+    },
+    {
+      "track_id": "69U3cSTPAkGJufskzC0qHK",
+      "track_name": "Sleep, For The Weak! - Lost Frequencies Remix",
+      "track_artist": "Lea Rue",
+      "tempo": 120.989,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.501
+    },
+    {
+      "track_id": "6s5smacBOoWoI08Vi6EX5T",
+      "track_name": "Breathe",
+      "track_artist": "Seeb",
+      "tempo": 119.947,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.773
+    },
+    {
+      "track_id": "386t7MPmZfrV17EbOAMYcj",
+      "track_name": "Tell Me",
+      "track_artist": "Rust",
+      "tempo": 119.985,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.459
+    },
+    {
+      "track_id": "6p9xQKe8tfDWl8owpEHmnQ",
+      "track_name": "Records (feat. Hier)",
+      "track_artist": "Y.V.E. 48",
+      "tempo": 119.968,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.786
+    },
+    {
+      "track_id": "0fXTcou0FQxSGksz3phLfT",
+      "track_name": "It's Strange (feat. K.Flay)",
+      "track_artist": "Louis The Child",
+      "tempo": 85.951,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.492
+    },
+    {
+      "track_id": "6MMLr5UnPXkZp5kJHBDPxO",
+      "track_name": "Keep On Waiting",
+      "track_artist": "Napkey",
+      "tempo": 124.942,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.537
+    },
+    {
+      "track_id": "2kpziA4mHuM7Na6La4upg1",
+      "track_name": "Coming Over - filous Remix",
+      "track_artist": "James Hersey",
+      "tempo": 109.998,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.494
+    },
+    {
+      "track_id": "011gUcrvLDn2gEApOdOhVe",
+      "track_name": "Been A While",
+      "track_artist": "Sam Feldt",
+      "tempo": 120.004,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.695
+    },
+    {
+      "track_id": "4rKHs4JtVYxsYen2eHIW6b",
+      "track_name": "Hurts So Good",
+      "track_artist": "Astrid S",
+      "tempo": 120.036,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.589
+    },
+    {
+      "track_id": "3wyJ90In0gjiWYgXniY4Op",
+      "track_name": "Heroes (we could be) - Branchez Remix",
+      "track_artist": "Alesso",
+      "tempo": 122.057,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.487
+    },
+    {
+      "track_id": "57rOXabUKgkrwHPSqzo4s5",
+      "track_name": "Feels - Jai Wolf Remix",
+      "track_artist": "Kiiara",
+      "tempo": 135.013,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.762
+    },
+    {
+      "track_id": "76pb7byVgncOfaeFzHqs5M",
+      "track_name": "Call You Home - Faul & Wad Ad Remix",
+      "track_artist": "Kelvin Jones",
+      "tempo": 102.996,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.499
+    },
+    {
+      "track_id": "1GLzCv2crATQgyUGdN94c3",
+      "track_name": "No Scrubs (feat. Jon Santana)",
+      "track_artist": "Cappa",
+      "tempo": 172.17,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.485
+    },
+    {
+      "track_id": "4A1IGpeMdt8sUdTPfNzYcd",
+      "track_name": "Brightest Light - Radio Edit",
+      "track_artist": "FDVM",
+      "tempo": 121.956,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.472
+    },
+    {
+      "track_id": "78mNkiUBAwHqjT0QOeEqqg",
+      "track_name": "Oceans Away - Sam Feldt Remix",
+      "track_artist": "A R I Z O N A",
+      "tempo": 115.031,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.613
+    },
+    {
+      "track_id": "6UqRGwjwYL0stXbaodTxwo",
+      "track_name": "Seve - Radio Edit",
+      "track_artist": "Tez Cadey",
+      "tempo": 121.034,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.831
+    },
+    {
+      "track_id": "2H8LPaY3NSjmOFMH2Rygnz",
+      "track_name": "Running Out",
+      "track_artist": "Matoma",
+      "tempo": 94.999,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.682
+    },
+    {
+      "track_id": "0yxWY5cPaPUpeAoqSIoWfq",
+      "track_name": "Tropic Love",
+      "track_artist": "Diviners",
+      "tempo": 104.989,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.809
+    },
+    {
+      "track_id": "3SsSCdNTc2gnZ7aqrCVdnI",
+      "track_name": "Beautiful Girl - Radio Edit",
+      "track_artist": "Junge Junge",
+      "tempo": 120.048,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.495
+    },
+    {
+      "track_id": "1RF5PLN073ieWb8sLztflg",
+      "track_name": "Fade Into You",
+      "track_artist": "Bjonr",
+      "tempo": 120.07,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.639
+    },
+    {
+      "track_id": "1CUVN2kn7mW5FjkqXTR2W1",
+      "track_name": "Perfect Strangers",
+      "track_artist": "Jonas Blue",
+      "tempo": 117.986,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.819
+    },
+    {
+      "track_id": "4wTMUy64bGyYPDx46tJuBB",
+      "track_name": "Skyline",
+      "track_artist": "K-391",
+      "tempo": 169.99,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.493
+    },
+    {
+      "track_id": "04JbHAAn3uqbfnx6ptFyaK",
+      "track_name": "No Rest for the Wicked - Robin Schulz Remix Edit",
+      "track_artist": "Lykke Li",
+      "tempo": 119.998,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.903
+    }
+  ]
+}

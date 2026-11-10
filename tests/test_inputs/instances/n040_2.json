@@ -1,0 +1,413 @@
+{
+  "name": "n040_2",
+  "set": "main",
+  "n": 40,
+  "seed": 24000402,
+  "playlist_id": "5PCAWKfUWAUj8VeY8G7xRQ",
+  "playlist_name": "Vocal House",
+  "playlist_genre": "edm",
+  "playlist_songs": 97,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0v0QP9W6P1WSVQjH4mTGgo",
+      "track_name": "Destination",
+      "track_artist": "DubVision",
+      "tempo": 126.999,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.756
+    },
+    {
+      "track_id": "5nHJ7nKaaOJfckQo2CZABL",
+      "track_name": "Insane",
+      "track_artist": "MOSKA",
+      "tempo": 127.985,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.733
+    },
+    {
+      "track_id": "6Ql2zottUCdssQReAE24E4",
+      "track_name": "We Go Oh",
+      "track_artist": "Rasmus Faber",
+      "tempo": 128.028,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.792
+    },
+    {
+      "track_id": "3LKQp6MaJiwH7MvbXXyw1C",
+      "track_name": "Strong",
+      "track_artist": "Arno Cost",
+      "tempo": 127.992,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.847
+    },
+    {
+      "track_id": "08Erw82oA0xZUnSMOxNvN7",
+      "track_name": "We Were Gods (feat. Urban Cone & Lucas Nord) - Radio Edit",
+      "track_artist": "John Dahlbäck",
+      "tempo": 127.985,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.802
+    },
+    {
+      "track_id": "1R3nV5v3sJNir18oAs9Lz3",
+      "track_name": "Made For This - Original Mix",
+      "track_artist": "Sick Individuals",
+      "tempo": 127.992,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.993
+    },
+    {
+      "track_id": "6SmOzKRl3SXZ9t0NdNgaRz",
+      "track_name": "Tear It Down - NEW_ID Remix",
+      "track_artist": "The Aston Shuffle",
+      "tempo": 128.002,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.777
+    },
+    {
+      "track_id": "2G2yZspUEByEgiGCAAW3ue",
+      "track_name": "Losing Sleep - Kat Krazy Remix",
+      "track_artist": "John Newman",
+      "tempo": 126.994,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.935
+    },
+    {
+      "track_id": "2jI7aQIz5QmbJtzvDiHP2j",
+      "track_name": "Unless We Forget - Original Mix",
+      "track_artist": "Jewelz",
+      "tempo": 128.01,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.984
+    },
+    {
+      "track_id": "0AhRPDuVwHkLAACbPXidb3",
+      "track_name": "If I Lose Myself - Alesso vs OneRepublic",
+      "track_artist": "OneRepublic",
+      "tempo": 125.985,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.783
+    },
+    {
+      "track_id": "1CUYpY3GpRNkKnn3cEQ2nK",
+      "track_name": "Hey Now - Arty Remix",
+      "track_artist": "London Grammar",
+      "tempo": 128.023,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.706
+    },
+    {
+      "track_id": "2t5MXbc4x6anzAzq0XmtBN",
+      "track_name": "We Will Recover - Radio Edit",
+      "track_artist": "KAAZE",
+      "tempo": 127.956,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.866
+    },
+    {
+      "track_id": "2brkLaFwHvbnYqM0VnK06t",
+      "track_name": "Bombs - Sandro Silva Remix",
+      "track_artist": "X-Vertigo",
+      "tempo": 127.724,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.955
+    },
+    {
+      "track_id": "6eHdpP7niG0wzF21ZpFFFD",
+      "track_name": "Jupiter Unison - 3LAU Bootleg",
+      "track_artist": "3LAU",
+      "tempo": 127.389,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.751
+    },
+    {
+      "track_id": "2IZtwLNkaDOTV2nHpaj9MZ",
+      "track_name": "Feel The Love - Original Mix",
+      "track_artist": "Richard Vission",
+      "tempo": 128.005,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.724
+    },
+    {
+      "track_id": "1Uwifcxnhi8eyYBYV6wQh4",
+      "track_name": "Uncover",
+      "track_artist": "Tobu",
+      "tempo": 125.845,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.663
+    },
+    {
+      "track_id": "5BAsu5rqza00870P0jerpU",
+      "track_name": "Lies - Otto Knows Remix",
+      "track_artist": "BURNS",
+      "tempo": 128.013,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.72
+    },
+    {
+      "track_id": "3iaKwZaluM9WgqykqM9P9a",
+      "track_name": "Summer Moonlight - Original Radio Edit",
+      "track_artist": "Bob Sinclar",
+      "tempo": 127.997,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.883
+    },
+    {
+      "track_id": "3r7kx6SylBJsVrvTZ2qXuT",
+      "track_name": "Runaway",
+      "track_artist": "Pierce Fulton",
+      "tempo": 127.984,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.756
+    },
+    {
+      "track_id": "1xdX1w6KGFO9loueFixYVB",
+      "track_name": "Make Some Noise (Skidka Remix Radio Edit) [feat. Ben McInerney]",
+      "track_artist": "Swanky Tunes",
+      "tempo": 126.121,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.931
+    },
+    {
+      "track_id": "1m6vqjte0RjzFwOMou7CNs",
+      "track_name": "Ahead of Us - Radio Edit",
+      "track_artist": "Tom Swoon",
+      "tempo": 128.024,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.673
+    },
+    {
+      "track_id": "42tSvpy2XA7dWoHy5Ayd2z",
+      "track_name": "The Warrior - Lush & Simon Remix",
+      "track_artist": "Osen",
+      "tempo": 127.995,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.692
+    },
+    {
+      "track_id": "4naD3Z46JeARWoMA2Sj2Gc",
+      "track_name": "Slevel (DJ Ehkir Edit)",
+      "track_artist": "DJ Ehkir",
+      "tempo": 127.993,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.787
+    },
+    {
+      "track_id": "1qnouylcPAW3rtxGlVrGzi",
+      "track_name": "What Does Tomorrow Bring (Extended Mix) [feat. Natalie Peris]",
+      "track_artist": "Richard Beynon",
+      "tempo": 127.993,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.971
+    },
+    {
+      "track_id": "2PF3H9np1IoKemTxqHnRBY",
+      "track_name": "Summer Waves (feat. Calvin Harris, Dimitri Vegas, W&W, Aero Chord & Like Mike)",
+      "track_artist": "Nugnes",
+      "tempo": 127.993,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.879
+    },
+    {
+      "track_id": "7uUGrpHqKhVrAddGEuxqhR",
+      "track_name": "The Spark - Tiësto vs twoloud Remix",
+      "track_artist": "Afrojack",
+      "tempo": 128.017,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.892
+    },
+    {
+      "track_id": "5uQk4fZO52goTrjVTvX8F3",
+      "track_name": "Left Behinds - Original Mix",
+      "track_artist": "Paris Blohm",
+      "tempo": 127.989,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.873
+    },
+    {
+      "track_id": "74eDdfWtlPPhjsRstBXUBc",
+      "track_name": "I Need Your Love - Nicky Romero Remix",
+      "track_artist": "Calvin Harris",
+      "tempo": 125.013,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.791
+    },
+    {
+      "track_id": "3NkjZjZJLoiH03E70qs8xe",
+      "track_name": "To The Sun",
+      "track_artist": "Deniz Koyu",
+      "tempo": 126.006,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.852
+    },
+    {
+      "track_id": "4IZ3MnAnB0tGUlPEfpMCVd",
+      "track_name": "Beam Me Up - Didrick Remix",
+      "track_artist": "CAZZETTE",
+      "tempo": 125.997,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.552
+    },
+    {
+      "track_id": "73hvFhdJiZNtjftb70pe3n",
+      "track_name": "Heiress of Valentina - Alesso Exclusive Mix",
+      "track_artist": "Dune",
+      "tempo": 128.022,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.928
+    },
+    {
+      "track_id": "2gM6K0OQQF4YG6b3fNfga5",
+      "track_name": "Too Late - Original Mix",
+      "track_artist": "Ken Loi",
+      "tempo": 127.993,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.772
+    },
+    {
+      "track_id": "5hvXP3n724pq9Cx0FR3AAY",
+      "track_name": "City of Dreams (feat. Ruben Haze)",
+      "track_artist": "Dirty South & Alesso",
+      "tempo": 127.953,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.829
+    },
+    {
+      "track_id": "1utgvgH6EILo3yRCYvtO6q",
+      "track_name": "U - W&W Remix",
+      "track_artist": "Gareth Emery",
+      "tempo": 129.979,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.953
+    },
+    {
+      "track_id": "6SUP50TLDdNHA0hc2OjgpR",
+      "track_name": "We Are The Ones - Original Mix",
+      "track_artist": "twoloud",
+      "tempo": 127.99,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.844
+    },
+    {
+      "track_id": "059seYDUmCUfv4KsB5Jc6H",
+      "track_name": "Goodness Gracious - The Chainsmokers Extended Remix",
+      "track_artist": "Ellie Goulding",
+      "tempo": 127.979,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.855
+    },
+    {
+      "track_id": "3vfaGivcodZ2Uan3wSr0Jd",
+      "track_name": "All Falls Down - Tritonal Edit",
+      "track_artist": "Jus Jack",
+      "tempo": 127.993,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.744
+    },
+    {
+      "track_id": "2hZfSXDhitRcQcFtfRDF8g",
+      "track_name": "Beating Of My Heart - Matisse & Sadko Remix",
+      "track_artist": "M-3ox",
+      "tempo": 127.988,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.898
+    },
+    {
+      "track_id": "6XtOpnP7gitKdibHXylwsC",
+      "track_name": "I Don’t Like You - Nicky Romero Remix",
+      "track_artist": "Eva Simons",
+      "tempo": 127.955,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.924
+    },
+    {
+      "track_id": "7zBn162i52sKTHfL6KNYCP",
+      "track_name": "Take Me - Original Mix",
+      "track_artist": "Tiësto",
+      "tempo": 128.02,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.796
+    }
+  ]
+}

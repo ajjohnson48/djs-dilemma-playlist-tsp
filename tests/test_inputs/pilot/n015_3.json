@@ -1,0 +1,163 @@
+{
+  "name": "n015_3",
+  "set": "pilot",
+  "n": 15,
+  "seed": 24010153,
+  "playlist_id": "2DjIfVDXGYDgRxw7IJTKVb",
+  "playlist_name": "2010 - 2011 - 2012 - 2013 - 2014 - 2015 - 2016 - 2017 - 2018 - 2019 - 2020 TOP HITS",
+  "playlist_genre": "edm",
+  "playlist_songs": 83,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "3oSJcVgX24PnrxdsRrf1mi",
+      "track_name": "Rich & Sad",
+      "track_artist": "PLVTINUM",
+      "tempo": 156.028,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.648
+    },
+    {
+      "track_id": "15JINEqzVMv3SvJTAXAKED",
+      "track_name": "Love The Way You Lie",
+      "track_artist": "Eminem",
+      "tempo": 86.989,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.925
+    },
+    {
+      "track_id": "0vbtURX4qv1l7besfwmnD8",
+      "track_name": "I Took A Pill In Ibiza - Seeb Remix",
+      "track_artist": "Mike Posner",
+      "tempo": 101.965,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.713
+    },
+    {
+      "track_id": "1G3Y77JFQADDEPnL6aaHfb",
+      "track_name": "Dirty Wine",
+      "track_artist": "R-Cue",
+      "tempo": 102.016,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.864
+    },
+    {
+      "track_id": "3U4isOIWM3VvDubwSI3y7a",
+      "track_name": "All of Me",
+      "track_artist": "John Legend",
+      "tempo": 119.93,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.264
+    },
+    {
+      "track_id": "2CEgGE6aESpnmtfiZwYlbV",
+      "track_name": "Dynamite",
+      "track_artist": "Taio Cruz",
+      "tempo": 119.975,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.783
+    },
+    {
+      "track_id": "6tS3XVuOyu10897O3ae7bi",
+      "track_name": "California Gurls",
+      "track_artist": "Katy Perry",
+      "tempo": 125.014,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.754
+    },
+    {
+      "track_id": "5dKY8snzCZK7k4rqfmGfoc",
+      "track_name": "She Go",
+      "track_artist": "HIRIE",
+      "tempo": 82.995,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.667
+    },
+    {
+      "track_id": "5YPMEOJ58kfl56VHxTgwx3",
+      "track_name": "Play Hard (feat. Ne-Yo & Akon)",
+      "track_artist": "David Guetta",
+      "tempo": 130.072,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.921
+    },
+    {
+      "track_id": "6DCZcSspjsKoFjzjrWoCdn",
+      "track_name": "God's Plan",
+      "track_artist": "Drake",
+      "tempo": 77.169,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.449
+    },
+    {
+      "track_id": "5b88tNINg4Q4nrRbrCXUmg",
+      "track_name": "Happy - From \"Despicable Me 2\"",
+      "track_artist": "Pharrell Williams",
+      "tempo": 160.019,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.822
+    },
+    {
+      "track_id": "1zi7xx7UVEFkmKfv06H8x0",
+      "track_name": "One Dance",
+      "track_artist": "Drake",
+      "tempo": 103.967,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.625
+    },
+    {
+      "track_id": "2EBCVPNAG46nbgs6jXPGvv",
+      "track_name": "Starships",
+      "track_artist": "Nicki Minaj",
+      "tempo": 125.008,
+      "key": 11,
+      "mode": 0,
+      "camelot": "10A",
+      "energy": 0.716
+    },
+    {
+      "track_id": "2oqt2Uq0KUEfsBOdfyNXnT",
+      "track_name": "Slave",
+      "track_artist": "Candace Sosa",
+      "tempo": 75.018,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.544
+    },
+    {
+      "track_id": "09CtPGIpYB4BrO8qb1RGsF",
+      "track_name": "Sorry",
+      "track_artist": "Justin Bieber",
+      "tempo": 99.945,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.76
+    }
+  ]
+}

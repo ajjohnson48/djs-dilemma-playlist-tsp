@@ -1,0 +1,83 @@
+{
+  "name": "n007_2",
+  "set": "main",
+  "n": 7,
+  "seed": 24000072,
+  "playlist_id": "37i9dQZF1DXd8p9XRfIfUn",
+  "playlist_name": "Academia Reggaetón",
+  "playlist_genre": "latin",
+  "playlist_songs": 42,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "5lFl0Aksww4t4CGiYYtpZz",
+      "track_name": "Detective",
+      "track_artist": "Rauw Alejandro",
+      "tempo": 95.008,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.787
+    },
+    {
+      "track_id": "71OCXnQmVnBImuQJwrdDaO",
+      "track_name": "Veneno",
+      "track_artist": "Manu Durán",
+      "tempo": 171.936,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.463
+    },
+    {
+      "track_id": "2Mi5pmbYWSCu4F3RQ4dN5K",
+      "track_name": "Complacerte",
+      "track_artist": "Joyce Santana",
+      "tempo": 93.766,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.575
+    },
+    {
+      "track_id": "4xjgqApMW2Z2Eh1LC0i1tC",
+      "track_name": "Disimula",
+      "track_artist": "Sitoonce",
+      "tempo": 175.999,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.769
+    },
+    {
+      "track_id": "3dUWDwfw7c1no8AL37PIJZ",
+      "track_name": "Recuerdos",
+      "track_artist": "Juhn",
+      "tempo": 174.117,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.625
+    },
+    {
+      "track_id": "2J3jxgfp6GWoBsMPIa20oC",
+      "track_name": "Gan-Ga",
+      "track_artist": "Bryant Myers",
+      "tempo": 89.912,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.523
+    },
+    {
+      "track_id": "5iWC5kTyd7zdbjY48714rR",
+      "track_name": "LLORAS",
+      "track_artist": "Cauty",
+      "tempo": 92.047,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.62
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "name": "n017_2",
+  "set": "main",
+  "n": 17,
+  "seed": 24000172,
+  "playlist_id": "3xMQTDLOIGvj3lWH5e5x6F",
+  "playlist_name": "Charts 2020 🔥Top 2020🔥Hits 2020🔥Summer 2020🔥Pop 2020🔥Popular Music🔥Clean Pop 2020🔥Sing Alongs",
+  "playlist_genre": "r&b",
+  "playlist_songs": 97,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "3ClBKQkKoaUQ6UOhe2xlJK",
+      "track_name": "Good News",
+      "track_artist": "Mac Miller",
+      "tempo": 174.088,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.32
+    },
+    {
+      "track_id": "3TKpJrY9q49Mj1JOsM9zGL",
+      "track_name": "Family",
+      "track_artist": "The Chainsmokers",
+      "tempo": 117.817,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.607
+    },
+    {
+      "track_id": "48K6PkRH2xYoQ4UHDf0Tjm",
+      "track_name": "Ocean",
+      "track_artist": "SZY",
+      "tempo": 160.034,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.67
+    },
+    {
+      "track_id": "6b2RcmUt1g9N9mQ3CbjX2Y",
+      "track_name": "How Do You Sleep?",
+      "track_artist": "Sam Smith",
+      "tempo": 110.567,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.682
+    },
+    {
+      "track_id": "7wBYgcmeStDfjTWcN19ERz",
+      "track_name": "Get Crazy",
+      "track_artist": "Viviana Edera",
+      "tempo": 103.042,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.758
+    },
+    {
+      "track_id": "3eekarcy7kvN4yt5ZFzltW",
+      "track_name": "HIGHEST IN THE ROOM",
+      "track_artist": "Travis Scott",
+      "tempo": 76.469,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.427
+    },
+    {
+      "track_id": "4l0Mvzj72xxOpRrp6h8nHi",
+      "track_name": "Lose You To Love Me",
+      "track_artist": "Selena Gomez",
+      "tempo": 102.819,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.343
+    },
+    {
+      "track_id": "2b8fOow8UzyDFAE27YhOZM",
+      "track_name": "Memories",
+      "track_artist": "Maroon 5",
+      "tempo": 91.019,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.32
+    },
+    {
+      "track_id": "1PZG9IBZMCY6HdK2v8kSYo",
+      "track_name": "If That's Alright",
+      "track_artist": "Dylan Dunlap",
+      "tempo": 137.87,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.455
+    },
+    {
+      "track_id": "3zI697olBhdYULrm2m93br",
+      "track_name": "Moments",
+      "track_artist": "Mr. Brackets",
+      "tempo": 103.985,
+      "key": 10,
+      "mode": 1,
+      "camelot": "6B",
+      "energy": 0.731
+    },
+    {
+      "track_id": "4YTyRXpZZH4dEuLfhekOFX",
+      "track_name": "Now That You're Gone",
+      "track_artist": "Avazesa",
+      "tempo": 107.968,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.738
+    },
+    {
+      "track_id": "5Bh9yn7uP4ktkFhE7QCBMC",
+      "track_name": "Luv Motion",
+      "track_artist": "Juicy Cola",
+      "tempo": 124.033,
+      "key": 0,
+      "mode": 0,
+      "camelot": "5A",
+      "energy": 0.855
+    },
+    {
+      "track_id": "67m9uKyfr9QRg9ORMRN80R",
+      "track_name": "I'm the One",
+      "track_artist": "Majed",
+      "tempo": 103.873,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.71
+    },
+    {
+      "track_id": "6UelLqGlWMcVH1E5c4H7lY",
+      "track_name": "Watermelon Sugar",
+      "track_artist": "Harry Styles",
+      "tempo": 95.39,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.816
+    },
+    {
+      "track_id": "3ZCTVFBt2Brf31RLEnCkWJ",
+      "track_name": "everything i wanted",
+      "track_artist": "Billie Eilish",
+      "tempo": 120.006,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.225
+    },
+    {
+      "track_id": "5Of2gF7CEUd0krACByCeap",
+      "track_name": "SIREN",
+      "track_artist": "Rothchild",
+      "tempo": 139.96,
+      "key": 5,
+      "mode": 0,
+      "camelot": "4A",
+      "energy": 0.766
+    },
+    {
+      "track_id": "2gMXnyrvIjhVBUZwvLZDMP",
+      "track_name": "Before You Go",
+      "track_artist": "Lewis Capaldi",
+      "tempo": 111.881,
+      "key": 3,
+      "mode": 1,
+      "camelot": "5B",
+      "energy": 0.575
+    }
+  ]
+}

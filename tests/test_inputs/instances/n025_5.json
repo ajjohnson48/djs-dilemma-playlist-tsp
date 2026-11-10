@@ -1,0 +1,263 @@
+{
+  "name": "n025_5",
+  "set": "main",
+  "n": 25,
+  "seed": 24000255,
+  "playlist_id": "1NIX36ZFWEtgXSbSNghoue",
+  "playlist_name": "Hard Rock Classics 1967-1991 (Party Edition)",
+  "playlist_genre": "rock",
+  "playlist_songs": 77,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "3ptER26gZWGlFsPT7HJfqd",
+      "track_name": "The Spirit Of Radio",
+      "track_artist": "Rush",
+      "tempo": 135.772,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.926
+    },
+    {
+      "track_id": "7MuESknZc28tXA8jrfvHfp",
+      "track_name": "Barracuda",
+      "track_artist": "Heart",
+      "tempo": 137.374,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.926
+    },
+    {
+      "track_id": "2lPACBENza3HRYBvQPOdWT",
+      "track_name": "Crazy Crazy Nights",
+      "track_artist": "KISS",
+      "tempo": 121.903,
+      "key": 7,
+      "mode": 1,
+      "camelot": "9B",
+      "energy": 0.884
+    },
+    {
+      "track_id": "7di8ToervYD0T8PY9cU3jq",
+      "track_name": "Godzilla",
+      "track_artist": "Blue Öyster Cult",
+      "tempo": 184.474,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.798
+    },
+    {
+      "track_id": "1L88LDjEGFIWj8YZe6qyDz",
+      "track_name": "Mama, I'm Coming Home",
+      "track_artist": "Ozzy Osbourne",
+      "tempo": 141.004,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.734
+    },
+    {
+      "track_id": "07KHJvlYBeQVqrmifTEqEp",
+      "track_name": "Dream On",
+      "track_artist": "Aerosmith",
+      "tempo": 79.962,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.528
+    },
+    {
+      "track_id": "200Yp0rZTkp6ITSMbGjMK3",
+      "track_name": "Janie's Got A Gun - Single Version",
+      "track_artist": "Aerosmith",
+      "tempo": 115.505,
+      "key": 5,
+      "mode": 1,
+      "camelot": "7B",
+      "energy": 0.82
+    },
+    {
+      "track_id": "3L8WgDYS5TtwbyxOPSAiFf",
+      "track_name": "Paranoid",
+      "track_artist": "Black Sabbath",
+      "tempo": 162.663,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.668
+    },
+    {
+      "track_id": "3ZKpdWRhiIp2t5WqFwVEG3",
+      "track_name": "Rainbow In The Dark",
+      "track_artist": "Dio",
+      "tempo": 117.578,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.869
+    },
+    {
+      "track_id": "2nVHqZbOGkKWzlcy1aMbE7",
+      "track_name": "Kashmir - 1990 Remaster",
+      "track_artist": "Led Zeppelin",
+      "tempo": 80.617,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.536
+    },
+    {
+      "track_id": "3YBZIN3rekqsKxbJc9FZko",
+      "track_name": "Paradise City",
+      "track_artist": "Guns N' Roses",
+      "tempo": 100.269,
+      "key": 11,
+      "mode": 1,
+      "camelot": "1B",
+      "energy": 0.952
+    },
+    {
+      "track_id": "51TG9W3y9qyO8BY5RXKgnZ",
+      "track_name": "Symphony Of Destruction",
+      "track_artist": "Megadeth",
+      "tempo": 139.903,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.891
+    },
+    {
+      "track_id": "0bVtevEgtDIeRjCJbK3Lmv",
+      "track_name": "Welcome To The Jungle",
+      "track_artist": "Guns N' Roses",
+      "tempo": 123.45,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.954
+    },
+    {
+      "track_id": "2OUd03ZVU4iNMhuMUIXiny",
+      "track_name": "Hair of the Dog",
+      "track_artist": "Nazareth",
+      "tempo": 127.979,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.807
+    },
+    {
+      "track_id": "0Zj9X09LIkNOUNX0I4Tet9",
+      "track_name": "Dr. Feelgood",
+      "track_artist": "Mötley Crüe",
+      "tempo": 110.959,
+      "key": 2,
+      "mode": 1,
+      "camelot": "10B",
+      "energy": 0.967
+    },
+    {
+      "track_id": "7mZyNgtUXX6ZVgs0zsHfAU",
+      "track_name": "Bedside Radio - Remastered",
+      "track_artist": "Krokus",
+      "tempo": 125.347,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.737
+    },
+    {
+      "track_id": "4zpWGC5MmGN6zX4J9XV8Gv",
+      "track_name": "Wind Of Change",
+      "track_artist": "Scorpions",
+      "tempo": 151.35,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.618
+    },
+    {
+      "track_id": "3YU9X8ryOR20beT7wOlDIJ",
+      "track_name": "I'm Eighteen",
+      "track_artist": "Alice Cooper",
+      "tempo": 97.84,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.413
+    },
+    {
+      "track_id": "2ls7Y9Xx07TqN7WjbT9sZD",
+      "track_name": "Rock the Nation",
+      "track_artist": "Montrose",
+      "tempo": 137.581,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.912
+    },
+    {
+      "track_id": "6EFGlgetr9YSFH4gnCPVSP",
+      "track_name": "Love In An Elevator - Single Version",
+      "track_artist": "Aerosmith",
+      "tempo": 93.52,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.965
+    },
+    {
+      "track_id": "6LtNEH08J18r4HLs4HzvqW",
+      "track_name": "Heaven And Hell",
+      "track_artist": "Black Sabbath",
+      "tempo": 89.371,
+      "key": 3,
+      "mode": 0,
+      "camelot": "2A",
+      "energy": 0.445
+    },
+    {
+      "track_id": "6fZO4Uk2yM4MwrY13n2zBI",
+      "track_name": "(Don't Fear) The Reaper - Single Version",
+      "track_artist": "Blue Öyster Cult",
+      "tempo": 142.217,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.909
+    },
+    {
+      "track_id": "3Q5oNMl4OYrycajbOofpyY",
+      "track_name": "Holy Diver",
+      "track_artist": "Dio",
+      "tempo": 91.949,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.823
+    },
+    {
+      "track_id": "2iAq1y8jEVOQM6OA8L0XtO",
+      "track_name": "The Boys Are Back In Town",
+      "track_artist": "Thin Lizzy",
+      "tempo": 78.114,
+      "key": 8,
+      "mode": 1,
+      "camelot": "4B",
+      "energy": 0.712
+    },
+    {
+      "track_id": "1LDAh7QQnWvp3GJ9QDa1Pj",
+      "track_name": "Seek & Destroy",
+      "track_artist": "Metallica",
+      "tempo": 140.77,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.95
+    }
+  ]
+}

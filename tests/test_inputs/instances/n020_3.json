@@ -1,0 +1,213 @@
+{
+  "name": "n020_3",
+  "set": "main",
+  "n": 20,
+  "seed": 24000203,
+  "playlist_id": "31hG19URdBvLEpQWKFYfdD",
+  "playlist_name": "REGGAETON VIEJO",
+  "playlist_genre": "latin",
+  "playlist_songs": 86,
+  "dataset_sha256": "9902920cfe4940f0914ebb6716801a42f7f19ac88fbd6693eaae7e2822b16845",
+  "songs": [
+    {
+      "track_id": "0nDI66E3QkCqeykXMMBo7w",
+      "track_name": "Quizas",
+      "track_artist": "Tony Dize",
+      "tempo": 89.999,
+      "key": 9,
+      "mode": 1,
+      "camelot": "11B",
+      "energy": 0.671
+    },
+    {
+      "track_id": "1tJYh5KsxHtYwjh6DkNzjU",
+      "track_name": "Sin Compromiso (Remix)",
+      "track_artist": "J Balvin",
+      "tempo": 98.021,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.925
+    },
+    {
+      "track_id": "2nF6ZfbdZ6j6pvCoOKm6KQ",
+      "track_name": "Hasta Verla Sin Ná",
+      "track_artist": "Tony Dize",
+      "tempo": 93.983,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.786
+    },
+    {
+      "track_id": "24xHrSfv8jO3IZfmJykSnZ",
+      "track_name": "Fantasma - Main",
+      "track_artist": "Zion",
+      "tempo": 184.007,
+      "key": 8,
+      "mode": 0,
+      "camelot": "1A",
+      "energy": 0.689
+    },
+    {
+      "track_id": "76mjPF4HMKDI0sfCOCQEFO",
+      "track_name": "Pa'que La Pases Bien",
+      "track_artist": "Arcangel",
+      "tempo": 110.0,
+      "key": 4,
+      "mode": 1,
+      "camelot": "12B",
+      "energy": 0.762
+    },
+    {
+      "track_id": "5MThVBmd0oOd1N90nSAYy9",
+      "track_name": "Amor De Colegio",
+      "track_artist": "Héctor \"El Father\"",
+      "tempo": 92.997,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.823
+    },
+    {
+      "track_id": "2QSuNcQxqFfokvbS7SInHG",
+      "track_name": "Ven Conmigo",
+      "track_artist": "Daddy Yankee",
+      "tempo": 120.054,
+      "key": 10,
+      "mode": 0,
+      "camelot": "3A",
+      "energy": 0.842
+    },
+    {
+      "track_id": "2xAXL9sumTKMz47H5FN3qB",
+      "track_name": "Te Siento",
+      "track_artist": "Wisin & Yandel",
+      "tempo": 109.948,
+      "key": 1,
+      "mode": 1,
+      "camelot": "3B",
+      "energy": 0.796
+    },
+    {
+      "track_id": "32B1GPGcPvCSF6hjlp2fzL",
+      "track_name": "Lentamente",
+      "track_artist": "J Alvarez",
+      "tempo": 172.11,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.731
+    },
+    {
+      "track_id": "5Dzz3fYAlIwK8vTUmJNAwN",
+      "track_name": "Sexo Seguro",
+      "track_artist": "Franco \"El Gorilla\"",
+      "tempo": 97.017,
+      "key": 4,
+      "mode": 0,
+      "camelot": "9A",
+      "energy": 0.88
+    },
+    {
+      "track_id": "4Q6uK1SZ5hQhZGvhSGe4sN",
+      "track_name": "Quiro Saber",
+      "track_artist": "Ivy Queen",
+      "tempo": 95.021,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.907
+    },
+    {
+      "track_id": "7scQgTTq4dOhy0mPWXBaF3",
+      "track_name": "Hipnotízame",
+      "track_artist": "Wisin & Yandel",
+      "tempo": 79.989,
+      "key": 9,
+      "mode": 0,
+      "camelot": "8A",
+      "energy": 0.812
+    },
+    {
+      "track_id": "4f49sFQko7jHLEFd3tCf5p",
+      "track_name": "Ojitos Chiquitos",
+      "track_artist": "Don Omar",
+      "tempo": 170.011,
+      "key": 1,
+      "mode": 0,
+      "camelot": "12A",
+      "energy": 0.839
+    },
+    {
+      "track_id": "5oQDYIpN3ieXNHwXAr8TXf",
+      "track_name": "Na De Na",
+      "track_artist": "Angel Y Khriz",
+      "tempo": 119.948,
+      "key": 6,
+      "mode": 1,
+      "camelot": "2B",
+      "energy": 0.894
+    },
+    {
+      "track_id": "7y3q0izJ5weq86CLTu71u1",
+      "track_name": "Ayer La Vi",
+      "track_artist": "Don Omar",
+      "tempo": 94.005,
+      "key": 7,
+      "mode": 0,
+      "camelot": "6A",
+      "energy": 0.716
+    },
+    {
+      "track_id": "4nfn4q3ygnHhriDyYW6Fkf",
+      "track_name": "Llegamos A La Disco",
+      "track_artist": "Daddy Yankee",
+      "tempo": 89.092,
+      "key": 0,
+      "mode": 1,
+      "camelot": "8B",
+      "energy": 0.786
+    },
+    {
+      "track_id": "4PslQxk22ZmgBrUHmDfy7n",
+      "track_name": "Bailarina",
+      "track_artist": "J Alvarez",
+      "tempo": 89.82,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.729
+    },
+    {
+      "track_id": "4UkEnTEStVzuPoRB27sK4J",
+      "track_name": "Metele Sazon",
+      "track_artist": "Tego Calderon",
+      "tempo": 95.047,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.414
+    },
+    {
+      "track_id": "1yBD8MNoNJGajzB5X83p9Z",
+      "track_name": "Hola Beba",
+      "track_artist": "Farruko",
+      "tempo": 86.964,
+      "key": 6,
+      "mode": 0,
+      "camelot": "11A",
+      "energy": 0.528
+    },
+    {
+      "track_id": "1RYl3mFu62mipziyen5ujo",
+      "track_name": "Solos (feat. Plan B)",
+      "track_artist": "Tony Dize",
+      "tempo": 83.998,
+      "key": 2,
+      "mode": 0,
+      "camelot": "7A",
+      "energy": 0.704
+    }
+  ]
+}

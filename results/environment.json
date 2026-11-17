@@ -1,0 +1,57 @@
+{
+  "description": "Machine and settings of every session of experiments/run_scaling.py (a resumed experiment has several sessions).",
+  "sessions": [
+    {
+      "date": "2026-11-03T20:29:15+00:00",
+      "cpu_model": "Qualcomm Oryon",
+      "machine": "aarch64",
+      "logical_cpus": 10,
+      "os": "Linux-7.3.0-sl7-aarch64-with-glibc2.41",
+      "python": "3.13.5",
+      "python_implementation": "CPython",
+      "numpy": "2.2.4",
+      "start_method": "spawn",
+      "thread_variables": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1"
+      },
+      "usable_cpus": 10,
+      "workers": 4,
+      "psutil": "7.0.0",
+      "physical_cores": 10,
+      "ram_total_bytes": 16187047936,
+      "ram_available_bytes_at_start": 6077501440,
+      "cpu_max_mhz": 3418,
+      "command": "python3 experiments/run_scaling.py",
+      "algorithms": [
+        "brute-force",
+        "held-karp",
+        "genetic",
+        "greedy",
+        "shuffle"
+      ],
+      "settings": {
+        "replicates": 10,
+        "seed_rule": "instance seed * 100 + replicate",
+        "time_limit_s": 60.0,
+        "timeout_s": 900,
+        "memory_fraction": 0.5,
+        "memory_cap_fraction": 0.8,
+        "brute_force_memory_max_n": 9,
+        "max_n": null,
+        "ga": {
+          "population_size": 100,
+          "tournament_size": 3,
+          "crossover_rate": 0.9,
+          "elite_count": 2,
+          "max_generations": 3000,
+          "mutation_rate": 0.5,
+          "patience": 400
+        }
+      }
+    }
+  ]
+}

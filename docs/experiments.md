@@ -159,7 +159,44 @@ On our machine: brute force ≈ 10 minutes (it passes 60 s at n = 12, about 110 
 
 ## 12. GA settings (from the pilot study)
 
-*To be filled in by Trevor from `experiments/ga_settings.json`: the chosen mutation rate and patience, the selection rule, and the pilot's summary table.*
+The proposal (Section 7) fixes every genetic-algorithm parameter except two: the **mutation rate** (the chance that a child gets one simple inversion) and the **patience** (how many generations in a row without a better best cost before the GA stops early). A small pilot study chose those two before any main-experiment run. Script: [`experiments/ga_pilot.py`](../experiments/ga_pilot.py) (`make pilot`).
+
+**Instances.** Only the 6 pilot instances in `tests/test_inputs/pilot/`: n = 15 and n = 30, three each. They are drawn from playlists that never appear in the main instance set (seed base 2401; see `src/common/instances.py`), so the settings are not tuned on the songs they are later evaluated on.
+
+**Grid.** Mutation rate ∈ {0.05, 0.1, 0.2, 0.3, 0.5, 0.75} × patience ∈ {100, 200, 400} = 18 settings. Everything else at the proposal's values: population 100, tournament size 3, crossover rate 0.9, 2 elites, at most 3,000 generations.
+
+**Runs.** 10 seeded runs per setting per instance: 18 × 6 × 10 = 1,080 runs. Replicate r (0–9) on an instance uses seed `instance seed × 100 + r`, the same in every setting, so all 18 settings start from the same random first generations (common random numbers, which makes the comparison between settings fairer). Each run records its cost, wall and CPU time, generations, fitness evaluations, why it stopped and the generation that found its best order. Runs go 4 at a time in separate processes (`--workers`).
+
+**Reference cost and gap.** For n = 15, the Held-Karp optimum (computed once per instance, cached in `results/raw_data/ga_optima.json`). For n = 30, the best cost any pilot run found on that instance. Gap = 100 × (cost − reference) / reference, in percent. A run "reaches" the reference if its cost equals it up to floating-point rounding (relative tolerance 10⁻⁹).
+
+**Selection rule (fixed on 2026-11-03, before any pilot run; the same text is in `ga_pilot.py` and `ga_settings.json`):**
+
+> Lowest mean gap on the n = 30 pilot instances (3 instances × 10 seeds, gap to the best cost any pilot run found on that instance); among the settings whose mean gap is within 0.5 percentage points of that lowest one, the one with the lowest median wall time on those n = 30 runs. Remaining ties: smaller patience, then smaller mutation rate.
+
+Why this rule: the n = 30 instances are the harder pilot length and closer to the long playlists where the GA matters (at n = 15 most settings come close to the optimum, so they would not separate the settings). The 0.5-point margin says that a setting which is only slightly better on average but much slower is not worth it.
+
+**Outputs.** `results/raw_data/ga_pilot.csv` (one row per run) and `experiments/ga_settings.json` (the chosen mutation rate and patience, the rule, the reference costs and the summary table). The main experiment (`experiments/run_scaling.py`) and RQ3 (`experiments/ga_parameters.py`) read the choice from `ga_settings.json`; the same values are the defaults in `src/genetic/genetic.py`.
+
+### Pilot results
+
+The pilot ran on 3 November 2026: 1,080 runs in 18 seconds on 4 workers. Every run stopped by patience; none reached the 3,000-generation limit.
+
+Mean gap at n = 30 per setting, with n = 15's mean gap and the share of its runs that reached the optimum in parentheses (30 runs per cell per length). [`results/graphs/ga_pilot.png`](../results/graphs/ga_pilot.png) shows the same numbers as heatmaps.
+
+| mutation rate | patience 100 | patience 200 | patience 400 |
+|---|---|---|---|
+| 0.05 | 6.41% (2.94%, 20%) | 4.69% (2.94%, 20%) | 4.37% (2.94%, 20%) |
+| 0.1 | 4.51% (1.92%, 33%) | 4.47% (1.92%, 33%) | 4.16% (1.89%, 33%) |
+| 0.2 | 4.67% (1.72%, 37%) | 4.67% (1.48%, 43%) | 4.53% (1.29%, 43%) |
+| 0.3 | 4.82% (1.57%, 33%) | 4.28% (1.57%, 33%) | 4.21% (1.41%, 43%) |
+| 0.5 | 4.98% (1.09%, 53%) | 3.66% (0.97%, 57%) | **2.81% (0.60%, 73%)** |
+| 0.75 | 11.08% (1.64%, 37%) | 5.73% (1.45%, 43%) | 4.79% (0.82%, 60%) |
+
+![GA pilot heatmap](../results/graphs/ga_pilot.png)
+
+**Choice: mutation rate 0.5, patience 400.** It had the lowest mean gap at n = 30 (2.81%, SD 2.60; median 0.18 s per run). The next best, mutation 0.5 with patience 200, was 0.85 points worse, outside the 0.5-point margin, so the time step of the rule never came into play: the rule simply picked the lowest gap. The same setting was also best at n = 15 (0.60%, 22 of 30 runs at the optimum).
+
+**Limitation: patience 400 is the edge of the grid.** At mutation 0.5 the n = 30 gap kept falling as patience doubled (4.98% → 3.66% → 2.81%), and so did most columns, so a longer patience might have been better still. We did not extend the grid after seeing the results, because choosing the grid from the results would undo the point of fixing the rule in advance. The main experiment shows where this matters: from n = 60 up, the 3,000-generation limit, not patience, ends most runs (26% of runs at n = 60, 84% at 80, 98% at 100), so a larger patience would change little there. Other limitations: tuned on two lengths only, and the pilot's n = 30 reference is the best cost the pilot found, not a proven optimum.
 
 ## 13. Results
 
@@ -240,8 +277,122 @@ Held-Karp's round trip reproduced all five published optimal tour lengths (`resu
 | ulysses22 | 22 | 7013 | 7013 | 2.1 s |
 | gr24 | 24 | 1272 | 1272 | 11.0 s |
 
-### GA quality and RQ3
+### 13.7 GA quality (RQ2) and parameters (RQ3)
 
-*To be added: the GA's gap from the optimum and success rate (RQ2), and the population size / mutation rate experiment (RQ3).*
+Graphs: `experiments/plots_quality.py` (RQ2) and `experiments/plots_ga_params.py` (RQ3 and the pilot), both called by `make plots`. Both scripts also return every number below as `key_numbers()` (`--numbers` prints them as JSON). The definitions of optimum, best known, gap and "at the optimum" are in `experiments/analysis.py`.
+
+All GA runs here use the pilot's settings (population 100, tournament 3, crossover 0.9, 2 elites, mutation 0.5, patience 400, at most 3,000 generations), 10 seeds per playlist, 50 runs per length, all valid.
+
+#### Quality up to n = 23: against the proven optimum (RQ2)
+
+![GA gap from the optimum, n ≤ 23](../results/graphs/ga_gap_vs_n.png)
+
+![How often the GA reaches the optimum](../results/graphs/ga_success_vs_n.png)
+
+| n | GA mean gap ± SD | GA runs at the optimum | best of 10 at the optimum | greedy gap | greedy at the optimum | GA median time |
+|---|---|---|---|---|---|---|
+| 4 | 0.00% ± 0.00 | 50/50 | 5/5 | 0.00% | 5/5 | 0.036 s |
+| 5 | 0.00% ± 0.00 | 50/50 | 5/5 | 0.38% | 4/5 | 0.038 s |
+| 6 | 0.00% ± 0.00 | 50/50 | 5/5 | 0.00% | 5/5 | 0.040 s |
+| 7 | 0.00% ± 0.00 | 50/50 | 5/5 | 4.00% | 3/5 | 0.042 s |
+| 8 | 0.00% ± 0.00 | 50/50 | 5/5 | 0.00% | 5/5 | 0.043 s |
+| 9 | 0.00% ± 0.00 | 50/50 | 5/5 | 1.62% | 1/5 | 0.048 s |
+| 10 | 0.00% ± 0.00 | 50/50 | 5/5 | 2.82% | 1/5 | 0.050 s |
+| 11 | 0.06% ± 0.31 | 48/50 | 5/5 | 2.98% | 0/5 | 0.055 s |
+| 12 | 0.17% ± 0.54 | 45/50 | 5/5 | 3.81% | 2/5 | 0.056 s |
+| 13 | 0.00% ± 0.00 | 50/50 | 5/5 | 2.26% | 2/5 | 0.059 s |
+| 14 | 0.56% ± 1.06 | 37/50 | 5/5 | 2.22% | 0/5 | 0.062 s |
+| 15 | 0.67% ± 1.34 | 32/50 | 5/5 | 5.43% | 0/5 | 0.064 s |
+| 16 | 0.91% ± 1.99 | 34/50 | 5/5 | 4.07% | 0/5 | 0.073 s |
+| 17 | 0.59% ± 1.42 | 38/50 | 5/5 | 4.69% | 0/5 | 0.076 s |
+| 18 | 0.93% ± 1.22 | 18/50 | 4/5 | 2.91% | 0/5 | 0.087 s |
+| 19 | 0.85% ± 1.48 | 32/50 | 5/5 | 4.62% | 0/5 | 0.089 s |
+| 20 | 1.36% ± 1.73 | 20/50 | 5/5 | 3.79% | 0/5 | 0.088 s |
+| 21 | 1.06% ± 1.35 | 18/50 | 5/5 | 3.55% | 0/5 | 0.102 s |
+| 22 | 1.33% ± 1.82 | 19/50 | 5/5 | 6.26% | 0/5 | 0.118 s |
+| 23 | 1.41% ± 1.58 | 17/50 | 5/5 | 4.61% | 0/5 | 0.118 s |
+
+- **A single GA run** reached the exact optimum in all 500 runs for n ≤ 10, and 758 of the 1,000 runs for n ≤ 23. The success rate falls with length, to 34–40% at n = 20–23, while the **mean gap stays small**: at most 1.41% (n = 23). When a run misses, it usually misses by a little: the middle 80% of runs at n = 23 lie between 0% and 3.9%.
+- **The best of the 10 runs** reached the optimum on 99 of the 100 playlists with n ≤ 23 (the exception is one playlist at n = 18). So running the GA ten times and keeping the best is close to an exact method at these sizes, for about 10 × 0.1 s.
+- **Greedy** (nearest neighbor from every starting song) is 2–6% above the optimum from n = 9 on and never reaches it beyond n = 13. The GA's mean is below greedy's at every length except where both are 0%. **Random shuffle** is 24% (n = 4) to 178% (n = 22) above the optimum (median of the per-length means: 109%).
+- The GA's median time grows slowly, from 0.04 s at n = 4 to 0.12 s at n = 23. Held-Karp needed about 10 s per instance at n = 23 (Section 13.1).
+
+#### Beyond n = 23: against the best cost known
+
+![Quality at every length](../results/graphs/quality_all_n.png)
+
+No exact method finished beyond n = 23, so the reference there is the **best cost known**: the lowest cost any run of any algorithm found, in the main experiment or in RQ3. That reference is only an upper bound on the optimum, so these gaps can only underestimate the true distance from optimal, and "reaching the best known" proves nothing about optimality. Who set the best known matters for reading the table: up to n = 60 it is almost always one of the GA's own 10 runs (so "GA best of 10" is 0% there by construction); at n = 50 the RQ3 runs (260 per playlist) reached it on all 5 playlists and the main runs matched it on only 2; at n = 100 greedy set it on 4 of 5.
+
+| n | GA mean gap ± SD | GA best of 10 | greedy | shuffle | GA runs at the 3,000 cap | GA median time | best known found by |
+|---|---|---|---|---|---|---|---|
+| 24 | 1.61% ± 1.95 | 0.00% | 6.61% | 149% | 0% | 0.129 s | GA (5 playlists) |
+| 25 | 1.76% ± 1.70 | 0.00% | 5.79% | 170% | 0% | 0.130 s | GA (5) |
+| 30 | 2.61% ± 2.18 | 0.00% | 6.07% | 202% | 0% | 0.172 s | GA (5) |
+| 40 | 5.08% ± 4.46 | 0.00% | 6.80% | 306% | 0% | 0.290 s | GA (5) |
+| 50 | 5.81% ± 3.70 | 0.64% | 8.37% | 267% | 10% | 0.510 s | RQ3 GA runs (5; main GA runs also on 2) |
+| 60 | 5.48% ± 4.24 | 0.00% | 7.27% | 292% | 26% | 0.700 s | GA (5) |
+| 80 | 8.36% ± 5.52 | 0.23% | 6.98% | 360% | 84% | 1.018 s | GA (4), greedy (1) |
+| 100 | 13.50% ± 5.88 | 3.65% | 0.58% | 381% | 98% | 1.180 s | greedy (4), GA (1) |
+
+- The GA's mean gap grows with length: about 2.6% at n = 30, 5–6% at n = 40–60, 8.4% at n = 80 and 13.5% at n = 100.
+- **From n = 80 on, greedy is better than an average GA run** (6.98% vs 8.36% at n = 80; 0.58% vs 13.50% at n = 100, where greedy beats the GA's mean on all 5 playlists and takes 0.03 s against the GA's 1.18 s). Over all 140 playlists, greedy beats the GA's 10-run mean on 19.
+- At n ≥ 60 the 3,000-generation limit, not patience, ends most GA runs (26%, 84%, 98%), and those runs were still improving when they stopped (below). At n = 100 the GA is limited by its budget, not by convergence.
+
+#### How a run converges
+
+![Best cost per generation, one run each at n = 20, 50, 100](../results/graphs/ga_convergence.png)
+
+One run per length (playlist nNNN_1, first seed; `results/raw_data/ga_convergence.json`). All three runs drop fast in the first ~200 generations and then improve in ever smaller steps. At n = 20 the run reaches the optimum at generation 588 and stops by patience at 988. At n = 50 it stalls 13.6% above the best known from generation 1,234 and stops at 1,634; this run is an unlucky one (the 10 seeds on that playlist average 3.8%). At n = 100 it is still improving at generation 2,964 when the 3,000-generation limit ends it, 11.0% above the best known.
+
+#### RQ3: population size
+
+![Population size sweep](../results/graphs/ga_population.png)
+
+`experiments/ga_parameters.py` (`make rq3`): main playlists with n = 20 (reference: optimum) and n = 50 (reference: best known), 5 each, 10 seeds per setting per playlist (50 runs per point), mutation 0.5, patience 400, at most 3,000 generations. "± " is the half-width of the 95% confidence interval of the mean (1.96 × SD / √50).
+
+| population | n = 20: mean gap | at optimum | median time | n = 50: mean gap | median time | mean generations | mean evaluations | at the cap |
+|---|---|---|---|---|---|---|---|---|
+| 10 | 3.23% ± 0.74 | 8% | 0.042 s | 7.76% ± 1.13 | 0.141 s | 2,054 | 16,439 | 6% |
+| 25 | 2.28% ± 0.56 | 14% | 0.041 s | 5.86% ± 0.96 | 0.134 s | 1,424 | 32,772 | 0% |
+| 50 | 1.86% ± 0.49 | 28% | 0.052 s | 6.59% ± 0.91 | 0.165 s | 1,180 | 56,674 | 0% |
+| 100 | **1.36% ± 0.48** | 40% | 0.083 s | **5.81% ± 1.02** | 0.482 s | 2,198 | 215,541 | 10% |
+| 200 | 1.62% ± 0.47 | 26% | 0.184 s | 13.68% ± 1.58 | 1.265 s | 2,617 | 518,311 | 38% |
+| 400 | 2.36% ± 0.60 | 16% | 0.369 s | 15.04% ± 1.50 | 2.862 s | 2,641 | 1,051,327 | 48% |
+
+(Generations, evaluations and the cap share are for n = 50; at n = 20 no run reached the cap.)
+
+- **Time grows roughly in proportion to the population** (each generation evaluates population − 2 children): at n = 50, 0.13 s at 25, 0.48 s at 100, 2.86 s at 400.
+- **Quality is best at 100 for both lengths**, worse below (too little variety: populations of 10 converge to one order early) and clearly worse above at n = 50 (13.7% at 200, 15.0% at 400). At n = 50, populations 25 and 100 are statistically indistinguishable (5.86% vs 5.81%), and 25 is 3.6× faster.
+- **Big populations lose under a fixed generation budget.** At n = 50, populations 200 and 400 used 2.4× and 4.9× as many fitness evaluations as 100 and still ended worse; 38% and 48% of their runs hit the 3,000-generation limit. A diagnostic outside the experiment (4 seeds on two n = 50 playlists, patience off) showed why: per generation, a bigger population improves its best *more slowly* (on `n050_1`, at generation 1,000 the mean gap was 6% with population 25, 17% with 100 and 36% with 400), so with the generation count fixed it has not converged when the limit arrives. The likely mechanism (inferred, not measured): with tournaments of 3, the best order is chosen as a parent about 6 times per generation whatever the population size, so most of a big population's extra children come from mediocre parents.
+
+#### RQ3: mutation rate
+
+![Mutation rate sweep](../results/graphs/ga_mutation.png)
+
+Same playlists and seeds, population 100.
+
+| mutation rate | n = 20: mean gap | at optimum | median time | n = 50: mean gap | median time | mean generations | at the cap |
+|---|---|---|---|---|---|---|---|
+| 0 | 17.44% ± 1.92 | 0% | 0.052 s | 73.36% ± 4.39 | 0.094 s | 459 | 0% |
+| 0.05 | 2.54% ± 0.67 | 18% | 0.066 s | 7.99% ± 1.00 | 0.306 s | 1,541 | 2% |
+| 0.1 | 2.14% ± 0.54 | 20% | 0.062 s | 5.84% ± 0.99 | 0.269 s | 1,264 | 0% |
+| 0.2 | 2.46% ± 0.73 | 12% | 0.061 s | **5.71% ± 0.90** | 0.207 s | 996 | 0% |
+| 0.3 | 2.27% ± 0.60 | 20% | 0.065 s | 5.90% ± 0.97 | 0.212 s | 983 | 0% |
+| 0.5 | **1.36% ± 0.48** | 40% | 0.083 s | 5.81% ± 1.02 | 0.482 s | 2,198 | 10% |
+| 0.75 | 1.93% ± 0.47 | 22% | 0.114 s | 11.43% ± 1.56 | 0.700 s | 2,617 | 46% |
+| 1 | 1.80% ± 0.45 | 18% | 0.149 s | 16.07% ± 1.63 | 0.735 s | 2,807 | 66% |
+
+(Generations and the cap share are for n = 50; at n = 20 no run reached the cap.)
+
+- **No mutation collapses the GA:** 17.4% at n = 20 and 73.4% at n = 50. Those runs found their final best after about 28 (n = 20) and 59 (n = 50) generations on average and then stopped by patience. Once the population has converged, order crossover of two identical parents returns the same parent, so without mutation nothing new can appear.
+- **Any mutation from 0.05 up removes most of the problem.** At n = 50, rates 0.1 to 0.5 are statistically indistinguishable (5.7–5.9%), but 0.2 and 0.3 take less than half the time of 0.5 (0.21 s vs 0.48 s). At n = 20, 0.5 is best (1.36%, 40% at the optimum).
+- **High rates (0.75, 1.0) need more generations than the budget allows at n = 50:** 46% and 66% of runs hit the cap, and the gap rises to 11.4% and 16.1%. At n = 20, where nothing hits the cap, 0.75 and 1.0 are about as good as 0.5. So too much mutation hurts here mainly by slowing convergence, not by destroying good orders: an inversion changes only two transitions.
+
+#### What this answers
+
+- **RQ2 (how close, how often).** Up to n = 23 a single GA run lands on average within 1.5% of the optimum and reaches it exactly in 34–100% of runs, depending on length; the best of 10 runs reaches it on 99 of 100 playlists. Beyond that, the gap to the best known grows to about 6% at n = 50 and 13.5% at n = 100, where the fixed 3,000-generation budget ends nearly every run and simple greedy does better.
+- **RQ3 (population and mutation vs time).** Time grows with population (linearly per generation) and with mutation rate (more generations before patience stops a run). Quality has a sweet spot: population about 100 and a mutation rate between 0.1 and 0.5. Too small a population or no mutation converges early to a poor order; too large a population or too much mutation converges too slowly for a fixed generation budget. With a budget in fitness evaluations, or a larger generation limit, the large settings might do better; we did not test that.
+- **Measured vs inferred.** The gaps, success rates, times, generation counts and cap shares are measured. The explanations (why big populations converge more slowly per generation, why high mutation slows convergence, why greedy wins at n = 100) are our interpretation, supported by the convergence histories and the diagnostic above, but not tested directly.
+- **Limitations.** One cost function (our transition score) and playlists from one dataset. Above n = 23 the reference is not a proven optimum. Patience 400 was the edge of the pilot grid. RQ3 varies one parameter at a time at two lengths, so it cannot show interactions (e.g. a bigger population with a larger generation limit). The GA's settings were tuned at n = 15 and n = 30 and kept fixed up to n = 100.
 
 AI Statement: Generative AI (Claude Opus 5.5) was used while making this document

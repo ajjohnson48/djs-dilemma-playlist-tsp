@@ -255,4 +255,4 @@ More graphs (operation counts, GA success rate and convergence, mutation rate, p
 
 See [docs/references.md](docs/references.md) for the sources, dataset and benchmark files, and libraries used.
 
-AI Statement: Generative AI (Claude Opus 5.5) was used while making this document
+AI Statement: Generative AI (Claude Opus 5.5, Anthropic) was used to assist with writing and testing code, running experiments and drafting documentation.
